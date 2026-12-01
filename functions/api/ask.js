@@ -145,17 +145,28 @@ ${(readmeText || repoCtx.summary?.readmeExcerpt || '暂无 README').slice(0, 450
       }
     }
 
-    // 2. 其次尝试 Cloudflare Workers AI Binding
+    // 2. 其次尝试 Cloudflare Workers AI Binding（带异常降级，避免模型下线影响可用性）
     if (env?.AI && typeof env.AI.run === 'function') {
-      const cfModel = env.CF_AI_MODEL || '@cf/meta/llama-3.1-8b-instruct';
-      const cfRes = await env.AI.run(cfModel, {
-        messages: [
-          { role: 'system', content: systemPrompt },
-          { role: 'user', content: userPrompt }
-        ]
-      });
-      if (cfRes?.response) {
-        return jsonResponse({ answer: cfRes.response, mode: 'workers-ai', model: cfModel });
+      const cfModels = [
+        env.CF_AI_MODEL,
+        '@cf/meta/llama-3.3-70b-instruct-fp8-fast',
+        '@cf/qwen/qwen2.5-coder-32b-instruct',
+        '@cf/meta/llama-3.2-3b-instruct'
+      ].filter(Boolean);
+      for (const cfModel of cfModels) {
+        try {
+          const cfRes = await env.AI.run(cfModel, {
+            messages: [
+              { role: 'system', content: systemPrompt },
+              { role: 'user', content: userPrompt }
+            ]
+          });
+          if (cfRes?.response) {
+            return jsonResponse({ answer: cfRes.response, mode: 'workers-ai', model: cfModel });
+          }
+        } catch (aiErr) {
+          console.warn(`[ask] Workers AI (${cfModel}) 不可用:`, aiErr.message);
+        }
       }
     }
 
