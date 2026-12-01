@@ -20,6 +20,16 @@ const els = {
   searchAllMonths: document.getElementById('searchAllMonths'),
   searchBanner: document.getElementById('searchBanner'),
   themeToggle: document.getElementById('themeToggle'),
+  aiConfigBtn: document.getElementById('aiConfigBtn'),
+  drawerConfigBtn: document.getElementById('drawerConfigBtn'),
+  drawerModeBadge: document.getElementById('drawerModeBadge'),
+  aiModalBackdrop: document.getElementById('aiModalBackdrop'),
+  closeAiModalBtn: document.getElementById('closeAiModalBtn'),
+  aiConfigForm: document.getElementById('aiConfigForm'),
+  aiBaseUrlInput: document.getElementById('aiBaseUrlInput'),
+  aiModelInput: document.getElementById('aiModelInput'),
+  aiApiKeyInput: document.getElementById('aiApiKeyInput'),
+  clearAiConfigBtn: document.getElementById('clearAiConfigBtn'),
   aiDrawer: document.getElementById('aiDrawer'),
   drawerBackdrop: document.getElementById('drawerBackdrop'),
   closeDrawerBtn: document.getElementById('closeDrawerBtn'),
@@ -39,6 +49,127 @@ function escapeHtml(str = '') {
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
+}
+
+function decodeHtmlEntities(str = '') {
+  return String(str)
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&middot;/gi, '·')
+    .replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, '>')
+    .replace(/&amp;/gi, '&');
+}
+
+function formatInlineMarkdown(escapedLine) {
+  return escapedLine
+    .replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+}
+
+function renderMarkdown(md = '') {
+  const normalized = decodeHtmlEntities(md).replace(/\r\n/g, '\n');
+  const blocks = [];
+  const withPlaceholders = normalized.replace(/```([a-zA-Z0-9_-]*)\n([\s\S]*?)```/g, (_, _lang, code) => {
+    const idx = blocks.length;
+    blocks.push(`<pre><code>${escapeHtml(code.trimEnd())}</code></pre>`);
+    return `\n@@CODE_BLOCK_${idx}@@\n`;
+  });
+
+  const lines = withPlaceholders.split('\n');
+  const out = [];
+  let inList = false;
+
+  const closeList = () => {
+    if (inList) {
+      out.push('</ul>');
+      inList = false;
+    }
+  };
+
+  for (const rawLine of lines) {
+    const line = rawLine.trim();
+    if (!line) {
+      closeList();
+      continue;
+    }
+
+    const codeToken = line.match(/^@@CODE_BLOCK_(\d+)@@$/);
+    if (codeToken) {
+      closeList();
+      out.push(blocks[Number(codeToken[1])]);
+      continue;
+    }
+
+    const headingMatch = line.match(/^(#{1,4})\s+(.+)$/);
+    if (headingMatch) {
+      closeList();
+      const level = headingMatch[1].length;
+      out.push(`<h${level}>${formatInlineMarkdown(escapeHtml(headingMatch[2]))}</h${level}>`);
+      continue;
+    }
+
+    if (line.startsWith('> ')) {
+      closeList();
+      out.push(`<blockquote>${formatInlineMarkdown(escapeHtml(line.slice(2)))}</blockquote>`);
+      continue;
+    }
+
+    if (/^[-*•]\s+/.test(line)) {
+      if (!inList) {
+        out.push('<ul>');
+        inList = true;
+      }
+      out.push(`<li>${formatInlineMarkdown(escapeHtml(line.replace(/^[-*•]\s+/, '')))}</li>`);
+      continue;
+    }
+
+    closeList();
+    out.push(`<p>${formatInlineMarkdown(escapeHtml(line))}</p>`);
+  }
+  closeList();
+  return out.join('');
+}
+
+const AI_PRESETS = {
+  deepseek: { baseUrl: 'https://api.deepseek.com/v1', model: 'deepseek-chat' },
+  openai: { baseUrl: 'https://api.openai.com/v1', model: 'gpt-4o-mini' },
+  siliconflow: { baseUrl: 'https://api.siliconflow.cn/v1', model: 'Qwen/Qwen2.5-7B-Instruct' }
+};
+
+function getSavedAiConfig() {
+  try {
+    return JSON.parse(localStorage.getItem('github_daily_ai_config') || '{}');
+  } catch {
+    return {};
+  }
+}
+
+function updateModeBadge(mode) {
+  const cfg = getSavedAiConfig();
+  if (mode === 'custom-llm' || (!mode && cfg.apiKey)) {
+    els.drawerModeBadge.textContent = `自定义模型 (${cfg.model || 'LLM'})`;
+  } else if (mode === 'workers-ai') {
+    els.drawerModeBadge.textContent = 'Workers AI';
+  } else if (mode === 'llm') {
+    els.drawerModeBadge.textContent = '服务端 LLM';
+  } else if (mode === 'readme-analysis') {
+    els.drawerModeBadge.textContent = 'README 实时解析';
+  } else {
+    els.drawerModeBadge.textContent = '内置 AI / 实时解析';
+  }
+}
+
+function openAiModal() {
+  const cfg = getSavedAiConfig();
+  els.aiBaseUrlInput.value = cfg.baseUrl || '';
+  els.aiModelInput.value = cfg.model || '';
+  els.aiApiKeyInput.value = cfg.apiKey || '';
+  els.aiModalBackdrop.hidden = false;
+}
+
+function closeAiModal() {
+  els.aiModalBackdrop.hidden = true;
 }
 
 function formatNumber(n = 0) {
@@ -241,11 +372,12 @@ function renderCards(list, isSearchResult) {
 
 function openDrawer(repo) {
   state.activeRepo = repo;
+  updateModeBadge();
   els.drawerRepoName.textContent = repo.full_name;
   els.drawerGithubLink.href = repo.html_url || `https://github.com/${repo.full_name}`;
   els.drawerDeepwikiLink.href = `https://deepwiki.com/${repo.full_name}`;
   els.drawerGitingestLink.href = `https://gitingest.com/${repo.full_name}`;
-  els.drawerMessages.innerHTML = `<div class="msg assistant">已就绪！你可以点击上方快捷问题，或输入任何关于 <strong>${escapeHtml(repo.full_name)}</strong> 的问题。</div>`;
+  els.drawerMessages.innerHTML = `<div class="msg assistant"><p>已就绪！你可以点击上方快捷问题，或输入任何关于 <strong>${escapeHtml(repo.full_name)}</strong> 的问题。</p></div>`;
   els.drawerBackdrop.hidden = false;
   els.aiDrawer.classList.add('open');
   els.aiDrawer.setAttribute('aria-hidden', 'false');
@@ -266,10 +398,11 @@ async function askAssistant(question) {
 
   const loadingMsg = document.createElement('div');
   loadingMsg.className = 'msg assistant';
-  loadingMsg.textContent = '正在拉取仓库上下文并分析...';
+  loadingMsg.innerHTML = '<p>正在拉取仓库上下文并分析...</p>';
   els.drawerMessages.appendChild(loadingMsg);
   els.drawerMessages.scrollTop = els.drawerMessages.scrollHeight;
 
+  const aiConfig = getSavedAiConfig();
   els.drawerSendBtn.disabled = true;
   try {
     const res = await fetch('/api/ask', {
@@ -278,6 +411,7 @@ async function askAssistant(question) {
       body: JSON.stringify({
         repo: state.activeRepo.full_name,
         question,
+        aiConfig: aiConfig.apiKey ? aiConfig : undefined,
         context: {
           description: state.activeRepo.description,
           language: state.activeRepo.language,
@@ -287,9 +421,14 @@ async function askAssistant(question) {
       })
     });
     const data = await res.json();
-    loadingMsg.textContent = res.ok ? (data.answer || '未返回有效内容') : `请求失败：${data.error || res.status}`;
+    if (res.ok) {
+      updateModeBadge(data.mode);
+      loadingMsg.innerHTML = renderMarkdown(data.answer || '未返回有效内容');
+    } else {
+      loadingMsg.innerHTML = renderMarkdown(`**请求失败**：${data.error || res.status}`);
+    }
   } catch (err) {
-    loadingMsg.textContent = `网络或服务异常：${err.message}`;
+    loadingMsg.innerHTML = renderMarkdown(`**网络或服务异常**：${err.message}`);
   } finally {
     els.drawerSendBtn.disabled = false;
     els.drawerMessages.scrollTop = els.drawerMessages.scrollHeight;
@@ -309,6 +448,41 @@ function bindEvents() {
   });
   els.closeDrawerBtn.addEventListener('click', closeDrawer);
   els.drawerBackdrop.addEventListener('click', closeDrawer);
+  els.aiConfigBtn.addEventListener('click', openAiModal);
+  els.drawerConfigBtn.addEventListener('click', openAiModal);
+  els.closeAiModalBtn.addEventListener('click', closeAiModal);
+  els.aiModalBackdrop.addEventListener('click', (e) => {
+    if (e.target === els.aiModalBackdrop) closeAiModal();
+  });
+  document.querySelectorAll('[data-preset]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const preset = AI_PRESETS[btn.dataset.preset];
+      if (!preset) return;
+      els.aiBaseUrlInput.value = preset.baseUrl;
+      els.aiModelInput.value = preset.model;
+    });
+  });
+  els.aiConfigForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    localStorage.setItem(
+      'github_daily_ai_config',
+      JSON.stringify({
+        baseUrl: els.aiBaseUrlInput.value.trim(),
+        model: els.aiModelInput.value.trim(),
+        apiKey: els.aiApiKeyInput.value.trim()
+      })
+    );
+    updateModeBadge();
+    closeAiModal();
+  });
+  els.clearAiConfigBtn.addEventListener('click', () => {
+    localStorage.removeItem('github_daily_ai_config');
+    els.aiBaseUrlInput.value = '';
+    els.aiModelInput.value = '';
+    els.aiApiKeyInput.value = '';
+    updateModeBadge();
+    closeAiModal();
+  });
   document.querySelectorAll('.prompt-chip').forEach((chip) => {
     chip.addEventListener('click', () => askAssistant(chip.dataset.q));
   });

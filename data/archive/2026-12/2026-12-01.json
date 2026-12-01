@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "month": "2026-12",
-  "generatedAt": "2026-12-01T08:36:03.847Z",
+  "generatedAt": "2026-12-01T08:45:16.797Z",
   "hotspots": [
     {
       "id": "ai-agent",
@@ -549,10 +549,10 @@
       "summary": {
         "oneLiner": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "capabilities": [
-          "**Firecrawl Local.** One binary on your own machine. Clean Markdown, an MCP server for your agent, and the Firecrawl API on localhost.",
-          "**Firecrawl Cloud.** Everything Local does, at scale, with nothing to run. Cloud adds search and Alexandria.",
-          "**Self-hosting.** Deploy the full Firecrawl server from `apps/api` on your own infrastructure.",
-          "**Works on the real web.** Handles JavaScript-heavy pages and dynamic apps."
+          "Firecrawl Local. One binary on your own machine. Clean Markdown, an MCP server for your agent, and the Firecrawl API on localhost.",
+          "Firecrawl Cloud. Everything Local does, at scale, with nothing to run. Cloud adds search and Alexandria.",
+          "Self-hosting. Deploy the full Firecrawl server from apps/api on your own infrastructure.",
+          "Works on the real web. Handles JavaScript-heavy pages and dynamic apps."
         ],
         "quickStart": "npx -y firecrawl-cli@latest scrape https://firecrawl.dev",
         "readmeExcerpt": "# **🔥 Firecrawl**\n**Knowledge infrastructure to make your agents smarter.**\nFirecrawl connects your agents to the web, and to [Alexandria](#alexandria), our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one key, and it works in the tools your agents already use.\nYou can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three.\n- **[Firecrawl Local](#firecrawl-local).** One binary on your own machine. Clean Markdown, an MCP server for your agent, and the Firecrawl API on localhost.\n- **[Firecrawl Cloud](#firecrawl-cloud).*"
@@ -593,10 +593,10 @@
       "summary": {
         "oneLiner": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
         "capabilities": [
-          "**AI-Native Automation Platform**: Build and operationalize AI workflows and multi-step agents using your own data, models, and tools",
-          "**From Prototype to Production**: Design multi-step AI workflows with logic, tool use, human approvals, and full observability",
-          "**Code When You Need It**: Combine visual building with JavaScript, Python, and npm packages for advanced AI workflows",
-          "**Enterprise-Ready AI**: Self-host or deploy securely with role-based access, audit trails, and support for sensitive data"
+          "AI-Native Automation Platform: Build and operationalize AI workflows and multi-step agents using your own data, models, and tools",
+          "From Prototype to Production: Design multi-step AI workflows with logic, tool use, human approvals, and full observability",
+          "Code When You Need It: Combine visual building with JavaScript, Python, and npm packages for advanced AI workflows",
+          "Enterprise-Ready AI: Self-host or deploy securely with role-based access, audit trails, and support for sensitive data"
         ],
         "quickStart": "curl -fsSL https://get.n8n.io | sh",
         "readmeExcerpt": "# n8n – The Platform for AI Agents and Workflow Automation\nFair-code platform to build and deploy AI agents and workflows. Combine a visual canvas with custom code, run it self-hosted or in the [cloud](https://app.n8n.cloud/login), and connect to 1500+ integrations. AI automation you can trust with real work, from prototype to production.\n## Key Capabilities\n- **AI-Native Automation Platform**: Build and operationalize AI workflows and multi-step agents using your own data, models, and tools\n- **Model Flexibility, No Lock-In**: Connect to OpenAI, Anthropic, Google, or open-source models and switch providers without changing your architecture\n- **From Prototype to Production**: Design multi-step AI workflows with logic, tool use, human approvals, and full observability\n- **Code When You Nee"
@@ -855,8 +855,8 @@
       "summary": {
         "oneLiner": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
         "capabilities": [
-          "**Profiles** — User profiles have Bots and Teams tabs with counts.",
-          "**Moderation** — Bots and teams can be unlisted to hide them from public listings."
+          "Profiles — User profiles have Bots and Teams tabs with counts.",
+          "Moderation — Bots and teams can be unlisted to hide them from public listings."
         ],
         "quickStart": "",
         "readmeExcerpt": "prompts.chat\nThe world's largest open-source prompt library for AI\nWorks with ChatGPT, Claude, Gemini, Llama, Mistral, and more\nformerly known as Awesome ChatGPT Prompts\n🌐 Browse Prompts  •\n📖 Read the Book  •\n📄 View on GitHub  •\n🚀 Self-Host\n🏆 Featured in  Forbes  ·\n🎓 Referenced by  Harvard ,  Columbia  ·\n📄  40+ academic citations  ·\n❤️  Most liked dataset  on Hugging Face"
@@ -1069,8 +1069,8 @@
       "summary": {
         "oneLiner": "A framework for building native applications using React",
         "capabilities": [
-          "**Native UI.** React Native primitives render to native platform UI, meaning your app",
-          "**React, everywhere.** Declarative UI, components, hooks, and Suspense, reused",
+          "Native UI. React Native primitives render to native platform UI, meaning your app",
+          "React, everywhere. Declarative UI, components, hooks, and Suspense, reused",
           "Introduction",
           "Getting Started"
         ],
@@ -1156,10 +1156,10 @@
       "summary": {
         "oneLiner": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "capabilities": [
-          "**要登录才能用的功能**：在小红书搜笔记、在 X 查账号动态、读职位详情等。",
-          "**视频里的内容**：B站和 YouTube 的字幕，以及 YouTube 视频、小宇宙播客的语音转文字。",
-          "**中文平台**：B站、小红书、V2EX、雪球，通用搜索覆盖很差。",
-          "**干净的结构化数据**：雪球行情、V2EX 帖子和回复、GitHub 仓库和 issue，拿到的是整理好的内容。"
+          "要登录才能用的功能：在小红书搜笔记、在 X 查账号动态、读职位详情等。",
+          "视频里的内容：B站和 YouTube 的字幕，以及 YouTube 视频、小宇宙播客的语音转文字。",
+          "中文平台：B站、小红书、V2EX、雪球，通用搜索覆盖很差。",
+          "干净的结构化数据：雪球行情、V2EX 帖子和回复、GitHub 仓库和 issue，拿到的是整理好的内容。"
         ],
         "quickStart": "帮我安装 Agent Reach：https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md",
         "readmeExcerpt": "👁️ Agent Reach\n让 AI Agent 够得着它自己上不去的互联网\n让你的 Agent 直接搜索和阅读 X、Reddit、YouTube、小红书……\n快速开始  ·  English\n💬 有问题、想要新平台、或者想看看别人怎么用？来  Discord  聊聊。\n## ❤️赞助商\n> [想出现在这里？](mailto:pnt01@foxmail.com)\n点击展开\nBright Data 亮数据  | 全球领先的数据采集基础设施。Scraper Studio 智能爬取器让你用自然语言一键生成爬虫，无需写代码；Unlocker 网站解锁器自动绕过反爬虫机制，轻松采集 Amazon、Google、LinkedIn、TikTok 等复杂网站数据。内置 350+ 现成 API 集成，覆盖电商、社交、搜索、地图等全品类数据源，直接调用开箱即用。1.5 亿+ 全球真实住宅 IP 保障采集稳定性。每月免费 5,000 次请求， 立即免费注册 。\nRapidProxy  是专为开发者打造的数据采集代理解决方案，提供稳定可靠的住宅代理服务。拥有 9000 万+ 全球住宅 IP，覆盖 200+ 国家和地区，支持智能轮换与精准地理定位，可用于网页抓取、AI 数据采集与训练、SEO 监控、电商数据分析等场景，帮助提升数据采集效率与稳定性。支持 Playwright、Selenium、Puppeteer 等主流自动化框架，流量永久有效，价格低至 $0.55/GB， 支持免费测试 。\nBrowserAct  支持从 Amazon、LinkedIn、X、Google Maps 等复杂网站提取你需要的任意数据。你只需用自然语言描述抓取需求，Agent 就会基于真实浏览器自动探索并测试页面流程，生成可靠、可复用的数据采集 Bot，并返回结构化结果。无需手动构建爬虫，无需编写代码。Browser"
@@ -1244,10 +1244,10 @@
       "summary": {
         "oneLiner": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
         "capabilities": [
-          "**Presence and occupancy** — detect people through walls, count them, track entries and exits",
-          "**Vital signs** — breathing rate and heart rate, contactless, while sleeping or sitting",
-          "**Activity recognition** — walking, sitting, gestures, falls — from temporal CSI patterns",
-          "**Environment mapping** — RF fingerprinting identifies rooms, detects moved furniture, spots new objects"
+          "Presence and occupancy — detect people through walls, count them, track entries and exits",
+          "Vital signs — breathing rate and heart rate, contactless, while sleeping or sitting",
+          "Activity recognition — walking, sitting, gestures, falls — from temporal CSI patterns",
+          "Environment mapping — RF fingerprinting identifies rooms, detects moved furniture, spots new objects"
         ],
         "quickStart": "",
         "readmeExcerpt": "# π RuView\n[](docs/user-guide.md)\nStart here\nHardware\nModels\nAI toolkit\nSmart home\nCognitum Seed\n## **See through walls with WiFi** ##\n**Turn ordinary WiFi into a spatial intelligence / sensing system.** Detect people, measure breathing and heart rate, track movement, and monitor rooms — through walls, in the dark, with no cameras or wearables. Just physics.\nWorks natively with the four major smart-home ecosystems: **[Home Assistant](docs/integrations/home-assistant.md)** via the HA-DISCO MQTT publisher, **[Apple Home & HomePod](docs/user-guide-apple-homepod.md)** as a discoverable HAP-1.1 bridge, **[Google Home](docs/integrations/home-assistant.md)** + **[Amazon Alexa](docs/integrations/home-assistant.md)** via the same HA bridge or a [Matter](docs/adr/ADR-122-bfld-ruview-ha-matter-exposu"
@@ -1288,10 +1288,10 @@
       "summary": {
         "oneLiner": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
         "capabilities": [
-          "**Everywhere you work** - Desktop client, browser UI, and self-hosted server with a private API.",
-          "**50+ PDF tools** - Edit, merge, split, sign, redact, convert, OCR, compress, and more.",
-          "**Automation & workflows** - No-code pipelines direct in UI with APIs to process millions of PDFs.",
-          "**Enterprise‑grade** - SSO, auditing, and flexible on‑prem deployments."
+          "Everywhere you work - Desktop client, browser UI, and self-hosted server with a private API.",
+          "50+ PDF tools - Edit, merge, split, sign, redact, convert, OCR, compress, and more.",
+          "Automation & workflows - No-code pipelines direct in UI with APIs to process millions of PDFs.",
+          "Enterprise‑grade - SSO, auditing, and flexible on‑prem deployments."
         ],
         "quickStart": "docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf",
         "readmeExcerpt": "Stirling PDF - The Open-Source PDF Platform\nStirling PDF is a powerful, open-source PDF editing platform. Run it as a personal desktop app, in the browser, or deploy it on your own servers with a private API. Edit, sign, redact, convert, and automate PDFs without sending documents to external services.\n## Key Capabilities\n- **Everywhere you work** - Desktop client, browser UI, and self-hosted server with a private API.\n- **50+ PDF tools** - Edit, merge, split, sign, redact, convert, OCR, compress, and more.\n- **Automation & workflows** - No-code pipelines direct in UI with APIs to process millions of PDFs.\n- **Enterprise‑grade** - SSO, auditing, and flexible on‑prem deployments.\n- **Developer platform** - REST APIs available for nearly all tools to integrate into your existing systems.\n- *"
@@ -1635,7 +1635,7 @@
       "summary": {
         "oneLiner": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private ",
         "capabilities": [
-          "**Your own data.** Your record lives on your own server, and your data stays yours.",
+          "Your own data. Your record lives on your own server, and your data stays yours.",
           "Web Clipper for Chrome and Firefox saves pages, selections, and images to your memos as Markdown with a link to the source.",
           "Memogram is a Telegram bot that saves your messages and images to Memos.",
           "The API and MCP server connect Memos to your own scripts and AI tools."

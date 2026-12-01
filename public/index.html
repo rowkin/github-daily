@@ -29,6 +29,7 @@
       <div class="topbar-controls">
         <select id="monthSelect" class="select-ctrl" aria-label="选择归档月份"></select>
         <select id="dateSelect" class="select-ctrl" aria-label="选择日报日期"></select>
+        <button id="aiConfigBtn" class="select-ctrl" title="配置大模型 API">⚙️ AI 配置</button>
         <button id="themeToggle" class="icon-btn" title="切换深色/浅色主题" aria-label="切换主题">
           <span class="icon-light">🌙</span>
           <span class="icon-dark">☀️</span>
@@ -58,10 +59,13 @@
   <aside id="aiDrawer" class="ai-drawer" aria-hidden="true">
     <div class="drawer-header">
       <div>
-        <div class="drawer-badge">AI 项目分析助手</div>
+        <div class="drawer-badge">AI 项目分析助手 <span id="drawerModeBadge" class="mode-pill">自动模式</span></div>
         <h2 id="drawerRepoName" class="drawer-title">owner/repo</h2>
       </div>
-      <button id="closeDrawerBtn" class="icon-btn" aria-label="关闭抽屉">✕</button>
+      <div class="drawer-header-actions">
+        <button id="drawerConfigBtn" class="icon-btn" title="配置 AI 模型">⚙️</button>
+        <button id="closeDrawerBtn" class="icon-btn" aria-label="关闭抽屉">✕</button>
+      </div>
     </div>
 
     <div class="drawer-ext-links">
@@ -83,6 +87,40 @@
       <button type="submit" id="drawerSendBtn" class="btn-send">发送</button>
     </form>
   </aside>
+
+  <!-- AI 配置弹窗 -->
+  <div id="aiModalBackdrop" class="modal-backdrop" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="aiModalTitle">
+      <div class="modal-header">
+        <h3 id="aiModalTitle">⚙️ AI 问答模型配置</h3>
+        <button id="closeAiModalBtn" class="icon-btn" aria-label="关闭">✕</button>
+      </div>
+      <p class="modal-desc">配置仅保存在当前浏览器本地（localStorage），未填写 API Key 时将自动使用内置 Workers AI 或 README 实时解析。</p>
+      <div class="preset-row">
+        <button type="button" class="prompt-chip" data-preset="deepseek">DeepSeek</button>
+        <button type="button" class="prompt-chip" data-preset="openai">OpenAI</button>
+        <button type="button" class="prompt-chip" data-preset="siliconflow">硅基流动</button>
+      </div>
+      <form id="aiConfigForm" class="modal-form">
+        <label class="field">
+          <span>API Base URL</span>
+          <input id="aiBaseUrlInput" type="url" placeholder="https://api.deepseek.com/v1">
+        </label>
+        <label class="field">
+          <span>Model 名称</span>
+          <input id="aiModelInput" type="text" placeholder="deepseek-chat">
+        </label>
+        <label class="field">
+          <span>API Key</span>
+          <input id="aiApiKeyInput" type="password" placeholder="sk-...">
+        </label>
+        <div class="modal-actions">
+          <button type="button" id="clearAiConfigBtn" class="btn-link">清空恢复默认</button>
+          <button type="submit" class="btn-ai">保存配置</button>
+        </div>
+      </form>
+    </div>
+  </div>
 
   <script src="app.js" type="module"></script>
 </body>

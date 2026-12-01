@@ -28,6 +28,19 @@ async function fetchLiveReadme(fullName) {
   return '';
 }
 
+function cleanHeadingText(str = '') {
+  return String(str)
+    .replace(/^#+\s*/, '')
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&middot;/gi, '·')
+    .replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, '>')
+    .replace(/&amp;/gi, '&')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
 function buildFallbackAnswer(repo, question, context, readmeText) {
   const q = (question || '').toLowerCase();
   const lines = (readmeText || '')
@@ -44,18 +57,22 @@ function buildFallbackAnswer(repo, question, context, readmeText) {
     codeBlocks.push(match[1].trim().slice(0, 260));
   }
 
-  const headings = lines.filter((l) => /^#{1,3}\s+/.test(l)).slice(0, 8);
+  const headings = lines
+    .filter((l) => /^#{1,3}\s+/.test(l))
+    .map(cleanHeadingText)
+    .filter((h) => h.length > 1)
+    .slice(0, 8);
   const summaryCaps = context?.summary?.capabilities || [];
 
   const sections = [
     `### 📦 ${repo} 仓库实时解析`,
     context?.description ? `**项目简介**：${context.description}` : '',
     summaryCaps.length ? `**核心能力**：\n${summaryCaps.map((c) => `- ${c}`).join('\n')}` : '',
-    headings.length ? `**README 结构目录**：\n${headings.map((h) => `- ${h.replace(/^#+\s*/, '')}`).join('\n')}` : '',
+    headings.length ? `**README 结构目录**：\n${headings.map((h) => `- ${h}`).join('\n')}` : '',
     (q.includes('安装') || q.includes('运行') || q.includes('使用') || q.includes('start') || q.includes('install') || codeBlocks.length)
       ? `**参考命令 / 用法片段**：\n\`\`\`bash\n${codeBlocks[0] || context?.summary?.quickStart || `git clone https://github.com/${repo}.git`}\n\`\`\``
       : '',
-    `> 💡 当前未配置在线大模型密钥（\`AI_API_KEY\` / Cloudflare Workers AI），以上为实时抓取 \`README.md\` 的结构化解析。如需深度对话源码，可点击上方 **DeepWiki** 或 **GitIngest** 一键进入开源 AI 源码助手。`
+    `> 💡 当前使用内置 README 实时解析模式。如需大模型深度问答，可点击页面右上角「⚙️ AI 配置」填入自有 API Key，或点击上方 **DeepWiki** / **GitIngest** 一键进入开源 AI 源码助手。`
   ].filter(Boolean);
 
   return sections.join('\n\n');
@@ -94,11 +111,12 @@ ${(readmeText || repoCtx.summary?.readmeExcerpt || '暂无 README').slice(0, 450
 
 用户问题：${question}`;
 
-    // 1. 优先使用 OpenAI 兼容接口 (OpenAI / DeepSeek / 硅基流动等)
-    const apiKey = env?.AI_API_KEY || env?.OPENAI_API_KEY;
+    // 1. 优先使用用户前端传入的自定义 AI 配置，其次使用服务端环境变量
+    const clientAi = body.aiConfig || {};
+    const apiKey = (clientAi.apiKey || env?.AI_API_KEY || env?.OPENAI_API_KEY || '').trim();
     if (apiKey) {
-      const baseUrl = (env.AI_BASE_URL || 'https://api.openai.com/v1').replace(/\/$/, '');
-      const model = env.AI_MODEL || 'gpt-4o-mini';
+      const baseUrl = (clientAi.baseUrl || env?.AI_BASE_URL || 'https://api.openai.com/v1').replace(/\/$/, '');
+      const model = (clientAi.model || env?.AI_MODEL || 'gpt-4o-mini').trim();
       const aiRes = await fetch(`${baseUrl}/chat/completions`, {
         method: 'POST',
         headers: {
@@ -119,8 +137,11 @@ ${(readmeText || repoCtx.summary?.readmeExcerpt || '暂无 README').slice(0, 450
         const aiJson = await aiRes.json();
         const answer = aiJson?.choices?.[0]?.message?.content;
         if (answer) {
-          return jsonResponse({ answer, mode: 'llm', model });
+          return jsonResponse({ answer, mode: clientAi.apiKey ? 'custom-llm' : 'llm', model });
         }
+      } else {
+        const errText = await aiRes.text().catch(() => '');
+        return jsonResponse({ error: `大模型接口返回 HTTP ${aiRes.status}: ${errText.slice(0, 160)}` }, 502);
       }
     }
 

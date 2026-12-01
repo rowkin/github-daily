@@ -89,6 +89,21 @@ async function fetchReadmeText(fullName, defaultBranch = 'main') {
   return '';
 }
 
+function cleanMarkdownText(str = '') {
+  return String(str)
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/__([^_]+)__/g, '$1')
+    .replace(/`([^`]+)`/g, '$1')
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&middot;/gi, '·')
+    .replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, '>')
+    .replace(/&amp;/gi, '&')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
 export function extractCapabilitiesFromReadme(repo, readmeText) {
   const cleanLines = (readmeText || '')
     .replace(/```[\s\S]*?```/g, '')
@@ -100,7 +115,7 @@ export function extractCapabilitiesFromReadme(repo, readmeText) {
 
   const bullets = cleanLines
     .filter((l) => /^[-*•]\s+/.test(l))
-    .map((l) => l.replace(/^[-*•]\s+/, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').trim())
+    .map((l) => cleanMarkdownText(l.replace(/^[-*•]\s+/, '')))
     .filter((l) => l.length >= 12 && l.length <= 140)
     .slice(0, 4);
 
