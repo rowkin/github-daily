@@ -1,0 +1,22 @@
+{
+  "name": "github-daily",
+  "version": "1.0.0",
+  "description": "GitHub 每日热点项目聚合、仓库能力速览、按月归档与 AI 问答助手站点",
+  "type": "module",
+  "scripts": {
+    "crawl": "node scripts/crawl.mjs",
+    "build": "node scripts/build.mjs",
+    "dev": "npx wrangler pages dev dist --compatibility-date=2025-01-01",
+    "test": "node --test tests/*.test.mjs",
+    "deploy": "npm run build && npx wrangler pages deploy dist --project-name=github-daily"
+  },
+  "keywords": [
+    "github",
+    "trending",
+    "daily",
+    "ai-assistant",
+    "cloudflare-pages"
+  ],
+  "author": "79team",
+  "license": "MIT"
+}

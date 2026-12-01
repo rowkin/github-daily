@@ -1,0 +1,7 @@
+name = "github-daily"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "dist"
+
+# 如需使用 Cloudflare Workers AI 免费额度作为 /api/ask 后端，可取消下方注释：
+# [ai]
+# binding = "AI"

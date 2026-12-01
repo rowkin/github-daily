@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub 日报 · 热点项目与 AI 能力速览</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-logo">⚡</span>
+        <div>
+          <h1 class="brand-title">GitHub Daily</h1>
+          <p class="brand-sub">热点追踪 · 能力速览 · 月度归档 · AI 问答</p>
+        </div>
+      </div>
+
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input id="searchInput" type="search" placeholder="全局搜索项目名、能力描述、语言、标签..." autocomplete="off">
+        <label class="search-scope" title="勾选后将按需加载全部历史月份索引">
+          <input type="checkbox" id="searchAllMonths">
+          <span>跨月搜索</span>
+        </label>
+      </div>
+
+      <div class="topbar-controls">
+        <select id="monthSelect" class="select-ctrl" aria-label="选择归档月份"></select>
+        <select id="dateSelect" class="select-ctrl" aria-label="选择日报日期"></select>
+        <button id="themeToggle" class="icon-btn" title="切换深色/浅色主题" aria-label="切换主题">
+          <span class="icon-light">🌙</span>
+          <span class="icon-dark">☀️</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+    <!-- 热点分类栏 -->
+    <section class="toolbar">
+      <div id="hotspotTabs" class="hotspot-tabs" role="tablist"></div>
+      <div class="meta-stats" id="metaStats">正在加载日报数据...</div>
+    </section>
+
+    <!-- 搜索结果提示条 -->
+    <div id="searchBanner" class="search-banner" hidden></div>
+
+    <!-- 项目卡片列表 -->
+    <section id="repoGrid" class="repo-grid">
+      <div class="empty-state">正在加载 GitHub 热点项目...</div>
+    </section>
+  </main>
+
+  <!-- AI 问答抽屉 -->
+  <div id="drawerBackdrop" class="drawer-backdrop" hidden></div>
+  <aside id="aiDrawer" class="ai-drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <div class="drawer-badge">AI 项目分析助手</div>
+        <h2 id="drawerRepoName" class="drawer-title">owner/repo</h2>
+      </div>
+      <button id="closeDrawerBtn" class="icon-btn" aria-label="关闭抽屉">✕</button>
+    </div>
+
+    <div class="drawer-ext-links">
+      <a id="drawerGithubLink" href="#" target="_blank" rel="noopener" class="ext-pill">GitHub 原仓 ↗</a>
+      <a id="drawerDeepwikiLink" href="#" target="_blank" rel="noopener" class="ext-pill is-accent">DeepWiki 源码对话 ↗</a>
+      <a id="drawerGitingestLink" href="#" target="_blank" rel="noopener" class="ext-pill">GitIngest 上下文 ↗</a>
+    </div>
+
+    <div class="drawer-prompts">
+      <button class="prompt-chip" data-q="请总结这个项目的核心能力、技术架构与亮点">✨ 核心能力与架构</button>
+      <button class="prompt-chip" data-q="如何在本地快速安装、配置和运行这个项目？">🚀 快速上手命令</button>
+      <button class="prompt-chip" data-q="这个项目适合什么业务场景？有哪些局限或注意事项？">🎯 适用场景与局限</button>
+    </div>
+
+    <div id="drawerMessages" class="drawer-messages"></div>
+
+    <form id="drawerForm" class="drawer-form">
+      <input id="drawerInput" type="text" placeholder="针对该仓库提问，例如：支持哪些模型或部署方式？" required>
+      <button type="submit" id="drawerSendBtn" class="btn-send">发送</button>
+    </form>
+  </aside>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

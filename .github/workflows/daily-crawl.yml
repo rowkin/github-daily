@@ -1,0 +1,46 @@
+name: Daily GitHub Trending Crawl
+
+on:
+  schedule:
+    - cron: '30 0 * * *' # 每天北京时间 08:30 自动抓取
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  crawl-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run daily GitHub crawl
+        env:
+          GH_PAT: ${{ secrets.GITHUB_TOKEN }}
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_BASE_URL: ${{ secrets.AI_BASE_URL }}
+          AI_MODEL: ${{ secrets.AI_MODEL }}
+        run: npm run crawl
+
+      - name: Run tests & build
+        run: |
+          npm test
+          npm run build
+
+      - name: Commit & push monthly archive
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(data): update daily github archive $(date -u +'%Y-%m-%d')"
+            git push
+          else
+            echo "No data changes to commit."
+          fi
