@@ -29,7 +29,8 @@
       <div class="topbar-controls">
         <select id="monthSelect" class="select-ctrl" aria-label="选择归档月份"></select>
         <select id="dateSelect" class="select-ctrl" aria-label="选择日报日期"></select>
-        <button id="aiConfigBtn" class="select-ctrl" title="配置大模型 API">⚙️ AI 配置</button>
+        <button id="favoritesBtn" class="select-ctrl" title="查看已收藏项目并同步到 NoteFlow / 知识库">⭐ 收藏夹 (<span id="favCountBadge">0</span>)</button>
+        <button id="aiConfigBtn" class="select-ctrl" title="配置大模型 API 与同步令牌">⚙️ 配置</button>
         <button id="themeToggle" class="icon-btn" title="切换深色/浅色主题" aria-label="切换主题">
           <span class="icon-light">🌙</span>
           <span class="icon-dark">☀️</span>
@@ -88,14 +89,14 @@
     </form>
   </aside>
 
-  <!-- AI 配置弹窗 -->
+  <!-- AI & 同步配置弹窗 -->
   <div id="aiModalBackdrop" class="modal-backdrop" hidden>
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="aiModalTitle">
       <div class="modal-header">
-        <h3 id="aiModalTitle">⚙️ AI 问答模型配置</h3>
+        <h3 id="aiModalTitle">⚙️ AI 模型与知识同步配置</h3>
         <button id="closeAiModalBtn" class="icon-btn" aria-label="关闭">✕</button>
       </div>
-      <p class="modal-desc">配置仅保存在当前浏览器本地（localStorage），未填写 API Key 时将自动使用内置 Workers AI 或 README 实时解析。</p>
+      <p class="modal-desc">所有配置仅保存在当前浏览器本地（localStorage）。未填 AI Key 时默认使用 Cloudflare Workers AI。</p>
       <div class="preset-row">
         <button type="button" class="prompt-chip" data-preset="deepseek">DeepSeek</button>
         <button type="button" class="prompt-chip" data-preset="openai">OpenAI</button>
@@ -103,17 +104,32 @@
       </div>
       <form id="aiConfigForm" class="modal-form">
         <label class="field">
-          <span>API Base URL</span>
+          <span>AI Base URL</span>
           <input id="aiBaseUrlInput" type="url" placeholder="https://api.deepseek.com/v1">
         </label>
         <label class="field">
-          <span>Model 名称</span>
+          <span>AI Model 名称</span>
           <input id="aiModelInput" type="text" placeholder="deepseek-chat">
         </label>
         <label class="field">
-          <span>API Key</span>
+          <span>AI API Key</span>
           <input id="aiApiKeyInput" type="password" placeholder="sk-...">
         </label>
+        <hr class="modal-divider">
+        <label class="field">
+          <span>GitHub PAT（用于一键同步 NoteFlow / 知识库，需 repo 权限）</span>
+          <input id="syncGithubTokenInput" type="password" placeholder="ghp_... 或 github_pat_...">
+        </label>
+        <div class="field-row-2">
+          <label class="field">
+            <span>NoteFlow 仓库</span>
+            <input id="syncNoteflowRepoInput" type="text" placeholder="rowkin/noteflow-data">
+          </label>
+          <label class="field">
+            <span>知识库仓库</span>
+            <input id="syncKbRepoInput" type="text" placeholder="rowkin/knowledge-base">
+          </label>
+        </div>
         <div class="modal-actions">
           <button type="button" id="clearAiConfigBtn" class="btn-link">清空恢复默认</button>
           <button type="submit" class="btn-ai">保存配置</button>
@@ -121,6 +137,22 @@
       </form>
     </div>
   </div>
+
+  <!-- 收藏归类与沉淀抽屉 -->
+  <div id="favBackdrop" class="drawer-backdrop" hidden></div>
+  <aside id="favDrawer" class="ai-drawer fav-drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <div class="drawer-badge">收藏归类 · 沉淀入库</div>
+        <h2 class="drawer-title">⭐ 我的热门项目收藏夹</h2>
+      </div>
+      <button id="closeFavDrawerBtn" class="icon-btn" aria-label="关闭收藏夹">✕</button>
+    </div>
+
+    <div id="favCategoryTabs" class="drawer-prompts"></div>
+
+    <div id="favList" class="drawer-messages"></div>
+  </aside>
 
   <script src="app.js" type="module"></script>
 </body>
