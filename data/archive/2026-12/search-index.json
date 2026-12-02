@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-01T08:45:16.797Z",
+  "updatedAt": "2026-12-02T08:43:05.348Z",
   "items": [
     {
       "full_name": "codecrafters-io/build-your-own-x",
@@ -8,7 +8,7 @@
       "description": "Master programming by recreating your favorite technologies from scratch.",
       "oneLiner": "Master programming by recreating your favorite technologies from scratch.",
       "language": "Markdown",
-      "stars": 566659,
+      "stars": 566894,
       "hotspots": [
         "trending"
       ],
@@ -20,7 +20,7 @@
         "tutorial-exercises",
         "tutorials"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -29,7 +29,7 @@
       "description": "A collective list of free APIs",
       "oneLiner": "A collective list of free APIs",
       "language": "Python",
-      "stars": 502327,
+      "stars": 502515,
       "hotspots": [
         "trending"
       ],
@@ -41,7 +41,7 @@
         "free",
         "list"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -50,7 +50,7 @@
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
       "oneLiner": "Reverse engineer anything with agents, from app behavior down to native binaries.",
       "language": "TypeScript",
-      "stars": 485273,
+      "stars": 486555,
       "hotspots": [
         "dev-tools",
         "frontend",
@@ -64,7 +64,7 @@
         "cli",
         "cpp"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -73,7 +73,7 @@
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "oneLiner": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "language": "TypeScript",
-      "stars": 459794,
+      "stars": 459842,
       "hotspots": [
         "frontend",
         "trending"
@@ -86,7 +86,7 @@
         "d3",
         "education"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -95,7 +95,7 @@
       "description": ":books: Freely available programming books",
       "oneLiner": ":books: Freely available programming books",
       "language": "Python",
-      "stars": 402775,
+      "stars": 403000,
       "hotspots": [
         "trending"
       ],
@@ -106,7 +106,7 @@
         "list",
         "resource"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -115,7 +115,7 @@
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "oneLiner": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "language": "TypeScript",
-      "stars": 395487,
+      "stars": 395547,
       "hotspots": [
         "trending"
       ],
@@ -127,7 +127,7 @@
         "openclaw",
         "own-your-data"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -136,7 +136,7 @@
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "oneLiner": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "language": "TypeScript",
-      "stars": 373128,
+      "stars": 373190,
       "hotspots": [
         "trending"
       ],
@@ -148,7 +148,7 @@
         "dba-roadmap",
         "developer-roadmap"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -157,7 +157,7 @@
       "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
       "oneLiner": "A list of Free Software network services and web applications which can be hosted on your own servers",
       "language": "Unknown",
-      "stars": 342125,
+      "stars": 342419,
       "hotspots": [
         "trending"
       ],
@@ -169,7 +169,7 @@
         "hosting",
         "privacy"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -178,7 +178,7 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "oneLiner": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
-      "stars": 313925,
+      "stars": 314808,
       "hotspots": [
         "ai-agent"
       ],
@@ -190,7 +190,7 @@
         "developer-tools",
         "llm"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -199,7 +199,7 @@
       "description": "The agent that grows with you",
       "oneLiner": "The agent that grows with you",
       "language": "Python",
-      "stars": 267381,
+      "stars": 267620,
       "hotspots": [
         "ai-agent"
       ],
@@ -211,7 +211,7 @@
         "chatgpt",
         "claude"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -220,7 +220,7 @@
       "description": "The library for web and native user interfaces.",
       "oneLiner": "The library for web and native user interfaces.",
       "language": "JavaScript",
-      "stars": 252998,
+      "stars": 253036,
       "hotspots": [
         "frontend"
       ],
@@ -232,7 +232,7 @@
         "react",
         "ui"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -241,7 +241,7 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "oneLiner": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars": 214009,
+      "stars": 214827,
       "hotspots": [
         "ai-agent"
       ],
@@ -253,7 +253,7 @@
         "ai-search",
         "crawler"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -262,7 +262,7 @@
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "oneLiner": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "language": "TypeScript",
-      "stars": 212681,
+      "stars": 212818,
       "hotspots": [
         "dev-tools"
       ],
@@ -274,7 +274,7 @@
         "data-flow",
         "development"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -283,7 +283,7 @@
       "description": "A feature-rich command-line audio/video downloader",
       "oneLiner": "A feature-rich command-line audio/video downloader",
       "language": "Python",
-      "stars": 211993,
+      "stars": 212282,
       "hotspots": [
         "dev-tools"
       ],
@@ -295,7 +295,7 @@
         "youtube-dl",
         "youtube-downloader"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -304,7 +304,7 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "oneLiner": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "stars": 202492,
+      "stars": 203217,
       "hotspots": [
         "ai-agent"
       ],
@@ -316,7 +316,7 @@
         "claude-code-plugin",
         "cursor-rules"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -325,7 +325,7 @@
       "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
       "oneLiner": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, ",
       "language": "Shell",
-      "stars": 190976,
+      "stars": 191050,
       "hotspots": [
         "dev-tools"
       ],
@@ -337,7 +337,7 @@
         "oh-my-zsh-theme",
         "ohmyzsh"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -346,7 +346,7 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "oneLiner": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
-      "stars": 188687,
+      "stars": 188806,
       "hotspots": [
         "ai-agent"
       ],
@@ -358,7 +358,7 @@
         "golang",
         "gpt-oss"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -367,7 +367,7 @@
       "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
       "oneLiner": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
       "language": "Python",
-      "stars": 188239,
+      "stars": 188252,
       "hotspots": [
         "ai-agent"
       ],
@@ -379,7 +379,7 @@
         "autonomous-agents",
         "claude"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -388,7 +388,7 @@
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "oneLiner": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "language": "MDX",
-      "stars": 178989,
+      "stars": 179088,
       "hotspots": [
         "ai-agent"
       ],
@@ -400,7 +400,7 @@
         "chatgpt-prompts",
         "claude"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -409,7 +409,7 @@
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
       "oneLiner": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
       "language": "Python",
-      "stars": 169453,
+      "stars": 169504,
       "hotspots": [
         "ai-agent"
       ],
@@ -421,7 +421,7 @@
         "glm",
         "hacktoberfest"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -430,7 +430,7 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "oneLiner": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars": 156587,
+      "stars": 157191,
       "hotspots": [
         "frontend"
       ],
@@ -442,7 +442,7 @@
         "codex",
         "command-line"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -451,7 +451,7 @@
       "description": "The React Framework",
       "oneLiner": "The React Framework",
       "language": "JavaScript",
-      "stars": 143870,
+      "stars": 143907,
       "hotspots": [
         "frontend"
       ],
@@ -463,7 +463,7 @@
         "hybrid",
         "nextjs"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -472,7 +472,7 @@
       "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
       "oneLiner": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
       "language": "TypeScript",
-      "stars": 129600,
+      "stars": 129734,
       "hotspots": [
         "frontend"
       ],
@@ -484,7 +484,7 @@
         "generative-ai",
         "generative-ui"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -493,7 +493,7 @@
       "description": "A framework for building native applications using React",
       "oneLiner": "A framework for building native applications using React",
       "language": "C++",
-      "stars": 127033,
+      "stars": 127038,
       "hotspots": [
         "frontend"
       ],
@@ -505,7 +505,7 @@
         "mobile",
         "mobile-development"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -514,7 +514,7 @@
       "description": "Hunt down social media accounts by username across social networks",
       "oneLiner": "Hunt down social media accounts by username across social networks",
       "language": "Python",
-      "stars": 119807,
+      "stars": 120202,
       "hotspots": [
         "dev-tools"
       ],
@@ -526,7 +526,7 @@
         "hacktoberfest",
         "information-gathering"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -535,7 +535,7 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "oneLiner": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
-      "stars": 116320,
+      "stars": 116571,
       "hotspots": [
         "dev-tools"
       ],
@@ -547,7 +547,7 @@
         "bilibili",
         "claude-code"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -556,7 +556,7 @@
       "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
       "oneLiner": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
       "language": "TypeScript",
-      "stars": 109468,
+      "stars": 109516,
       "hotspots": [
         "dev-tools"
       ],
@@ -568,7 +568,7 @@
         "gemini-api",
         "mcp-client"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -577,7 +577,7 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "oneLiner": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
-      "stars": 105704,
+      "stars": 105834,
       "hotspots": [
         "frontend"
       ],
@@ -589,7 +589,7 @@
         "home-assistant",
         "home-automation"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -598,7 +598,7 @@
       "description": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
       "oneLiner": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
       "language": "TypeScript",
-      "stars": 97822,
+      "stars": 97891,
       "hotspots": [
         "infra"
       ],
@@ -610,7 +610,7 @@
         "pdf-converter",
         "pdf-editor"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -619,7 +619,7 @@
       "description": "A fancy self-hosted monitoring tool",
       "oneLiner": "A fancy self-hosted monitoring tool",
       "language": "JavaScript",
-      "stars": 95081,
+      "stars": 95114,
       "hotspots": [
         "infra"
       ],
@@ -631,7 +631,7 @@
         "self-hosted",
         "selfhosted"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -640,7 +640,7 @@
       "description": "🙌 OpenHands: AI-Driven Development",
       "oneLiner": "🙌 OpenHands: AI-Driven Development",
       "language": "TypeScript",
-      "stars": 94666,
+      "stars": 94731,
       "hotspots": [
         "dev-tools"
       ],
@@ -652,7 +652,7 @@
         "cli",
         "developer-tools"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -661,7 +661,7 @@
       "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
       "oneLiner": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/",
       "language": "Go",
-      "stars": 81723,
+      "stars": 81735,
       "hotspots": [
         "infra"
       ],
@@ -673,7 +673,7 @@
         "database",
         "devops"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -682,7 +682,7 @@
       "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
       "oneLiner": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
       "language": "Go",
-      "stars": 72338,
+      "stars": 72339,
       "hotspots": [
         "infra"
       ],
@@ -692,7 +692,7 @@
         "go",
         "golang"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -701,7 +701,7 @@
       "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
       "oneLiner": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
       "language": "Rust",
-      "stars": 71910,
+      "stars": 71970,
       "hotspots": [
         "infra"
       ],
@@ -713,7 +713,7 @@
         "rust",
         "vaultwarden"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -722,7 +722,7 @@
       "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
       "oneLiner": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services ",
       "language": "PHP",
-      "stars": 67395,
+      "stars": 67492,
       "hotspots": [
         "infra"
       ],
@@ -734,7 +734,7 @@
         "docker-compose",
         "inertiajs"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -743,7 +743,7 @@
       "description": "The Cloud Native Application Proxy",
       "oneLiner": "The Cloud Native Application Proxy",
       "language": "Go",
-      "stars": 65864,
+      "stars": 65888,
       "hotspots": [
         "infra"
       ],
@@ -755,7 +755,7 @@
         "go",
         "golang"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     },
     {
@@ -764,7 +764,7 @@
       "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
       "oneLiner": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private ",
       "language": "TypeScript",
-      "stars": 64821,
+      "stars": 64834,
       "hotspots": [
         "infra"
       ],
@@ -776,7 +776,7 @@
         "memo",
         "microblog"
       ],
-      "lastDate": "2026-12-01",
+      "lastDate": "2026-12-02",
       "month": "2026-12"
     }
   ]
