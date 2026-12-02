@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-02T08:43:05.348Z",
+  "updatedAt": "2026-12-02T08:44:22.994Z",
   "items": [
     {
       "full_name": "codecrafters-io/build-your-own-x",
@@ -199,7 +199,7 @@
       "description": "The agent that grows with you",
       "oneLiner": "The agent that grows with you",
       "language": "Python",
-      "stars": 267620,
+      "stars": 267622,
       "hotspots": [
         "ai-agent"
       ],
@@ -283,7 +283,7 @@
       "description": "A feature-rich command-line audio/video downloader",
       "oneLiner": "A feature-rich command-line audio/video downloader",
       "language": "Python",
-      "stars": 212282,
+      "stars": 212283,
       "hotspots": [
         "dev-tools"
       ],
@@ -430,7 +430,7 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "oneLiner": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars": 157191,
+      "stars": 157194,
       "hotspots": [
         "frontend"
       ],
@@ -514,7 +514,7 @@
       "description": "Hunt down social media accounts by username across social networks",
       "oneLiner": "Hunt down social media accounts by username across social networks",
       "language": "Python",
-      "stars": 120202,
+      "stars": 120203,
       "hotspots": [
         "dev-tools"
       ],

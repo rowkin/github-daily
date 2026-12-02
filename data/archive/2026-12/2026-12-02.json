@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "month": "2026-12",
-  "generatedAt": "2026-12-02T08:43:05.348Z",
+  "generatedAt": "2026-12-02T08:44:22.994Z",
   "hotspots": [
     {
       "id": "ai-agent",
@@ -266,8 +266,8 @@
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "language": "TypeScript",
       "stars": 395547,
-      "forks": 83061,
-      "open_issues": 9629,
+      "forks": 83060,
+      "open_issues": 9631,
       "topics": [
         "ai",
         "assistant",
@@ -278,7 +278,7 @@
       ],
       "license": "MIT",
       "default_branch": "main",
-      "pushed_at": "2026-12-02T08:42:00Z",
+      "pushed_at": "2026-12-02T08:43:46Z",
       "hotspot": "trending",
       "hotspotLabel": "近期新锐飙升",
       "hotspots": [
@@ -440,9 +440,9 @@
       "html_url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 267620,
+      "stars": 267622,
       "forks": 60928,
-      "open_issues": 54029,
+      "open_issues": 54030,
       "topics": [
         "ai",
         "ai-agent",
@@ -572,8 +572,8 @@
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "language": "TypeScript",
       "stars": 212818,
-      "forks": 61723,
-      "open_issues": 1334,
+      "forks": 61724,
+      "open_issues": 1335,
       "topics": [
         "ai",
         "apis",
@@ -584,7 +584,7 @@
       ],
       "license": "NOASSERTION",
       "default_branch": "master",
-      "pushed_at": "2026-12-02T08:42:32Z",
+      "pushed_at": "2026-12-02T08:43:22Z",
       "hotspot": "dev-tools",
       "hotspotLabel": "开发效率 & CLI",
       "hotspots": [
@@ -615,7 +615,7 @@
       "html_url": "https://github.com/yt-dlp/yt-dlp",
       "description": "A feature-rich command-line audio/video downloader",
       "language": "Python",
-      "stars": 212282,
+      "stars": 212283,
       "forks": 18830,
       "open_issues": 2769,
       "topics": [
@@ -747,7 +747,7 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "stars": 188806,
-      "forks": 19329,
+      "forks": 19330,
       "open_issues": 4909,
       "topics": [
         "deepseek",
@@ -876,7 +876,7 @@
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
       "language": "Python",
       "stars": 169504,
-      "forks": 35368,
+      "forks": 35369,
       "open_issues": 1232,
       "topics": [
         "audio",
@@ -918,7 +918,7 @@
       "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars": 157191,
+      "stars": 157194,
       "forks": 16564,
       "open_issues": 90,
       "topics": [
@@ -1091,7 +1091,7 @@
       "html_url": "https://github.com/sherlock-project/sherlock",
       "description": "Hunt down social media accounts by username across social networks",
       "language": "Python",
-      "stars": 120202,
+      "stars": 120203,
       "forks": 13670,
       "open_issues": 454,
       "topics": [
