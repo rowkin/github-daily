@@ -1,0 +1,1652 @@
+{
+  "date": "2026-12-04",
+  "month": "2026-12",
+  "generatedAt": "2026-12-03T21:16:24.363Z",
+  "hotspots": [
+    {
+      "id": "ai-agent",
+      "label": "AI Agent & LLM",
+      "icon": "🤖",
+      "count": 8
+    },
+    {
+      "id": "dev-tools",
+      "label": "开发效率 & CLI",
+      "icon": "⚡",
+      "count": 8
+    },
+    {
+      "id": "frontend",
+      "label": "前端 & 全栈",
+      "icon": "🎨",
+      "count": 8
+    },
+    {
+      "id": "infra",
+      "label": "系统 & DevOps",
+      "icon": "🛠️",
+      "count": 8
+    },
+    {
+      "id": "trending",
+      "label": "近期新锐飙升",
+      "icon": "🔥",
+      "count": 8
+    }
+  ],
+  "totalRepos": 37,
+  "repos": [
+    {
+      "id": 132750724,
+      "full_name": "codecrafters-io/build-your-own-x",
+      "name": "build-your-own-x",
+      "owner": "codecrafters-io",
+      "avatar": "https://avatars.githubusercontent.com/u/58904235?v=4",
+      "html_url": "https://github.com/codecrafters-io/build-your-own-x",
+      "description": "Master programming by recreating your favorite technologies from scratch.",
+      "language": "Markdown",
+      "stars": 567252,
+      "forks": 52993,
+      "open_issues": 654,
+      "topics": [
+        "awesome-list",
+        "free",
+        "programming",
+        "tutorial-code",
+        "tutorial-exercises",
+        "tutorials"
+      ],
+      "license": "",
+      "default_branch": "master",
+      "pushed_at": "2026-11-19T05:32:02Z",
+      "hotspot": "trending",
+      "hotspotLabel": "近期新锐飙升",
+      "hotspots": [
+        "trending"
+      ],
+      "summary": {
+        "oneLiner": "Master programming by recreating your favorite technologies from scratch.",
+        "capabilities": [
+          "Augmented Reality",
+          "BitTorrent Client",
+          "Blockchain / Cryptocurrency",
+          "Command-Line Tool"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "[](https://codecrafters.io/github-banner)\n## Build your own &lt;insert-technology-here&gt;\nThis repository is a compilation of well-written, step-by-step guides for re-creating our favorite technologies from scratch.\n> *What I cannot create, I do not understand — Richard Feynman.*\nIt's a great way to learn.\n* [3D Renderer](#build-your-own-3d-renderer)\n* [AI Model](#build-your-own-ai-model)\n* [Augmented Reality](#build-your-own-augmented-reality)\n* [BitTorrent Client](#build-your-own-bittorrent-client)\n* [Blockchain / Cryptocurrency](#build-your-own-blockchain--cryptocurrency)\n* [Bot](#build-your-own-bot)\n* [Command-Line Tool](#build-your-own-command-line-tool)"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/codecrafters-io/build-your-own-x",
+        "gitingest": "https://gitingest.com/codecrafters-io/build-your-own-x"
+      }
+    },
+    {
+      "id": 54346799,
+      "full_name": "public-apis/public-apis",
+      "name": "public-apis",
+      "owner": "public-apis",
+      "avatar": "https://avatars.githubusercontent.com/u/51121562?v=4",
+      "html_url": "https://github.com/public-apis/public-apis",
+      "description": "A collective list of free APIs",
+      "language": "Python",
+      "stars": 502810,
+      "forks": 56780,
+      "open_issues": 3185,
+      "topics": [
+        "api",
+        "apis",
+        "dataset",
+        "development",
+        "free",
+        "list"
+      ],
+      "license": "MIT",
+      "default_branch": "master",
+      "pushed_at": "2026-12-02T21:04:06Z",
+      "hotspot": "trending",
+      "hotspotLabel": "近期新锐飙升",
+      "hotspots": [
+        "trending"
+      ],
+      "summary": {
+        "oneLiner": "A collective list of free APIs",
+        "capabilities": [
+          "Aviationstack",
+          "Positionstack",
+          "Mailboxlayer",
+          "Countrylayer"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "# APILayer Unified Suite is now Live! 🎉 🥳\n[APILayer unified suite](https://apilayer.com/products?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo) allows you to integrate production-grade REST APIs using **One Account, One Dashboard, and One API key.** Whether you need to geocode an address, validate an email, fetch a flight, pull stock market data, or scrape a search result.\n[Sign up](https://app.apilayer.com?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo) and start building today!\nFork our official [APILayer Postman Collection](https://www.postman.com/apilayer/apilayer/collection/2uo8qbu/apilayer-suite) and get started in under 60 seconds.\n### APIs Covered Under APILayer Suite!\n- [IPstack](https://apilayer.com/products/ipstack?utm_source=Github&u"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/public-apis/public-apis",
+        "gitingest": "https://gitingest.com/public-apis/public-apis"
+      }
+    },
+    {
+      "id": 1209966933,
+      "full_name": "morluto/rea",
+      "name": "rea",
+      "owner": "morluto",
+      "avatar": "https://avatars.githubusercontent.com/u/76467478?v=4",
+      "html_url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "language": "TypeScript",
+      "stars": 488431,
+      "forks": 118120,
+      "open_issues": 1186,
+      "topics": [
+        "agent-skills",
+        "ai",
+        "android",
+        "claude-code",
+        "cli",
+        "cpp"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-03T21:13:22Z",
+      "hotspot": "dev-tools",
+      "hotspotLabel": "开发效率 & CLI",
+      "hotspots": [
+        "dev-tools",
+        "frontend",
+        "trending"
+      ],
+      "summary": {
+        "oneLiner": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+        "capabilities": [
+          "Reverse engineer anything with agents, from app behavior down to native binaries.",
+          "核心技术栈：TypeScript",
+          "覆盖方向：agent-skills / ai / android / claude-code"
+        ],
+        "quickStart": "npx rea-agents setup",
+        "readmeExcerpt": "**English** · [简体中文](docs/readme/README_zh.md) · [繁體中文](docs/readme/README_zh-TW.md) · [日本語](docs/readme/README_ja.md) · [한국어](docs/readme/README_ko.md) · [Türkçe](docs/readme/README_tr.md) · [Русский](docs/readme/README_ru.md) · [Tiếng Việt](docs/readme/README_vi.md) · [ไทย](docs/readme/README_th.md) · [Deutsch](docs/readme/README_de.md) · [Español](docs/readme/README_es.md) · [Français](docs/readme/README_fr.md) · [Українська](docs/readme/README_uk.md) · [Polski](docs/readme/README_pl.md) · [Português (Brasil)](docs/readme/README_pt-BR.md) · [العربية](docs/readme/README_ar.md) · [فارسی](docs/readme/README_fa.md) · [Bahasa Indonesia](docs/readme/README_id.md) · [Italiano](docs/readme/README_it.md)\n· [Ελληνικά](docs/readme/README_el.md) · [മലയാളം](docs/readme/README_ml.md) · [Roman Urdu](d"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/morluto/rea",
+        "gitingest": "https://gitingest.com/morluto/rea"
+      }
+    },
+    {
+      "id": 28457823,
+      "full_name": "freeCodeCamp/freeCodeCamp",
+      "name": "freeCodeCamp",
+      "owner": "freeCodeCamp",
+      "avatar": "https://avatars.githubusercontent.com/u/9892522?v=4",
+      "html_url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "language": "TypeScript",
+      "stars": 459905,
+      "forks": 47365,
+      "open_issues": 149,
+      "topics": [
+        "careers",
+        "certification",
+        "community",
+        "curriculum",
+        "d3",
+        "education"
+      ],
+      "license": "BSD-3-Clause",
+      "default_branch": "main",
+      "pushed_at": "2026-12-03T16:21:30Z",
+      "hotspot": "frontend",
+      "hotspotLabel": "前端 & 全栈",
+      "hotspots": [
+        "frontend",
+        "trending"
+      ],
+      "summary": {
+        "oneLiner": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+        "capabilities": [
+          "Certifications",
+          "The Learning Platform",
+          "Reporting Bugs and Issues",
+          "Reporting Security Issues and Responsible Disclosure"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "[](https://www.freecodecamp.org/)\n[](https://www.firsttimersonly.com/)\n[](https://discord.gg/PRyKn3Vbay)\n[](https://insights.linuxfoundation.org/project/freecodecamp/repository/freecodecamp-freecodecamp)\n## freeCodeCamp.org's open-source codebase and curriculum\n[freeCodeCamp.org](https://www.freecodecamp.org) is a friendly community where you can learn to code for free. It is run by a [donor-supported 501(c)(3) charity](https://www.freecodecamp.org/donate) to help millions of busy adults transition into tech. Our community has already helped more than 100,000 people get their first developer job.\nOur full-stack web development and machine learning curriculum is completely free and self-paced. We have thousands of interactive coding challenges to help you expand your skills.\n## Table of Con"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/freeCodeCamp/freeCodeCamp",
+        "gitingest": "https://gitingest.com/freeCodeCamp/freeCodeCamp"
+      }
+    },
+    {
+      "id": 13491895,
+      "full_name": "EbookFoundation/free-programming-books",
+      "name": "free-programming-books",
+      "owner": "EbookFoundation",
+      "avatar": "https://avatars.githubusercontent.com/u/14127308?v=4",
+      "html_url": "https://github.com/EbookFoundation/free-programming-books",
+      "description": ":books: Freely available programming books",
+      "language": "Python",
+      "stars": 403150,
+      "forks": 67382,
+      "open_issues": 137,
+      "topics": [
+        "books",
+        "education",
+        "hacktoberfest",
+        "list",
+        "resource"
+      ],
+      "license": "CC-BY-4.0",
+      "default_branch": "main",
+      "pushed_at": "2026-12-03T17:15:48Z",
+      "hotspot": "trending",
+      "hotspotLabel": "近期新锐飙升",
+      "hotspots": [
+        "trending"
+      ],
+      "summary": {
+        "oneLiner": ":books: Freely available programming books",
+        "capabilities": [
+          ":books: Freely available programming books",
+          "核心技术栈：Python",
+          "覆盖方向：books / education / hacktoberfest / list"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "# List of Free Learning Resources In Many Languages\n[](https://github.com/sindresorhus/awesome)&#160;\n[](https://creativecommons.org/licenses/by/4.0/)&#160;\n[](https://github.com/EbookFoundation/free-programming-books/pulls?q=is%3Apr+is%3Amerged+created%3A2025-10-01..2025-10-31)\nSearch the list at [https://ebookfoundation.github.io/free-programming-books-search/](https://ebookfoundation.github.io/free-programming-books-search/) [](https://ebookfoundation.github.io/free-programming-books-search/).\nThis page is available as an easy-to-read website. Access it by clicking on [](https://ebookfoundation.github.io/free-programming-books/).\n## Intro\nThis list was originally a clone of [StackOverflow - List of Freely Available Programming Books](https://web.archive.org/web/20140606191453/https://st"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/EbookFoundation/free-programming-books",
+        "gitingest": "https://gitingest.com/EbookFoundation/free-programming-books"
+      }
+    },
+    {
+      "id": 1103012935,
+      "full_name": "openclaw/openclaw",
+      "name": "openclaw",
+      "owner": "openclaw",
+      "avatar": "https://avatars.githubusercontent.com/u/252820863?v=4",
+      "html_url": "https://github.com/openclaw/openclaw",
+      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "language": "TypeScript",
+      "stars": 395624,
+      "forks": 83071,
+      "open_issues": 9744,
+      "topics": [
+        "ai",
+        "assistant",
+        "crustacean",
+        "molty",
+        "openclaw",
+        "own-your-data"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-03T21:16:16Z",
+      "hotspot": "trending",
+      "hotspotLabel": "近期新锐飙升",
+      "hotspots": [
+        "trending"
+      ],
+      "summary": {
+        "oneLiner": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+        "capabilities": [
+          "The Gateway is the local control plane for sessions, tools, events, and channel connections.",
+          "The Control UI, CLI, and TUI connect to the Gateway.",
+          "Channels bring the assistant to WhatsApp, Telegram, Slack, Discord, Google Chat, Signal, iMessage, and other messaging services.",
+          "Companion apps and nodes add voice, Canvas, camera, screen, and device-local actions on supported platforms."
+        ],
+        "quickStart": "# macOS / Linux / WSL2",
+        "readmeExcerpt": "# OpenClaw 🦞 — Your assistant, on your devices, in your chats\nOpenClaw is an open-source AI assistant that runs on your own computer and meets you in the channels you already use: Discord, iMessage, Slack, Teams, Telegram, WhatsApp, and 20+ more, plus native apps for macOS, iOS, Android, Windows, and Linux. One Gateway runs it as a personal claw on a laptop or as a shared [multiplayer claw](https://docs.openclaw.ai/start/multiplayer); configuration is the only difference.\n**Yours, with no catch.** State, memory, and credentials live on your hardware. Models and agent harnesses (Claude, Codex, local models) are plugins you can swap without changing anything else. Your prompts go to the model provider and chat platforms you configure, plus any diagnostics export you enable yourself. OpenCla"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/openclaw/openclaw",
+        "gitingest": "https://gitingest.com/openclaw/openclaw"
+      }
+    },
+    {
+      "id": 85077558,
+      "full_name": "nilbuild/developer-roadmap",
+      "name": "developer-roadmap",
+      "owner": "nilbuild",
+      "avatar": "https://avatars.githubusercontent.com/u/4921183?v=4",
+      "html_url": "https://github.com/nilbuild/developer-roadmap",
+      "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+      "language": "TypeScript",
+      "stars": 373278,
+      "forks": 45627,
+      "open_issues": 7,
+      "topics": [
+        "angular-roadmap",
+        "backend-roadmap",
+        "blockchain-roadmap",
+        "computer-science",
+        "dba-roadmap",
+        "developer-roadmap"
+      ],
+      "license": "NOASSERTION",
+      "default_branch": "master",
+      "pushed_at": "2026-12-03T15:56:47Z",
+      "hotspot": "trending",
+      "hotspotLabel": "近期新锐飙升",
+      "hotspots": [
+        "trending"
+      ],
+      "summary": {
+        "oneLiner": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+        "capabilities": [
+          "Frontend Roadmap / Frontend Beginner Roadmap",
+          "Backend Roadmap / Backend Beginner Roadmap",
+          "DevOps Roadmap / DevOps Beginner Roadmap",
+          "DevSecOps Roadmap"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "roadmap.sh\nCommunity-driven roadmaps, articles and resources for developers\nRoadmaps are now interactive, you can click the nodes to read more about the topics.\n### [View all Roadmaps](https://roadmap.sh) &nbsp;&middot;&nbsp; [Best Practices](https://roadmap.sh/best-practices) &nbsp;&middot;&nbsp; [Questions](https://roadmap.sh/questions)\nHere is the list of available roadmaps with more being actively worked upon.\n> Have a look at the [get started](https://roadmap.sh/get-started) page that might help you pick up a path.\n- [Frontend Roadmap](https://roadmap.sh/frontend) / [Frontend Beginner Roadmap](https://roadmap.sh/frontend?r=frontend-beginner)\n- [Backend Roadmap](https://roadmap.sh/backend) / [Backend Beginner Roadmap](https://roadmap.sh/backend?r=backend-beginner)\n- [DevOps Roadmap](ht"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/nilbuild/developer-roadmap",
+        "gitingest": "https://gitingest.com/nilbuild/developer-roadmap"
+      }
+    },
+    {
+      "id": 36633370,
+      "full_name": "awesome-selfhosted/awesome-selfhosted",
+      "name": "awesome-selfhosted",
+      "owner": "awesome-selfhosted",
+      "avatar": "https://avatars.githubusercontent.com/u/24270415?v=4",
+      "html_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "language": "Unknown",
+      "stars": 342886,
+      "forks": 16035,
+      "open_issues": 0,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "cloud",
+        "free-software",
+        "hosting",
+        "privacy"
+      ],
+      "license": "NOASSERTION",
+      "default_branch": "master",
+      "pushed_at": "2026-12-03T13:59:04Z",
+      "hotspot": "trending",
+      "hotspotLabel": "近期新锐飙升",
+      "hotspots": [
+        "trending"
+      ],
+      "summary": {
+        "oneLiner": "A list of Free Software network services and web applications which can be hosted on your own servers",
+        "capabilities": [
+          "Archiving and Digital Preservation (DP)",
+          "Blogging Platforms",
+          "Booking and Scheduling",
+          "Bookmarks and Link Sharing"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "# Awesome-Selfhosted\n[](https://github.com/sindresorhus/awesome) [](https://github.com/awesome-selfhosted/awesome-selfhosted-data/issues/1) [](https://github.com/awesome-selfhosted/awesome-selfhosted-data/issues/1) [](https://liberapay.com/awesome-selfhosted/)\nSelf-hosting is the practice of hosting and managing applications on your own server(s) instead of consuming from [SaaSS](https://www.gnu.org/philosophy/who-does-that-server-really-serve.html) providers.\nThis is a list of [Free](https://en.wikipedia.org/wiki/Free_software) Software [network services](https://en.wikipedia.org/wiki/Network_service) and [web applications](https://en.wikipedia.org/wiki/Web_application) which can be hosted on your own server(s). Non-Free software is listed on the [Non-Free](https://github.com/awesome-self"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/awesome-selfhosted/awesome-selfhosted",
+        "gitingest": "https://gitingest.com/awesome-selfhosted/awesome-selfhosted"
+      }
+    },
+    {
+      "id": 1136590548,
+      "full_name": "affaan-m/ECC",
+      "name": "ECC",
+      "owner": "affaan-m",
+      "avatar": "https://avatars.githubusercontent.com/u/124439313?v=4",
+      "html_url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "stars": 315850,
+      "forks": 46284,
+      "open_issues": 270,
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-01T22:33:12Z",
+      "hotspot": "ai-agent",
+      "hotspotLabel": "AI Agent & LLM",
+      "hotspots": [
+        "ai-agent"
+      ],
+      "summary": {
+        "oneLiner": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+        "capabilities": [
+          "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+          "核心技术栈：JavaScript",
+          "覆盖方向：ai-agents / anthropic / claude / claude-code"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "Language:\nEnglish  |\nالعربية  |\nPortuguês (Brasil)  |\n简体中文  |\n繁體中文  |\n日本語  |\n한국어  |\nTürkçe  |\nРусский  |\nTiếng Việt  |\nไทย  |"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/affaan-m/ECC",
+        "gitingest": "https://gitingest.com/affaan-m/ECC"
+      }
+    },
+    {
+      "id": 1024554267,
+      "full_name": "NousResearch/hermes-agent",
+      "name": "hermes-agent",
+      "owner": "NousResearch",
+      "avatar": "https://avatars.githubusercontent.com/u/134168893?v=4",
+      "html_url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 268059,
+      "forks": 61057,
+      "open_issues": 54291,
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-03T21:15:29Z",
+      "hotspot": "ai-agent",
+      "hotspotLabel": "AI Agent & LLM",
+      "hotspots": [
+        "ai-agent"
+      ],
+      "summary": {
+        "oneLiner": "The agent that grows with you",
+        "capabilities": [
+          "The agent that grows with you",
+          "核心技术栈：Python",
+          "覆盖方向：ai / ai-agent / ai-agents / anthropic"
+        ],
+        "quickStart": "curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash",
+        "readmeExcerpt": "# Hermes Agent ☤\nHermes Agent  |  Hermes Desktop\n**The self-improving AI agent built by [Nous Research](https://nousresearch.com).** It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions. Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM.\nUse any model you want — [Nous Portal](https://portal.nousresearch.com), OpenRouter, OpenAI, your own endpoint, and [many others](https://hermes-agent.nousresearch.com/docs/integrations/providers). Switch with `hermes model` — no cod"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/NousResearch/hermes-agent",
+        "gitingest": "https://gitingest.com/NousResearch/hermes-agent"
+      }
+    },
+    {
+      "id": 10270250,
+      "full_name": "react/react",
+      "name": "react",
+      "owner": "react",
+      "avatar": "https://avatars.githubusercontent.com/u/102812?v=4",
+      "html_url": "https://github.com/react/react",
+      "description": "The library for web and native user interfaces.",
+      "language": "JavaScript",
+      "stars": 252715,
+      "forks": 51981,
+      "open_issues": 1699,
+      "topics": [
+        "declarative",
+        "frontend",
+        "javascript",
+        "library",
+        "react",
+        "ui"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-03T16:23:43Z",
+      "hotspot": "frontend",
+      "hotspotLabel": "前端 & 全栈",
+      "hotspots": [
+        "frontend"
+      ],
+      "summary": {
+        "oneLiner": "The library for web and native user interfaces.",
+        "capabilities": [
+          "Use Quick Start to get a taste of React.",
+          "Add React to an Existing Project to use as little or as much React as you need.",
+          "Create a New React App if you're looking for a powerful JavaScript toolchain.",
+          "Thinking in React"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "# [React](https://react.dev/) &middot; [](https://github.com/react/react/blob/main/LICENSE) [](https://www.npmjs.com/package/react) [](https://github.com/react/react/actions/workflows/runtime_build_and_test.yml) [](https://github.com/react/react/actions/workflows/compiler_typescript.yml) [](https://legacy.reactjs.org/docs/how-to-contribute.html#your-first-pull-request)\nReact is a JavaScript library for building user interfaces.\n* **Declarative:** React makes it painless to create interactive UIs. Design simple views for each state in your application, and React will efficiently update and render just the right components when your data changes. Declarative views make your code more predictable, simpler to understand, and easier to debug.\n* **Component-Based:** Build encapsulated components"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/react/react",
+        "gitingest": "https://gitingest.com/react/react"
+      }
+    },
+    {
+      "id": 787076358,
+      "full_name": "firecrawl/firecrawl",
+      "name": "firecrawl",
+      "owner": "firecrawl",
+      "avatar": "https://avatars.githubusercontent.com/u/135057108?v=4",
+      "html_url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars": 216169,
+      "forks": 11530,
+      "open_issues": 877,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-crawler",
+        "ai-scraping",
+        "ai-search",
+        "crawler"
+      ],
+      "license": "AGPL-3.0",
+      "default_branch": "main",
+      "pushed_at": "2026-12-03T20:34:25Z",
+      "hotspot": "ai-agent",
+      "hotspotLabel": "AI Agent & LLM",
+      "hotspots": [
+        "ai-agent"
+      ],
+      "summary": {
+        "oneLiner": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "capabilities": [
+          "Firecrawl Local. One binary on your own machine. Clean Markdown, an MCP server for your agent, and the Firecrawl API on localhost.",
+          "Firecrawl Cloud. Everything Local does, at scale, with nothing to run. Cloud adds search and Alexandria.",
+          "Self-hosting. Deploy the full Firecrawl server from apps/api on your own infrastructure.",
+          "Works on the real web. Handles JavaScript-heavy pages and dynamic apps."
+        ],
+        "quickStart": "npx -y firecrawl-cli@latest scrape https://firecrawl.dev",
+        "readmeExcerpt": "# **🔥 Firecrawl**\n**Knowledge infrastructure to make your agents smarter.**\nFirecrawl connects your agents to the web, and to [Alexandria](#alexandria), our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one key, and it works in the tools your agents already use.\nYou can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three.\n- **[Firecrawl Local](#firecrawl-local).** One binary on your own machine. Clean Markdown, an MCP server for your agent, and the Firecrawl API on localhost.\n- **[Firecrawl Cloud](#firecrawl-cloud).*"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/firecrawl/firecrawl",
+        "gitingest": "https://gitingest.com/firecrawl/firecrawl"
+      }
+    },
+    {
+      "id": 193215554,
+      "full_name": "n8n-io/n8n",
+      "name": "n8n",
+      "owner": "n8n-io",
+      "avatar": "https://avatars.githubusercontent.com/u/45487711?v=4",
+      "html_url": "https://github.com/n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "language": "TypeScript",
+      "stars": 213033,
+      "forks": 61739,
+      "open_issues": 1303,
+      "topics": [
+        "ai",
+        "apis",
+        "automation",
+        "cli",
+        "data-flow",
+        "development"
+      ],
+      "license": "NOASSERTION",
+      "default_branch": "master",
+      "pushed_at": "2026-12-03T21:08:35Z",
+      "hotspot": "dev-tools",
+      "hotspotLabel": "开发效率 & CLI",
+      "hotspots": [
+        "dev-tools"
+      ],
+      "summary": {
+        "oneLiner": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+        "capabilities": [
+          "AI-Native Automation Platform: Build and operationalize AI workflows and multi-step agents using your own data, models, and tools",
+          "From Prototype to Production: Design multi-step AI workflows with logic, tool use, human approvals, and full observability",
+          "Code When You Need It: Combine visual building with JavaScript, Python, and npm packages for advanced AI workflows",
+          "Enterprise-Ready AI: Self-host or deploy securely with role-based access, audit trails, and support for sensitive data"
+        ],
+        "quickStart": "curl -fsSL https://get.n8n.io | sh",
+        "readmeExcerpt": "# n8n – The Platform for AI Agents and Workflow Automation\nFair-code platform to build and deploy AI agents and workflows. Combine a visual canvas with custom code, run it self-hosted or in the [cloud](https://app.n8n.cloud/login), and connect to 1500+ integrations. AI automation you can trust with real work, from prototype to production.\n## Key Capabilities\n- **AI-Native Automation Platform**: Build and operationalize AI workflows and multi-step agents using your own data, models, and tools\n- **Model Flexibility, No Lock-In**: Connect to OpenAI, Anthropic, Google, or open-source models and switch providers without changing your architecture\n- **From Prototype to Production**: Design multi-step AI workflows with logic, tool use, human approvals, and full observability\n- **Code When You Nee"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/n8n-io/n8n",
+        "gitingest": "https://gitingest.com/n8n-io/n8n"
+      }
+    },
+    {
+      "id": 307260205,
+      "full_name": "yt-dlp/yt-dlp",
+      "name": "yt-dlp",
+      "owner": "yt-dlp",
+      "avatar": "https://avatars.githubusercontent.com/u/79589310?v=4",
+      "html_url": "https://github.com/yt-dlp/yt-dlp",
+      "description": "A feature-rich command-line audio/video downloader",
+      "language": "Python",
+      "stars": 212655,
+      "forks": 18866,
+      "open_issues": 2765,
+      "topics": [
+        "cli",
+        "downloader",
+        "python",
+        "sponsorblock",
+        "youtube-dl",
+        "youtube-downloader"
+      ],
+      "license": "Unlicense",
+      "default_branch": "master",
+      "pushed_at": "2026-12-03T17:53:42Z",
+      "hotspot": "dev-tools",
+      "hotspotLabel": "开发效率 & CLI",
+      "hotspots": [
+        "dev-tools"
+      ],
+      "summary": {
+        "oneLiner": "A feature-rich command-line audio/video downloader",
+        "capabilities": [
+          "INSTALLATION",
+          "Detailed instructions",
+          "Release Files",
+          "Dependencies"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "[](#readme)\n[](#installation \"Installation\")\n[](https://github.com/yt-dlp/yt-dlp/blob/master/pyproject.toml \"Python Version\")\n[](https://pypi.org/project/yt-dlp \"PyPI\")\n[](https://discord.gg/H5MNcFW63r \"Discord\")\n[](LICENSE \"License\")\n[](https://github.com/yt-dlp/yt-dlp/commits \"Commit History\")\nyt-dlp is a feature-rich command-line audio/video downloader with support for [thousands of sites](supportedsites.md). The project is a fork of [youtube-dl](https://github.com/ytdl-org/youtube-dl) based on the now inactive [youtube-dlc](https://github.com/blackjack4494/yt-dlc).\n* [INSTALLATION](#installation)\n* [Detailed instructions](https://github.com/yt-dlp/yt-dlp/wiki/Installation)\n* [Release Files](#release-files)\n* [Update](#update)"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/yt-dlp/yt-dlp",
+        "gitingest": "https://gitingest.com/yt-dlp/yt-dlp"
+      }
+    },
+    {
+      "id": 1266797999,
+      "full_name": "DietrichGebert/ponytail",
+      "name": "ponytail",
+      "owner": "DietrichGebert",
+      "avatar": "https://avatars.githubusercontent.com/u/137048761?v=4",
+      "html_url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "stars": 204247,
+      "forks": 11729,
+      "open_issues": 375,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-11-22T02:31:58Z",
+      "hotspot": "ai-agent",
+      "hotspotLabel": "AI Agent & LLM",
+      "hotspots": [
+        "ai-agent"
+      ],
+      "summary": {
+        "oneLiner": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "capabilities": [
+          "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "核心技术栈：JavaScript",
+          "覆盖方向：agent-skills / ai-agents / claude / claude-code"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "Ponytail\nHe says nothing. He writes one line. It works.\nPonytail 5: rebuilt from the ground up.\n-53% code &middot; -41% time &middot; -26% cost &middot; -45% tokens\nAnd yet: 98% of risky logic ships with a test.  Without Ponytail: 68%.\nBenchmarked in Claude Code, the same agent with and without the skill: 39 tasks including a real FastAPI + React repo, Opus 5.5, 5 runs each.  Details .\nEspañol  &middot;  한국어  &middot;  简体中文  &middot;  日本語\n## Already built with Ponytail\nYou know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, and replaces them with one.\nPonytail puts him inside your AI agent.\n## Numbers\nTwo things the chart does not show: in a blind comparison, Ponytail 5's replies beat the "
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/DietrichGebert/ponytail",
+        "gitingest": "https://gitingest.com/DietrichGebert/ponytail"
+      }
+    },
+    {
+      "id": 291137,
+      "full_name": "ohmyzsh/ohmyzsh",
+      "name": "ohmyzsh",
+      "owner": "ohmyzsh",
+      "avatar": "https://avatars.githubusercontent.com/u/22552083?v=4",
+      "html_url": "https://github.com/ohmyzsh/ohmyzsh",
+      "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
+      "language": "Shell",
+      "stars": 191112,
+      "forks": 27040,
+      "open_issues": 95,
+      "topics": [
+        "cli",
+        "cli-app",
+        "oh-my-zsh",
+        "oh-my-zsh-plugin",
+        "oh-my-zsh-theme",
+        "ohmyzsh"
+      ],
+      "license": "MIT",
+      "default_branch": "master",
+      "pushed_at": "2026-12-03T19:35:00Z",
+      "hotspot": "dev-tools",
+      "hotspotLabel": "开发效率 & CLI",
+      "hotspots": [
+        "dev-tools"
+      ],
+      "summary": {
+        "oneLiner": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, ",
+        "capabilities": [
+          "Getting Started",
+          "Operating System Compatibility",
+          "Prerequisites",
+          "Basic Installation"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "Oh My Zsh is an open source, community-driven framework for managing your [zsh](https://www.zsh.org/)\nconfiguration.\nSounds boring. Let's try again.\n**Oh My Zsh will not make you a 10x developer...but you may feel like one.**\nOnce installed, your terminal shell will become the talk of the town _or your money back!_ With each keystroke\nin your command prompt, you'll take advantage of the hundreds of powerful plugins and beautiful themes.\nStrangers will come up to you in cafés and ask you, _\"that is amazing! are you some sort of genius?\"_\nFinally, you'll begin to get the sort of attention that you have always felt you deserved. ...or maybe you'll\nuse the time that you're saving to start flossing more often. 😬\nTo learn more, visit [ohmyz.sh](https://ohmyz.sh), follow [@ohmyzsh](https://x.com"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/ohmyzsh/ohmyzsh",
+        "gitingest": "https://gitingest.com/ohmyzsh/ohmyzsh"
+      }
+    },
+    {
+      "id": 658928958,
+      "full_name": "ollama/ollama",
+      "name": "ollama",
+      "owner": "ollama",
+      "avatar": "https://avatars.githubusercontent.com/u/151674099?v=4",
+      "html_url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "language": "Go",
+      "stars": 189011,
+      "forks": 19367,
+      "open_issues": 4926,
+      "topics": [
+        "deepseek",
+        "gemma",
+        "glm",
+        "go",
+        "golang",
+        "gpt-oss"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-03T20:59:40Z",
+      "hotspot": "ai-agent",
+      "hotspotLabel": "AI Agent & LLM",
+      "hotspots": [
+        "ai-agent"
+      ],
+      "summary": {
+        "oneLiner": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+        "capabilities": [
+          "ollama-python",
+          "𝕏 (Twitter)",
+          "llama.cpp project founded by Georgi Gerganov.",
+          "CLI reference"
+        ],
+        "quickStart": "curl -fsSL https://ollama.com/install.sh | sh",
+        "readmeExcerpt": "# Ollama\nStart building with open models. Access the latest releases locally or in the cloud with complete privacy.\n## Download\n### macOS\nor [download manually](https://ollama.com/download/Ollama.dmg)\n### Windows\nor [download manually](https://ollama.com/download/OllamaSetup.exe)\n### Linux\n[Manual install instructions](https://docs.ollama.com/linux#manual-install)\n### Docker\nThe official [Ollama Docker image](https://hub.docker.com/r/ollama/ollama) `ollama/ollama` is available on Docker Hub.\n### Libraries"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/ollama/ollama",
+        "gitingest": "https://gitingest.com/ollama/ollama"
+      }
+    },
+    {
+      "id": 614765452,
+      "full_name": "Significant-Gravitas/AutoGPT",
+      "name": "AutoGPT",
+      "owner": "Significant-Gravitas",
+      "avatar": "https://avatars.githubusercontent.com/u/130738209?v=4",
+      "html_url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "language": "Python",
+      "stars": 188270,
+      "forks": 45808,
+      "open_issues": 850,
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "ai",
+        "ai-agents",
+        "artificial-intelligence",
+        "automation"
+      ],
+      "license": "NOASSERTION",
+      "default_branch": "master",
+      "pushed_at": "2026-12-03T21:15:31Z",
+      "hotspot": "ai-agent",
+      "hotspotLabel": "AI Agent & LLM",
+      "hotspots": [
+        "ai-agent"
+      ],
+      "summary": {
+        "oneLiner": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+        "capabilities": [
+          "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+          "核心技术栈：Python",
+          "覆盖方向：agentic-ai / agents / ai / ai-agents"
+        ],
+        "quickStart": "Give the first boot a few minutes, then open",
+        "readmeExcerpt": "AutoGPT — Your team of AI Experts\nBring in specialists for content, sales, research, and recurring work.\nBrief them in plain English. Let  Otto  coordinate.\nSign up for a trial\n·\nWatch the demo\n·\nMeet the Experts\n·\nPricing\n·\nSelf-host"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/Significant-Gravitas/AutoGPT",
+        "gitingest": "https://gitingest.com/Significant-Gravitas/AutoGPT"
+      }
+    },
+    {
+      "id": 574523116,
+      "full_name": "f/prompts.chat",
+      "name": "prompts.chat",
+      "owner": "f",
+      "avatar": "https://avatars.githubusercontent.com/u/196477?v=4",
+      "html_url": "https://github.com/f/prompts.chat",
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "language": "MDX",
+      "stars": 179197,
+      "forks": 22797,
+      "open_issues": 104,
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "awesome-list",
+        "chatgpt",
+        "chatgpt-prompts",
+        "claude"
+      ],
+      "license": "NOASSERTION",
+      "default_branch": "main",
+      "pushed_at": "2026-12-03T12:23:04Z",
+      "hotspot": "ai-agent",
+      "hotspotLabel": "AI Agent & LLM",
+      "hotspots": [
+        "ai-agent"
+      ],
+      "summary": {
+        "oneLiner": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+        "capabilities": [
+          "Profiles — User profiles have Bots and Teams tabs with counts.",
+          "Moderation — Bots and teams can be unlisted to hide them from public listings."
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "prompts.chat\nThe world's largest open-source prompt library for AI\nWorks with ChatGPT, Claude, Gemini, Llama, Mistral, and more\nformerly known as Awesome ChatGPT Prompts\n🌐 Browse Prompts  •\n📖 Read the Book  •\n📄 View on GitHub  •\n🚀 Self-Host\n🏆 Featured in  Forbes  ·\n🎓 Referenced by  Harvard ,  Columbia  ·\n📄  40+ academic citations  ·\n❤️  Most liked dataset  on Hugging Face"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/f/prompts.chat",
+        "gitingest": "https://gitingest.com/f/prompts.chat"
+      }
+    },
+    {
+      "id": 155220641,
+      "full_name": "huggingface/transformers",
+      "name": "transformers",
+      "owner": "huggingface",
+      "avatar": "https://avatars.githubusercontent.com/u/25720743?v=4",
+      "html_url": "https://github.com/huggingface/transformers",
+      "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+      "language": "Python",
+      "stars": 169585,
+      "forks": 35381,
+      "open_issues": 1235,
+      "topics": [
+        "audio",
+        "deep-learning",
+        "deepseek",
+        "gemma",
+        "glm",
+        "hacktoberfest"
+      ],
+      "license": "Apache-2.0",
+      "default_branch": "main",
+      "pushed_at": "2026-12-03T21:00:58Z",
+      "hotspot": "ai-agent",
+      "hotspotLabel": "AI Agent & LLM",
+      "hotspots": [
+        "ai-agent"
+      ],
+      "summary": {
+        "oneLiner": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+        "capabilities": [
+          "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+          "核心技术栈：Python",
+          "覆盖方向：audio / deep-learning / deepseek / gemma"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "English  |\n简体中文  |\n繁體中文  |\n한국어  |\nEspañol  |\n日本語  |\nहिन्दी  |\nमराठी  |\nРусский  |\nPortuguês  |\nతెలుగు  |\nFrançais  |"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/huggingface/transformers",
+        "gitingest": "https://gitingest.com/huggingface/transformers"
+      }
+    },
+    {
+      "id": 1106996539,
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "ui-ux-pro-max-skill",
+      "owner": "nextlevelbuilder",
+      "avatar": "https://avatars.githubusercontent.com/u/246974152?v=4",
+      "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 158152,
+      "forks": 16659,
+      "open_issues": 90,
+      "topics": [
+        "ai-skills",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "command-line"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-03T10:09:42Z",
+      "hotspot": "frontend",
+      "hotspotLabel": "前端 & 全栈",
+      "hotspots": [
+        "frontend"
+      ],
+      "summary": {
+        "oneLiner": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "capabilities": [
+          "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+          "核心技术栈：Python",
+          "覆盖方向：ai-skills / antigravity / claude / claude-code"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "# [UI UX Pro Max](https://uupm.cc)\n🇦🇿 Azərbaycanca  |\n🇮🇩 Bahasa Indonesia  |\n🇯🇵 日本語  |\n🇰🇷 한국어  |\n🇻🇳 Tiếng Việt  |\n🇨🇳 简体中文  |\n🇺🇸 English  |\n🇺🇦 Українська  |\n🇫🇷 Français  |\n🇮🇷 فارسی  |\n🇹🇷 Türkçe"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "gitingest": "https://gitingest.com/nextlevelbuilder/ui-ux-pro-max-skill"
+      }
+    },
+    {
+      "id": 70107786,
+      "full_name": "vercel/next.js",
+      "name": "next.js",
+      "owner": "vercel",
+      "avatar": "https://avatars.githubusercontent.com/u/14985020?v=4",
+      "html_url": "https://github.com/vercel/next.js",
+      "description": "The React Framework",
+      "language": "JavaScript",
+      "stars": 143946,
+      "forks": 32670,
+      "open_issues": 4147,
+      "topics": [
+        "blog",
+        "browser",
+        "compiler",
+        "components",
+        "hybrid",
+        "nextjs"
+      ],
+      "license": "MIT",
+      "default_branch": "canary",
+      "pushed_at": "2026-12-03T21:14:14Z",
+      "hotspot": "frontend",
+      "hotspotLabel": "前端 & 全栈",
+      "hotspots": [
+        "frontend"
+      ],
+      "summary": {
+        "oneLiner": "The React Framework",
+        "capabilities": [
+          "The React Framework",
+          "核心技术栈：JavaScript",
+          "覆盖方向：blog / browser / compiler / components"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": ""
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/vercel/next.js",
+        "gitingest": "https://gitingest.com/vercel/next.js"
+      }
+    },
+    {
+      "id": 585146387,
+      "full_name": "shadcn-ui/ui",
+      "name": "ui",
+      "owner": "shadcn-ui",
+      "avatar": "https://avatars.githubusercontent.com/u/139895814?v=4",
+      "html_url": "https://github.com/shadcn-ui/ui",
+      "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+      "language": "TypeScript",
+      "stars": 129897,
+      "forks": 11470,
+      "open_issues": 1745,
+      "topics": [
+        "ai",
+        "base-ui",
+        "components",
+        "gen-ui",
+        "generative-ai",
+        "generative-ui"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-03T16:24:24Z",
+      "hotspot": "frontend",
+      "hotspotLabel": "前端 & 全栈",
+      "hotspots": [
+        "frontend"
+      ],
+      "summary": {
+        "oneLiner": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+        "capabilities": [
+          "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+          "核心技术栈：TypeScript",
+          "覆盖方向：ai / base-ui / components / gen-ui"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "# shadcn/ui\nA set of beautifully designed components that you can customize, extend, and build on. Start here then make it your own. Open Source. Open Code. **Use this to build your own component library**.\n## Documentation\nVisit https://ui.shadcn.com/docs to view the documentation.\n## Contributing\nPlease read the [contributing guide](/CONTRIBUTING.md).\n## License\nLicensed under the [MIT license](./LICENSE.md)."
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/shadcn-ui/ui",
+        "gitingest": "https://gitingest.com/shadcn-ui/ui"
+      }
+    },
+    {
+      "id": 29028775,
+      "full_name": "react/react-native",
+      "name": "react-native",
+      "owner": "react",
+      "avatar": "https://avatars.githubusercontent.com/u/102812?v=4",
+      "html_url": "https://github.com/react/react-native",
+      "description": "A framework for building native applications using React",
+      "language": "C++",
+      "stars": 127036,
+      "forks": 25453,
+      "open_issues": 1521,
+      "topics": [
+        "android",
+        "app-framework",
+        "cross-platform",
+        "ios",
+        "mobile",
+        "mobile-development"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-03T19:04:47Z",
+      "hotspot": "frontend",
+      "hotspotLabel": "前端 & 全栈",
+      "hotspots": [
+        "frontend"
+      ],
+      "summary": {
+        "oneLiner": "A framework for building native applications using React",
+        "capabilities": [
+          "Native UI. React Native primitives render to native platform UI, meaning your app",
+          "React, everywhere. Declarative UI, components, hooks, and Suspense, reused",
+          "Introduction",
+          "Getting Started"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "Learn once, write anywhere:\nCreate native apps for Android, iOS, and more using React\nGetting Started\n·\nLearn the Basics\n·\nShowcase\n·\nContribute\n·\nCommunity\n·"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/react/react-native",
+        "gitingest": "https://gitingest.com/react/react-native"
+      }
+    },
+    {
+      "id": 162998479,
+      "full_name": "sherlock-project/sherlock",
+      "name": "sherlock",
+      "owner": "sherlock-project",
+      "avatar": "https://avatars.githubusercontent.com/u/48293496?v=4",
+      "html_url": "https://github.com/sherlock-project/sherlock",
+      "description": "Hunt down social media accounts by username across social networks",
+      "language": "Python",
+      "stars": 120758,
+      "forks": 13718,
+      "open_issues": 443,
+      "topics": [
+        "cli",
+        "cti",
+        "cybersecurity",
+        "forensics",
+        "hacktoberfest",
+        "information-gathering"
+      ],
+      "license": "MIT",
+      "default_branch": "master",
+      "pushed_at": "2026-12-03T05:16:42Z",
+      "hotspot": "dev-tools",
+      "hotspotLabel": "开发效率 & CLI",
+      "hotspots": [
+        "dev-tools"
+      ],
+      "summary": {
+        "oneLiner": "Hunt down social media accounts by username across social networks",
+        "capabilities": [
+          "Hunt down social media accounts by username across social networks",
+          "核心技术栈：Python",
+          "覆盖方向：cli / cti / cybersecurity / forensics"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": ""
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/sherlock-project/sherlock",
+        "gitingest": "https://gitingest.com/sherlock-project/sherlock"
+      }
+    },
+    {
+      "id": 1165277268,
+      "full_name": "Panniantong/Agent-Reach",
+      "name": "Agent-Reach",
+      "owner": "Panniantong",
+      "avatar": "https://avatars.githubusercontent.com/u/73925474?v=4",
+      "html_url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars": 116940,
+      "forks": 10559,
+      "open_issues": 180,
+      "topics": [
+        "agent-infrastructure",
+        "ai-agent",
+        "ai-search",
+        "automation",
+        "bilibili",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-11-24T12:25:18Z",
+      "hotspot": "dev-tools",
+      "hotspotLabel": "开发效率 & CLI",
+      "hotspots": [
+        "dev-tools"
+      ],
+      "summary": {
+        "oneLiner": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "capabilities": [
+          "要登录才能用的功能：在小红书搜笔记、在 X 查账号动态、读职位详情等。",
+          "视频里的内容：B站和 YouTube 的字幕，以及 YouTube 视频、小宇宙播客的语音转文字。",
+          "中文平台：B站、小红书、V2EX、雪球，通用搜索覆盖很差。",
+          "干净的结构化数据：雪球行情、V2EX 帖子和回复、GitHub 仓库和 issue，拿到的是整理好的内容。"
+        ],
+        "quickStart": "帮我安装 Agent Reach：https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md",
+        "readmeExcerpt": "👁️ Agent Reach\n让 AI Agent 够得着它自己上不去的互联网\n让你的 Agent 直接搜索和阅读 X、Reddit、YouTube、小红书……\n快速开始  ·  English\n💬 有问题、想要新平台、或者想看看别人怎么用？来  Discord  聊聊。\n## ❤️赞助商\n> [想出现在这里？](mailto:pnt01@foxmail.com)\n点击展开\nBright Data 亮数据  | 全球领先的数据采集基础设施。Scraper Studio 智能爬取器让你用自然语言一键生成爬虫，无需写代码；Unlocker 网站解锁器自动绕过反爬虫机制，轻松采集 Amazon、Google、LinkedIn、TikTok 等复杂网站数据。内置 350+ 现成 API 集成，覆盖电商、社交、搜索、地图等全品类数据源，直接调用开箱即用。1.5 亿+ 全球真实住宅 IP 保障采集稳定性。每月免费 5,000 次请求， 立即免费注册 。\nRapidProxy  是专为开发者打造的数据采集代理解决方案，提供稳定可靠的住宅代理服务。拥有 9000 万+ 全球住宅 IP，覆盖 200+ 国家和地区，支持智能轮换与精准地理定位，可用于网页抓取、AI 数据采集与训练、SEO 监控、电商数据分析等场景，帮助提升数据采集效率与稳定性。支持 Playwright、Selenium、Puppeteer 等主流自动化框架，流量永久有效，价格低至 $0.55/GB， 支持免费测试 。\nBrowserAct  支持从 Amazon、LinkedIn、X、Google Maps 等复杂网站提取你需要的任意数据。你只需用自然语言描述抓取需求，Agent 就会基于真实浏览器自动探索并测试页面流程，生成可靠、可复用的数据采集 Bot，并返回结构化结果。无需手动构建爬虫，无需编写代码。Browser"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/Panniantong/Agent-Reach",
+        "gitingest": "https://gitingest.com/Panniantong/Agent-Reach"
+      }
+    },
+    {
+      "id": 968197216,
+      "full_name": "google-gemini/gemini-cli",
+      "name": "gemini-cli",
+      "owner": "google-gemini",
+      "avatar": "https://avatars.githubusercontent.com/u/161781182?v=4",
+      "html_url": "https://github.com/google-gemini/gemini-cli",
+      "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "language": "TypeScript",
+      "stars": 109563,
+      "forks": 15074,
+      "open_issues": 787,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "cli",
+        "gemini",
+        "gemini-api",
+        "mcp-client"
+      ],
+      "license": "Apache-2.0",
+      "default_branch": "main",
+      "pushed_at": "2026-12-03T18:32:56Z",
+      "hotspot": "dev-tools",
+      "hotspotLabel": "开发效率 & CLI",
+      "hotspots": [
+        "dev-tools"
+      ],
+      "summary": {
+        "oneLiner": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+        "capabilities": [
+          "New stable releases will be published each week at UTC 20:00 on Tuesdays, this",
+          "New releases will be published each day at UTC 00:00. This will be all changes",
+          "Query and edit large codebases",
+          "Generate new apps from PDFs, images, or sketches using multimodal capabilities"
+        ],
+        "quickStart": "# Using npx (no installation required)",
+        "readmeExcerpt": "# Gemini CLI\n[](https://github.com/google-gemini/gemini-cli/actions/workflows/ci.yml)\n[](https://github.com/google-gemini/gemini-cli/actions/workflows/chained_e2e.yml)\n[](https://www.npmjs.com/package/@google/gemini-cli)\n[](https://github.com/google-gemini/gemini-cli/blob/main/LICENSE)\n[](https://codewiki.google/github.com/google-gemini/gemini-cli?utm_source=badge&utm_medium=github&utm_campaign=github.com/google-gemini/gemini-cli)\n> [!IMPORTANT]\n> **Read before installing — Gemini CLI status & tool guide**\n>\n> - **Enterprise Code Assist only:** Designed for **Gemini Code Assist Standard / Enterprise** licenses and **Code Assist for GitHub** on Google Cloud (your access remains unchanged).\n> - **No free tier or Google AI plans:** Free individual access and **Google AI Pro / Ultra** (Google "
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/google-gemini/gemini-cli",
+        "gitingest": "https://gitingest.com/google-gemini/gemini-cli"
+      }
+    },
+    {
+      "id": 997737944,
+      "full_name": "ruvnet/RuView",
+      "name": "RuView",
+      "owner": "ruvnet",
+      "avatar": "https://avatars.githubusercontent.com/u/2934394?v=4",
+      "html_url": "https://github.com/ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "language": "Rust",
+      "stars": 105982,
+      "forks": 13855,
+      "open_issues": 636,
+      "topics": [
+        "claude",
+        "claude-code",
+        "esp32",
+        "firmware",
+        "home-assistant",
+        "home-automation"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-03T18:14:18Z",
+      "hotspot": "frontend",
+      "hotspotLabel": "前端 & 全栈",
+      "hotspots": [
+        "frontend"
+      ],
+      "summary": {
+        "oneLiner": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+        "capabilities": [
+          "Presence and occupancy — detect people through walls, count them, track entries and exits",
+          "Vital signs — breathing rate and heart rate, contactless, while sleeping or sitting",
+          "Activity recognition — walking, sitting, gestures, falls — from temporal CSI patterns",
+          "Environment mapping — RF fingerprinting identifies rooms, detects moved furniture, spots new objects"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "# π RuView\n[](docs/user-guide.md)\nStart here\nHardware\nModels\nAI toolkit\nSmart home\nCognitum Seed\n## **See through walls with WiFi** ##\n**Turn ordinary WiFi into a spatial intelligence / sensing system.** Detect people, measure breathing and heart rate, track movement, and monitor rooms — through walls, in the dark, with no cameras or wearables. Just physics.\nWorks natively with the four major smart-home ecosystems: **[Home Assistant](docs/integrations/home-assistant.md)** via the HA-DISCO MQTT publisher, **[Apple Home & HomePod](docs/user-guide-apple-homepod.md)** as a discoverable HAP-1.1 bridge, **[Google Home](docs/integrations/home-assistant.md)** + **[Amazon Alexa](docs/integrations/home-assistant.md)** via the same HA bridge or a [Matter](docs/adr/ADR-122-bfld-ruview-ha-matter-exposu"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/ruvnet/RuView",
+        "gitingest": "https://gitingest.com/ruvnet/RuView"
+      }
+    },
+    {
+      "id": 594155488,
+      "full_name": "Stirling-Tools/Stirling-PDF",
+      "name": "Stirling-PDF",
+      "owner": "Stirling-Tools",
+      "avatar": "https://avatars.githubusercontent.com/u/139791695?v=4",
+      "html_url": "https://github.com/Stirling-Tools/Stirling-PDF",
+      "description": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
+      "language": "TypeScript",
+      "stars": 98032,
+      "forks": 9334,
+      "open_issues": 498,
+      "topics": [
+        "docker",
+        "hacktoberfest",
+        "java",
+        "pdf",
+        "pdf-converter",
+        "pdf-editor"
+      ],
+      "license": "NOASSERTION",
+      "default_branch": "main",
+      "pushed_at": "2026-12-03T20:22:25Z",
+      "hotspot": "infra",
+      "hotspotLabel": "系统 & DevOps",
+      "hotspots": [
+        "infra"
+      ],
+      "summary": {
+        "oneLiner": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
+        "capabilities": [
+          "Everywhere you work - Desktop client, browser UI, and self-hosted server with a private API.",
+          "50+ PDF tools - Edit, merge, split, sign, redact, convert, OCR, compress, and more.",
+          "Automation & workflows - No-code pipelines direct in UI with APIs to process millions of PDFs.",
+          "Enterprise‑grade - SSO, auditing, and flexible on‑prem deployments."
+        ],
+        "quickStart": "docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf",
+        "readmeExcerpt": "Stirling PDF - The Open-Source PDF Platform\nStirling PDF is a powerful, open-source PDF editing platform. Run it as a personal desktop app, in the browser, or deploy it on your own servers with a private API. Edit, sign, redact, convert, and automate PDFs without sending documents to external services.\n## Key Capabilities\n- **Everywhere you work** - Desktop client, browser UI, and self-hosted server with a private API.\n- **50+ PDF tools** - Edit, merge, split, sign, redact, convert, OCR, compress, and more.\n- **Automation & workflows** - No-code pipelines direct in UI with APIs to process millions of PDFs.\n- **Enterprise‑grade** - SSO, auditing, and flexible on‑prem deployments.\n- **Developer platform** - REST APIs available for nearly all tools to integrate into your existing systems.\n- *"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/Stirling-Tools/Stirling-PDF",
+        "gitingest": "https://gitingest.com/Stirling-Tools/Stirling-PDF"
+      }
+    },
+    {
+      "id": 382496361,
+      "full_name": "louislam/uptime-kuma",
+      "name": "uptime-kuma",
+      "owner": "louislam",
+      "avatar": "https://avatars.githubusercontent.com/u/1336778?v=4",
+      "html_url": "https://github.com/louislam/uptime-kuma",
+      "description": "A fancy self-hosted monitoring tool",
+      "language": "JavaScript",
+      "stars": 95165,
+      "forks": 8904,
+      "open_issues": 885,
+      "topics": [
+        "docker",
+        "monitor",
+        "monitoring",
+        "responsive",
+        "self-hosted",
+        "selfhosted"
+      ],
+      "license": "MIT",
+      "default_branch": "master",
+      "pushed_at": "2026-12-03T05:50:09Z",
+      "hotspot": "infra",
+      "hotspotLabel": "系统 & DevOps",
+      "hotspots": [
+        "infra"
+      ],
+      "summary": {
+        "oneLiner": "A fancy self-hosted monitoring tool",
+        "capabilities": [
+          "Fancy, Reactive, Fast UI/UX",
+          "Notifications via Telegram, Discord, Gotify, Slack, Pushover, Email (SMTP), and 90+ notification services, click here for the full list",
+          "20-second intervals",
+          "Multi Languages"
+        ],
+        "quickStart": "mkdir uptime-kuma",
+        "readmeExcerpt": "# Uptime Kuma\nUptime Kuma is an easy-to-use self-hosted monitoring tool.\n[](https://github.com/sponsors/louislam)\n## 🥔 Live Demo\nTry it!\nDemo Server (Location: Frankfurt - Germany):\nIt is a temporary live demo, all data will be deleted after 10 minutes. Sponsored by [Uptime Kuma Sponsors](https://github.com/louislam/uptime-kuma#%EF%B8%8F-sponsors).\n> [!WARNING]\n> Be careful - the top result in Google, uptimekuma.co, is not our official website, we don't control the website. I recommend following the installation guide in this GitHub repo.\n## ⭐ Features\n- Monitoring uptime for HTTP(s) / TCP / HTTP(s) Keyword / HTTP(s) Json Query / Websocket / Ping / DNS Record / Push / Steam Game Server / Docker Containers\n- Fancy, Reactive, Fast UI/UX"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/louislam/uptime-kuma",
+        "gitingest": "https://gitingest.com/louislam/uptime-kuma"
+      }
+    },
+    {
+      "id": 771302083,
+      "full_name": "OpenHands/OpenHands",
+      "name": "OpenHands",
+      "owner": "OpenHands",
+      "avatar": "https://avatars.githubusercontent.com/u/225919603?v=4",
+      "html_url": "https://github.com/OpenHands/OpenHands",
+      "description": "🙌 OpenHands: AI-Driven Development",
+      "language": "TypeScript",
+      "stars": 94827,
+      "forks": 12728,
+      "open_issues": 1284,
+      "topics": [
+        "agent",
+        "artificial-intelligence",
+        "chatgpt",
+        "claude-ai",
+        "cli",
+        "developer-tools"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-03T18:18:14Z",
+      "hotspot": "dev-tools",
+      "hotspotLabel": "开发效率 & CLI",
+      "hotspots": [
+        "dev-tools"
+      ],
+      "summary": {
+        "oneLiner": "🙌 OpenHands: AI-Driven Development",
+        "capabilities": [
+          "🙌 OpenHands: AI-Driven Development",
+          "核心技术栈：TypeScript",
+          "覆盖方向：agent / artificial-intelligence / chatgpt / claude-ai"
+        ],
+        "quickStart": "npm install -g @openhands/agent-canvas",
+        "readmeExcerpt": "Agent Canvas\nThe self-hosted developer control center for coding agents and automations.\nRun OpenHands, Claude Code, Codex, Gemini, Pi, OpenCode, or any ACP-compatible agent across local, remote, and cloud backends.\nQuickstart  |\nDocs  |\nSelf-Hosting  |\nACP Agents  |\nAutomations  |\nSlack\nOpenHands Agent Canvas turns your coding agents into a self-hosted, always-on engineering team. It's a developer control center for starting conversations and automating everyday tasks — like generating reports that publish to Slack or automatically decomposing GitHub issues into tasks.\nIt runs locally on your machine by default, but can connect to multiple “agent backends”, e.g. running agents in Docker containers, on VMs, or within your company infrastructure. You can optionally choose to run agents on O"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/OpenHands/OpenHands",
+        "gitingest": "https://gitingest.com/OpenHands/OpenHands"
+      }
+    },
+    {
+      "id": 10744183,
+      "full_name": "netdata/netdata",
+      "name": "netdata",
+      "owner": "netdata",
+      "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
+      "html_url": "https://github.com/netdata/netdata",
+      "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
+      "language": "Go",
+      "stars": 81769,
+      "forks": 6749,
+      "open_issues": 500,
+      "topics": [
+        "ai",
+        "anomaly-detection",
+        "dashboard",
+        "data-visualization",
+        "database",
+        "devops"
+      ],
+      "license": "GPL-3.0",
+      "default_branch": "master",
+      "pushed_at": "2026-12-03T19:34:12Z",
+      "hotspot": "infra",
+      "hotspotLabel": "系统 & DevOps",
+      "hotspots": [
+        "infra"
+      ],
+      "summary": {
+        "oneLiner": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/",
+        "capabilities": [
+          "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
+          "核心技术栈：Go",
+          "覆盖方向：ai / anomaly-detection / dashboard / data-visualization"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "Full-stack observability: the AI SRE that learns your stack!\nMetrics · Logs · Traces · Flows · Topology\nInfrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI\nOpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2,000+ integrations\nVisit our  Home Page\nMENU: **[WHO WE ARE](#who-we-are)** | **[KEY FEATURES](#key-features)** | **[GETTING STARTED](#getting-started)** | **[HOW IT WORKS](#how-it-works)** | **[FAQ](#faq)** | **[DOCS](#book-documentation)** | **[COMMUNITY](#tada-community)** | **[CONTRIBUTE](#pray-contribute)** | **[LICENSE](#scroll-license)**\n> [!WARNING]\n> People **get addicted to Netdata.**\n> Once you use it on your systems, *there's no going back.*\n[]()\n## WHO WE ARE\nNetdata is a full-stack observability platform: infrastructure, application performance mon"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/netdata/netdata",
+        "gitingest": "https://gitingest.com/netdata/netdata"
+      }
+    },
+    {
+      "id": 7691631,
+      "full_name": "moby/moby",
+      "name": "moby",
+      "owner": "moby",
+      "avatar": "https://avatars.githubusercontent.com/u/27259197?v=4",
+      "html_url": "https://github.com/moby/moby",
+      "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
+      "language": "Go",
+      "stars": 72344,
+      "forks": 19378,
+      "open_issues": 3980,
+      "topics": [
+        "containers",
+        "docker",
+        "go",
+        "golang"
+      ],
+      "license": "Apache-2.0",
+      "default_branch": "master",
+      "pushed_at": "2026-12-03T16:54:48Z",
+      "hotspot": "infra",
+      "hotspotLabel": "系统 & DevOps",
+      "hotspots": [
+        "infra"
+      ],
+      "summary": {
+        "oneLiner": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
+        "capabilities": [
+          "Modular: the project includes lots of components that have well-defined functions and APIs that work together.",
+          "Usable security: Moby provides secure defaults without compromising usability.",
+          "Developer focused: The APIs are intended to be functional and useful to build powerful tools."
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "The Moby Project\n================\n[](https://pkg.go.dev/github.com/moby/moby/v2)\n[](https://scorecard.dev/viewer/?uri=github.com/moby/moby)\n[](https://www.bestpractices.dev/projects/10989)\nMoby is an open-source project created by Docker to enable and accelerate software containerization.\nIt provides a \"Lego set\" of toolkit components, the framework for assembling them into custom container-based systems, and a place for all container enthusiasts and professionals to experiment and exchange ideas.\nComponents include container build tools, a container registry, orchestration tools, a runtime and more, and these can be used as building blocks in conjunction with other tools and projects.\n## Principles\nMoby is an open project guided by strong principles, aiming to be modular, flexible and wit"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/moby/moby",
+        "gitingest": "https://gitingest.com/moby/moby"
+      }
+    },
+    {
+      "id": 121898717,
+      "full_name": "dani-garcia/vaultwarden",
+      "name": "vaultwarden",
+      "owner": "dani-garcia",
+      "avatar": "https://avatars.githubusercontent.com/u/725423?v=4",
+      "html_url": "https://github.com/dani-garcia/vaultwarden",
+      "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
+      "language": "Rust",
+      "stars": 72063,
+      "forks": 3608,
+      "open_issues": 66,
+      "topics": [
+        "bitwarden",
+        "bitwarden-rs",
+        "docker",
+        "rocket",
+        "rust",
+        "vaultwarden"
+      ],
+      "license": "AGPL-3.0",
+      "default_branch": "main",
+      "pushed_at": "2026-12-02T22:39:27Z",
+      "hotspot": "infra",
+      "hotspotLabel": "系统 & DevOps",
+      "hotspots": [
+        "infra"
+      ],
+      "summary": {
+        "oneLiner": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
+        "capabilities": [
+          "Personal Vault",
+          "Website icons",
+          "Personal API Key",
+          "Organizations"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "An alternative server implementation of the Bitwarden Client API, written in Rust and compatible with [official Bitwarden clients](https://bitwarden.com/download/) [[disclaimer](#disclaimer)], perfect for self-hosted deployment where running the official resource-heavy service might not be ideal.\n[](https://github.com/dani-garcia/vaultwarden/releases/latest)\n[](https://github.com/dani-garcia/vaultwarden/pkgs/container/vaultwarden)\n[](https://hub.docker.com/r/vaultwarden/server)\n[](https://quay.io/repository/vaultwarden/server)\n[](https://github.com/dani-garcia/vaultwarden/graphs/contributors)\n[](https://github.com/dani-garcia/vaultwarden/network/members)\n[](https://github.com/dani-garcia/vaultwarden/stargazers)\n[](https://github.com/dani-garcia/vaultwarden/issues)\n[](https://github.com/dan"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/dani-garcia/vaultwarden",
+        "gitingest": "https://gitingest.com/dani-garcia/vaultwarden"
+      }
+    },
+    {
+      "id": 332880689,
+      "full_name": "coollabsio/coolify",
+      "name": "coolify",
+      "owner": "coollabsio",
+      "avatar": "https://avatars.githubusercontent.com/u/60715044?v=4",
+      "html_url": "https://github.com/coollabsio/coolify",
+      "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
+      "language": "PHP",
+      "stars": 67622,
+      "forks": 6197,
+      "open_issues": 50,
+      "topics": [
+        "coolify",
+        "databases",
+        "deployment",
+        "docker",
+        "docker-compose",
+        "inertiajs"
+      ],
+      "license": "Apache-2.0",
+      "default_branch": "main",
+      "pushed_at": "2026-12-03T21:12:23Z",
+      "hotspot": "infra",
+      "hotspotLabel": "系统 & DevOps",
+      "hotspots": [
+        "infra"
+      ],
+      "summary": {
+        "oneLiner": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services ",
+        "capabilities": [
+          "Choose your path — self-host or use Coolify Cloud",
+          "Start with self-hosted",
+          "Start with Coolify Cloud",
+          "Documentation"
+        ],
+        "quickStart": "curl -fsSL https://cdn.coollabs.io/coolify/install.sh | bash",
+        "readmeExcerpt": "[](https://github.com/coollabsio/coolify/releases)  [](https://coollabs.io/discord) [](https://github.com/coollabsio/coolify/commits)\n## What is Coolify?\nCoolify is an open-source, self-hostable platform for deploying **any application, database, or service** on your own servers. It is an alternative to Heroku, Netlify, and Vercel.\nIt gives you the experience of a managed cloud platform while running on infrastructure you control. This could be a VPS, a bare-metal server, a Raspberry Pi, or even an old laptop running Linux. You only need an SSH connection.\nYour configurations stay on your servers. If you stop using Coolify, your running resources continue to work and remain manageable.\nCoolify is fully free and open source, as described in our [philosophy](https://coolify.io/philosophy), w"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/coollabsio/coolify",
+        "gitingest": "https://gitingest.com/coollabsio/coolify"
+      }
+    },
+    {
+      "id": 42408804,
+      "full_name": "traefik/traefik",
+      "name": "traefik",
+      "owner": "traefik",
+      "avatar": "https://avatars.githubusercontent.com/u/14280338?v=4",
+      "html_url": "https://github.com/traefik/traefik",
+      "description": "The Cloud Native Application Proxy",
+      "language": "Go",
+      "stars": 65936,
+      "forks": 6337,
+      "open_issues": 1048,
+      "topics": [
+        "consul",
+        "docker",
+        "gateway",
+        "gatewayapi",
+        "go",
+        "golang"
+      ],
+      "license": "MIT",
+      "default_branch": "master",
+      "pushed_at": "2026-12-03T15:46:09Z",
+      "hotspot": "infra",
+      "hotspotLabel": "系统 & DevOps",
+      "hotspots": [
+        "infra"
+      ],
+      "summary": {
+        "oneLiner": "The Cloud Native Application Proxy",
+        "capabilities": [
+          "Continuously updates its configuration (No restarts!)",
+          "Supports multiple load balancing algorithms",
+          "Provides HTTPS to your microservices by leveraging Let's Encrypt (wildcard certificates support)",
+          "Circuit breakers, retry"
+        ],
+        "quickStart": "./traefik --configFile=traefik.toml",
+        "readmeExcerpt": "[](https://doc.traefik.io/traefik)\n[](https://github.com/traefik/traefik/blob/master/LICENSE.md)\n[](https://community.traefik.io/)\n[](https://twitter.com/intent/follow?screen_name=traefik)\nTraefik (pronounced _traffic_) is a modern HTTP reverse proxy and load balancer that makes deploying microservices easy.\nTraefik integrates with your existing infrastructure components ([Docker](https://www.docker.com/), [Swarm mode](https://docs.docker.com/engine/swarm/), [Kubernetes](https://kubernetes.io), [Consul](https://www.consul.io/), [Etcd](https://coreos.com/etcd/), [Rancher v2](https://rancher.com), [Amazon ECS](https://aws.amazon.com/ecs), ...) and configures itself automatically and dynamically.\nPointing Traefik at your orchestrator should be the _only_ configuration step you need.\n. **[Over"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/traefik/traefik",
+        "gitingest": "https://gitingest.com/traefik/traefik"
+      }
+    },
+    {
+      "id": 436297812,
+      "full_name": "usememos/memos",
+      "name": "memos",
+      "owner": "usememos",
+      "avatar": "https://avatars.githubusercontent.com/u/95764151?v=4",
+      "html_url": "https://github.com/usememos/memos",
+      "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
+      "language": "TypeScript",
+      "stars": 64862,
+      "forks": 5031,
+      "open_issues": 83,
+      "topics": [
+        "docker",
+        "foss",
+        "go",
+        "markdown",
+        "memo",
+        "microblog"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-02T13:00:47Z",
+      "hotspot": "infra",
+      "hotspotLabel": "系统 & DevOps",
+      "hotspots": [
+        "infra"
+      ],
+      "summary": {
+        "oneLiner": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private ",
+        "capabilities": [
+          "Your own data. Your record lives on your own server, and your data stays yours.",
+          "Web Clipper for Chrome and Firefox saves pages, selections, and images to your memos as Markdown with a link to the source.",
+          "Memogram is a Telegram bot that saves your messages and images to Memos.",
+          "The API and MCP server connect Memos to your own scripts and AI tools."
+        ],
+        "quickStart": "docker run -d \\",
+        "readmeExcerpt": "> ✨ Featured sponsor: [CodeRabbit — Industry-leading AI code reviews](https://coderabbit.link/usememos).\n### Simple note-taking for your everyday thoughts.\nMemos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.\n[Demo](https://demo.usememos.com) · [Install](#quick-start) · [Docs](https://usememos.com/docs) · [Discord](https://discord.gg/tfPJa4UmAv)\n[](https://hub.docker.com/r/neosmemo/memos)\n[](https://github.com/usememos/memos/releases)\n## About Memos\nMemos is an open-source, self-hosted note-taking app for your everyday thoughts.\n- **Everyday writing.** A single sentence can be a whole memo, or you can take your time with a longer entry, using Markdown to "
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/usememos/memos",
+        "gitingest": "https://gitingest.com/usememos/memos"
+      }
+    }
+  ]
+}
