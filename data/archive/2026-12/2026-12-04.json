@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "month": "2026-12",
-  "generatedAt": "2026-12-04T06:57:00.179Z",
+  "generatedAt": "2026-12-04T06:57:28.290Z",
   "hotspots": [
     {
       "id": "trending",
@@ -132,7 +132,7 @@
       "html_url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 332434,
+      "stars": 332435,
       "starsToday": 904,
       "forks": 29754,
       "open_issues": 389,

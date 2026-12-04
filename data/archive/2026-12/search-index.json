@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-04T06:57:00.179Z",
+  "updatedAt": "2026-12-04T06:57:28.290Z",
   "items": [
     {
       "full_name": "codecrafters-io/build-your-own-x",
@@ -178,7 +178,7 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "oneLiner": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 332434,
+      "stars": 332435,
       "hotspots": [
         "trending"
       ],
