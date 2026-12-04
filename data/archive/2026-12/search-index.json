@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-04T06:57:28.290Z",
+  "updatedAt": "2026-12-04T10:52:32.910Z",
   "items": [
     {
       "full_name": "codecrafters-io/build-your-own-x",
@@ -178,7 +178,7 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "oneLiner": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 332435,
+      "stars": 332557,
       "hotspots": [
         "trending"
       ],
@@ -262,7 +262,7 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "oneLiner": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars": 216487,
+      "stars": 216616,
       "hotspots": [
         "trending"
       ],
@@ -703,7 +703,7 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "oneLiner": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 80387,
+      "stars": 80486,
       "hotspots": [
         "trending"
       ],
@@ -724,7 +724,7 @@
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "oneLiner": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
-      "stars": 78769,
+      "stars": 78928,
       "hotspots": [
         "trending"
       ],
@@ -745,7 +745,7 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "oneLiner": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 75425,
+      "stars": 75517,
       "hotspots": [
         "trending"
       ],
@@ -802,7 +802,7 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "oneLiner": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 70712,
+      "stars": 70810,
       "hotspots": [
         "trending"
       ],
@@ -879,7 +879,7 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "oneLiner": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, pl",
       "language": "Python",
-      "stars": 34761,
+      "stars": 34981,
       "hotspots": [
         "trending"
       ],
@@ -900,7 +900,7 @@
       "description": "The official NGINX Open Source repository.",
       "oneLiner": "The official NGINX Open Source repository.",
       "language": "C",
-      "stars": 34388,
+      "stars": 34410,
       "hotspots": [
         "trending"
       ],
@@ -921,7 +921,7 @@
       "description": "Cursor plugin specification and official plugins",
       "oneLiner": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 21458,
+      "stars": 21504,
       "hotspots": [
         "trending"
       ],
@@ -935,7 +935,7 @@
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "oneLiner": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "C++",
-      "stars": 13778,
+      "stars": 13792,
       "hotspots": [
         "trending"
       ],
@@ -956,7 +956,7 @@
       "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
       "oneLiner": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and ",
       "language": "Rust",
-      "stars": 13583,
+      "stars": 13630,
       "hotspots": [
         "dev-tools"
       ],
@@ -977,7 +977,7 @@
       "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
       "oneLiner": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, ",
       "language": "Assembly",
-      "stars": 5623,
+      "stars": 5672,
       "hotspots": [
         "ai-agent"
       ],
@@ -998,7 +998,7 @@
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "oneLiner": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "language": "Python",
-      "stars": 4423,
+      "stars": 4457,
       "hotspots": [
         "dev-tools"
       ],
@@ -1019,7 +1019,7 @@
       "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
       "oneLiner": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout ",
       "language": "Python",
-      "stars": 3465,
+      "stars": 3478,
       "hotspots": [
         "ai-agent"
       ],
@@ -1040,7 +1040,7 @@
       "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
       "oneLiner": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
       "language": "Python",
-      "stars": 3348,
+      "stars": 3376,
       "hotspots": [
         "ai-agent"
       ],
@@ -1061,7 +1061,7 @@
       "description": "One self-hosted app for your shows, movies and music.",
       "oneLiner": "One self-hosted app for your shows, movies and music.",
       "language": "Go",
-      "stars": 3226,
+      "stars": 3236,
       "hotspots": [
         "infra"
       ],
@@ -1082,7 +1082,7 @@
       "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
       "oneLiner": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
       "language": "Python",
-      "stars": 3207,
+      "stars": 3211,
       "hotspots": [
         "ai-agent"
       ],
@@ -1103,7 +1103,7 @@
       "description": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
       "oneLiner": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
       "language": "Swift",
-      "stars": 2462,
+      "stars": 2463,
       "hotspots": [
         "ai-agent"
       ],
@@ -1124,7 +1124,7 @@
       "description": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.",
       "oneLiner": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, the",
       "language": "TypeScript",
-      "stars": 2193,
+      "stars": 2195,
       "hotspots": [
         "ai-agent"
       ],
@@ -1166,7 +1166,7 @@
       "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
       "oneLiner": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. Wi",
       "language": "Python",
-      "stars": 1333,
+      "stars": 1438,
       "hotspots": [
         "dev-tools"
       ],
@@ -1187,7 +1187,7 @@
       "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
       "oneLiner": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
       "language": "TypeScript",
-      "stars": 1298,
+      "stars": 1311,
       "hotspots": [
         "frontend"
       ],
@@ -1208,7 +1208,7 @@
       "description": "A training engine for your local model, using your idle compute",
       "oneLiner": "A training engine for your local model, using your idle compute",
       "language": "Python",
-      "stars": 1264,
+      "stars": 1265,
       "hotspots": [
         "ai-agent"
       ],
@@ -1229,7 +1229,7 @@
       "description": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.",
       "oneLiner": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.",
       "language": "Python",
-      "stars": 1222,
+      "stars": 1225,
       "hotspots": [
         "ai-agent"
       ],
@@ -1250,7 +1250,7 @@
       "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
       "oneLiner": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
       "language": "TypeScript",
-      "stars": 1160,
+      "stars": 1159,
       "hotspots": [
         "dev-tools"
       ],
@@ -1292,7 +1292,7 @@
       "description": "Toasts with real spring physics. One toast that morphs in place. No dependencies. React, Svelte, Vue and plain DOM.",
       "oneLiner": "Toasts with real spring physics. One toast that morphs in place. No dependencies. React, Svelte, Vue and plain DOM.",
       "language": "TypeScript",
-      "stars": 898,
+      "stars": 900,
       "hotspots": [
         "frontend"
       ],
@@ -1334,7 +1334,7 @@
       "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
       "oneLiner": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
       "language": "TypeScript",
-      "stars": 807,
+      "stars": 809,
       "hotspots": [
         "dev-tools"
       ],
@@ -1376,7 +1376,7 @@
       "description": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
       "oneLiner": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll ",
       "language": "JavaScript",
-      "stars": 544,
+      "stars": 560,
       "hotspots": [
         "frontend"
       ],
@@ -1397,7 +1397,7 @@
       "description": "HGhub 跨平台客户端 (macOS & iOS 增强版) · 支持 Apple Silicon / Intel 双架构 DMG 与 iOS 免签 IPA · 沉浸式刷剧 / 手势缩放 / 原生横屏全屏 / 多线路镜像测速",
       "oneLiner": "HGhub 跨平台客户端 (macOS & iOS 增强版) · 支持 Apple Silicon / Intel 双架构 DMG 与 iOS 免签 IPA · 沉浸式刷剧 / 手势缩放 / 原生横屏全屏 / 多线路镜像测速",
       "language": "Unknown",
-      "stars": 513,
+      "stars": 512,
       "hotspots": [
         "frontend"
       ],
@@ -1439,7 +1439,7 @@
       "description": "Securely connect multiple Muses to Windows, Linux & macOS devices via Tailnet-only Serve or encrypted HTTPS tunnels — per-Muse folder-tree tokens, Windows write-restricted sandbox, out-of-band cross-device remote approval console with PIN, and memory-only timed auto-approve.",
       "oneLiner": "Securely connect multiple Muses to Windows, Linux & macOS devices via Tailnet-only Serve or encrypted HTTPS tunnels — per-Muse folder-tree tokens, Windows write-restricted sandbox,",
       "language": "Rust",
-      "stars": 476,
+      "stars": 479,
       "hotspots": [
         "frontend"
       ],
@@ -1460,7 +1460,7 @@
       "description": "Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.",
       "oneLiner": "Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.",
       "language": "Go",
-      "stars": 436,
+      "stars": 437,
       "hotspots": [
         "frontend"
       ],
@@ -1481,7 +1481,7 @@
       "description": "An OCI runtime that runs each container in a browser tab.",
       "oneLiner": "An OCI runtime that runs each container in a browser tab.",
       "language": "Go",
-      "stars": 429,
+      "stars": 431,
       "hotspots": [
         "infra"
       ],
@@ -1518,6 +1518,27 @@
       "month": "2026-12"
     },
     {
+      "full_name": "xuliang2024/wechat-notify-agent",
+      "html_url": "https://github.com/xuliang2024/wechat-notify-agent",
+      "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+      "oneLiner": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+      "language": "Python",
+      "stars": 295,
+      "hotspots": [
+        "infra"
+      ],
+      "topics": [
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "cursor",
+        "docker",
+        "notifications"
+      ],
+      "lastDate": "2026-12-04",
+      "month": "2026-12"
+    },
+    {
       "full_name": "usetuff/tuff",
       "html_url": "https://github.com/usetuff/tuff",
       "description": "Open-source, self-hosted alternative to Linear, ClickUp, Asana and Basecamp. Tasks, docs and chat in one place, where your team and its AI agents work side by side.",
@@ -1534,27 +1555,6 @@
         "clickup-alternative",
         "docker",
         "documents"
-      ],
-      "lastDate": "2026-12-04",
-      "month": "2026-12"
-    },
-    {
-      "full_name": "xuliang2024/wechat-notify-agent",
-      "html_url": "https://github.com/xuliang2024/wechat-notify-agent",
-      "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
-      "oneLiner": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
-      "language": "Python",
-      "stars": 261,
-      "hotspots": [
-        "infra"
-      ],
-      "topics": [
-        "ai-agent",
-        "claude-code",
-        "codex",
-        "cursor",
-        "docker",
-        "notifications"
       ],
       "lastDate": "2026-12-04",
       "month": "2026-12"
