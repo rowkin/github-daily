@@ -605,7 +605,10 @@ function renderCards(list, isSearchResult) {
               ${repo.avatar ? `<img class="repo-avatar" src="${escapeHtml(repo.avatar)}" alt="" loading="lazy">` : ''}
               <a class="repo-name" href="${escapeHtml(repo.html_url)}" target="_blank" rel="noopener">${escapeHtml(fullName)}</a>
             </div>
-            <span class="repo-stars">⭐ ${formatNumber(repo.stars)}</span>
+            <div class="repo-badges">
+              ${repo.starsToday > 0 ? `<span class="repo-stars-today">🔥 +${formatNumber(repo.starsToday)}</span>` : ''}
+              <span class="repo-stars">⭐ ${formatNumber(repo.stars)}</span>
+            </div>
           </div>
 
           <p class="repo-oneliner">${escapeHtml(oneLiner)}</p>
@@ -720,8 +723,16 @@ async function askAssistant(question) {
 }
 
 function bindEvents() {
-  els.monthSelect.addEventListener('change', () => loadMonth(els.monthSelect.value));
-  els.dateSelect.addEventListener('change', () => loadDaily(state.currentMonth, els.dateSelect.value));
+  els.monthSelect.addEventListener('change', () => {
+    state.searchQuery = '';
+    els.searchInput.value = '';
+    loadMonth(els.monthSelect.value);
+  });
+  els.dateSelect.addEventListener('change', () => {
+    state.searchQuery = '';
+    els.searchInput.value = '';
+    loadDaily(state.currentMonth, els.dateSelect.value);
+  });
   els.searchInput.addEventListener('input', () => {
     state.searchQuery = els.searchInput.value;
     renderRepos();

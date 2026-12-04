@@ -243,6 +243,23 @@ body {
 
 .repo-name:hover { text-decoration: underline; }
 
+.repo-badges {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.repo-stars-today {
+  font-size: 11.5px;
+  font-weight: 700;
+  background: rgba(249, 115, 22, 0.14);
+  color: #ea580c;
+  padding: 3px 7px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
 .repo-stars {
   font-size: 12px;
   font-weight: 600;

@@ -8,34 +8,34 @@ const DATA_DIR = path.join(ROOT_DIR, 'data');
 
 export const HOTSPOTS = [
   {
+    id: 'trending',
+    label: '今日官方日榜',
+    icon: '🔥',
+    type: 'github-trending'
+  },
+  {
     id: 'ai-agent',
     label: 'AI Agent & LLM',
     icon: '🤖',
-    query: 'topic:llm stars:>300'
+    query: 'topic:llm OR topic:ai-agent OR topic:mcp'
   },
   {
     id: 'dev-tools',
     label: '开发效率 & CLI',
     icon: '⚡',
-    query: 'topic:cli stars:>300'
+    query: 'topic:cli OR topic:devtools OR topic:developer-tools'
   },
   {
     id: 'frontend',
     label: '前端 & 全栈',
     icon: '🎨',
-    query: 'topic:react stars:>500'
+    query: 'topic:react OR topic:vue OR topic:nextjs'
   },
   {
     id: 'infra',
     label: '系统 & DevOps',
     icon: '🛠️',
-    query: 'topic:docker stars:>500'
-  },
-  {
-    id: 'trending',
-    label: '近期新锐飙升',
-    icon: '🔥',
-    query: 'stars:>200'
+    query: 'topic:docker OR topic:kubernetes OR topic:self-hosted'
   }
 ];
 
@@ -43,8 +43,9 @@ function getDateStrings(now = new Date()) {
   const iso = new Date(now.getTime() + 8 * 3600 * 1000).toISOString();
   const dateStr = iso.slice(0, 10); // YYYY-MM-DD (UTC+8)
   const monthStr = iso.slice(0, 7); // YYYY-MM
-  const lookback = new Date(now.getTime() - 14 * 24 * 3600 * 1000).toISOString().slice(0, 10);
-  return { dateStr, monthStr, lookback };
+  const lookback30d = new Date(now.getTime() - 30 * 24 * 3600 * 1000).toISOString().slice(0, 10);
+  const lookback2d = new Date(now.getTime() - 2 * 24 * 3600 * 1000).toISOString().slice(0, 10);
+  return { dateStr, monthStr, lookback30d, lookback2d };
 }
 
 function githubHeaders() {
@@ -179,34 +180,125 @@ async function summarizeWithLLM(repo, readmeText) {
   return null;
 }
 
-async function fetchHotspotRepos(hotspot, lookback) {
-  const q = `${hotspot.query} pushed:>=${lookback}`;
-  const url = `https://api.github.com/search/repositories?q=${encodeURIComponent(q)}&sort=stars&order=desc&per_page=8`;
+function mapGitHubRepoItem(item, hotspot, extra = {}) {
+  return {
+    id: item.id,
+    full_name: item.full_name,
+    name: item.name,
+    owner: item.owner?.login || item.full_name.split('/')[0],
+    avatar: item.owner?.avatar_url || '',
+    html_url: item.html_url,
+    description: item.description || '',
+    language: item.language || 'Unknown',
+    stars: item.stargazers_count || 0,
+    starsToday: extra.starsToday || 0,
+    forks: item.forks_count || 0,
+    open_issues: item.open_issues_count || 0,
+    topics: Array.isArray(item.topics) ? item.topics.slice(0, 6) : [],
+    license: item.license?.spdx_id || item.license?.name || '',
+    default_branch: item.default_branch || 'main',
+    pushed_at: item.pushed_at,
+    hotspot: hotspot.id,
+    hotspotLabel: hotspot.label
+  };
+}
+
+async function fetchGithubTrendingPage(hotspot) {
   try {
-    const data = await fetchJson(url, { headers: githubHeaders() });
-    return (data.items || []).map((item) => ({
-      id: item.id,
-      full_name: item.full_name,
-      name: item.name,
-      owner: item.owner?.login || item.full_name.split('/')[0],
-      avatar: item.owner?.avatar_url || '',
-      html_url: item.html_url,
-      description: item.description || '',
-      language: item.language || 'Unknown',
-      stars: item.stargazers_count || 0,
-      forks: item.forks_count || 0,
-      open_issues: item.open_issues_count || 0,
-      topics: Array.isArray(item.topics) ? item.topics.slice(0, 6) : [],
-      license: item.license?.spdx_id || item.license?.name || '',
-      default_branch: item.default_branch || 'main',
-      pushed_at: item.pushed_at,
-      hotspot: hotspot.id,
-      hotspotLabel: hotspot.label
-    }));
+    const res = await fetch('https://github.com/trending?since=daily', {
+      headers: {
+        'User-Agent': 'Mozilla/5.0 (compatible; github-daily-crawler/1.0)',
+        Accept: 'text/html'
+      },
+      signal: AbortSignal.timeout(12000)
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const html = await res.text();
+    const articles = html.match(/<article class="Box-row">[\s\S]*?<\/article>/g) || [];
+    const results = [];
+
+    for (const block of articles.slice(0, 10)) {
+      const repoMatch = block.match(/<h2[^>]*>[\s\S]*?<a[^>]*href="\/([^/"]+\/[^/"]+)"/);
+      if (!repoMatch) continue;
+      const fullName = repoMatch[1].trim();
+      const descMatch = block.match(/<p class="col-9[^"]*">([\s\S]*?)<\/p>/);
+      const langMatch = block.match(/itemprop="programmingLanguage">([^<]+)<\/span>/);
+      const starsTodayMatch = block.match(/([\d,]+)\s+stars today/i);
+      const starsTotalMatch = block.match(/href="\/[^"]+\/stargazers"[^>]*>[\s\S]*?<\/svg>\s*([\d,]+)/);
+
+      const starsToday = starsTodayMatch ? Number(starsTodayMatch[1].replace(/,/g, '')) : 0;
+      const starsTotal = starsTotalMatch ? Number(starsTotalMatch[1].replace(/,/g, '')) : 0;
+
+      // 通过 GitHub API 补全头像、topics 与准确 star 数
+      let item = null;
+      try {
+        item = await fetchJson(`https://api.github.com/repos/${fullName}`, { headers: githubHeaders() });
+      } catch {
+        item = null;
+      }
+
+      if (item) {
+        results.push(mapGitHubRepoItem(item, hotspot, { starsToday }));
+      } else {
+        const [owner, name] = fullName.split('/');
+        results.push({
+          id: fullName,
+          full_name: fullName,
+          name,
+          owner,
+          avatar: `https://github.com/${owner}.png?size=64`,
+          html_url: `https://github.com/${fullName}`,
+          description: descMatch ? cleanMarkdownText(descMatch[1]) : '',
+          language: langMatch ? langMatch[1].trim() : 'Unknown',
+          stars: starsTotal,
+          starsToday,
+          forks: 0,
+          open_issues: 0,
+          topics: [],
+          license: '',
+          default_branch: 'main',
+          pushed_at: new Date().toISOString(),
+          hotspot: hotspot.id,
+          hotspotLabel: hotspot.label
+        });
+      }
+    }
+    return results;
   } catch (err) {
-    console.warn(`[crawl] 热点 ${hotspot.id} 抓取失败: ${err.message}`);
+    console.warn(`[crawl] GitHub Trending 官方日榜抓取失败，降级为新锐搜索: ${err.message}`);
     return [];
   }
+}
+
+async function fetchHotspotRepos(hotspot, { lookback30d, lookback2d }) {
+  if (hotspot.type === 'github-trending') {
+    const trending = await fetchGithubTrendingPage(hotspot);
+    if (trending.length > 0) return trending;
+  }
+
+  // 优先抓近 30 天内新创建的高星项目；若不足，再补近 2 天活跃更新的中高星项目（避开万年不变的 500k 历史总榜）
+  const firstTopic = (hotspot.query || 'stars:>50').split(/\s+OR\s+/i)[0];
+  const queries = [
+    `${firstTopic} created:>=${lookback30d} stars:>30`,
+    `${firstTopic} pushed:>=${lookback2d} stars:100..25000`
+  ];
+
+  const collected = new Map();
+  for (let i = 0; i < queries.length && collected.size < 8; i++) {
+    const sort = i === 0 ? 'stars' : 'updated';
+    const url = `https://api.github.com/search/repositories?q=${encodeURIComponent(queries[i])}&sort=${sort}&order=desc&per_page=8`;
+    try {
+      const data = await fetchJson(url, { headers: githubHeaders() });
+      for (const item of data.items || []) {
+        if (!collected.has(item.full_name) && collected.size < 8) {
+          collected.set(item.full_name, mapGitHubRepoItem(item, hotspot));
+        }
+      }
+    } catch (err) {
+      console.warn(`[crawl] 热点 ${hotspot.id} 查询(${sort})失败: ${err.message}`);
+    }
+  }
+  return Array.from(collected.values());
 }
 
 async function readJsonSafe(filePath, fallback) {
@@ -219,12 +311,12 @@ async function readJsonSafe(filePath, fallback) {
 }
 
 export async function runCrawl() {
-  const { dateStr, monthStr, lookback } = getDateStrings();
-  console.log(`[crawl] 开始抓取 ${dateStr} (归档月份 ${monthStr}, 近14天活跃 >= ${lookback})`);
+  const { dateStr, monthStr, lookback30d, lookback2d } = getDateStrings();
+  console.log(`[crawl] 开始抓取 ${dateStr} (归档月份 ${monthStr}, 新锐 >= ${lookback30d}, 活跃 >= ${lookback2d})`);
 
   const seen = new Map();
   for (const hotspot of HOTSPOTS) {
-    const repos = await fetchHotspotRepos(hotspot, lookback);
+    const repos = await fetchHotspotRepos(hotspot, { lookback30d, lookback2d });
     for (const repo of repos) {
       if (!seen.has(repo.full_name)) {
         seen.set(repo.full_name, { ...repo, hotspots: [hotspot.id] });
@@ -265,8 +357,8 @@ export async function runCrawl() {
     });
   }
 
-  // 按 Stars 降序排序
-  enrichedRepos.sort((a, b) => b.stars - a.stars);
+  // 优先按今日新增 Stars 降序，再按总 Stars 降序
+  enrichedRepos.sort((a, b) => (b.starsToday || 0) - (a.starsToday || 0) || b.stars - a.stars);
 
   const monthDir = path.join(DATA_DIR, 'archive', monthStr);
   await fs.mkdir(monthDir, { recursive: true });
