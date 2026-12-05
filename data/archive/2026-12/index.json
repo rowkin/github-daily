@@ -2,6 +2,12 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-05",
+      "totalRepos": 42,
+      "topRepo": "mattpocock/skills",
+      "generatedAt": "2026-12-05T03:13:12.590Z"
+    },
+    {
       "date": "2026-12-04",
       "totalRepos": 42,
       "topRepo": "elementalsouls/Claude-BugHunter",
