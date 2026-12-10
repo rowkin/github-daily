@@ -2,6 +2,12 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-10",
+      "totalRepos": 42,
+      "topRepo": "magnitudedev/magnitude",
+      "generatedAt": "2026-12-10T10:04:39.469Z"
+    },
+    {
       "date": "2026-12-09",
       "totalRepos": 42,
       "topRepo": "RinDig/icm-architect",
