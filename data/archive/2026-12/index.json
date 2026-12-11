@@ -2,6 +2,12 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-11",
+      "totalRepos": 41,
+      "topRepo": "langbot-app/LangBot",
+      "generatedAt": "2026-12-11T11:15:39.765Z"
+    },
+    {
       "date": "2026-12-10",
       "totalRepos": 42,
       "topRepo": "magnitudedev/magnitude",
