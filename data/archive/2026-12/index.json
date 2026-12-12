@@ -2,6 +2,12 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-12",
+      "totalRepos": 41,
+      "topRepo": "BaaRai/ARTEX",
+      "generatedAt": "2026-12-12T11:36:20.440Z"
+    },
+    {
       "date": "2026-12-11",
       "totalRepos": 41,
       "topRepo": "langbot-app/LangBot",
