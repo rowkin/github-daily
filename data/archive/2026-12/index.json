@@ -2,6 +2,12 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-17",
+      "totalRepos": 40,
+      "topRepo": "BitterSecurity/Decepticon",
+      "generatedAt": "2026-12-17T01:58:08.844Z"
+    },
+    {
       "date": "2026-12-16",
       "totalRepos": 40,
       "topRepo": "heygen-com/hyperframes",
