@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-21T00:50:24.169Z",
+  "updatedAt": "2026-12-22T02:56:45.186Z",
   "items": [
     {
       "full_name": "codecrafters-io/build-your-own-x",
@@ -213,9 +213,9 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "oneLiner": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
-      "stars": 315850,
+      "stars": 326367,
       "hotspots": [
-        "ai-agent"
+        "trending"
       ],
       "topics": [
         "ai-agents",
@@ -225,7 +225,7 @@
         "developer-tools",
         "llm"
       ],
-      "lastDate": "2026-12-04",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -515,6 +515,27 @@
         "ggml"
       ],
       "lastDate": "2026-12-06",
+      "month": "2026-12"
+    },
+    {
+      "full_name": "debpalash/VoiceStudio",
+      "html_url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "oneLiner": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "language": "Python",
+      "stars": 133295,
+      "hotspots": [
+        "trending"
+      ],
+      "topics": [
+        "ai",
+        "audiobook",
+        "cuda",
+        "dubbing",
+        "elevenlabs-alternative",
+        "huggingface"
+      ],
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -1230,10 +1251,10 @@
     {
       "full_name": "sickn33/agentic-awesome-skills",
       "html_url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "oneLiner": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "oneLiner": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
-      "stars": 52779,
+      "stars": 53521,
       "hotspots": [
         "trending"
       ],
@@ -1245,7 +1266,7 @@
         "ai-coding",
         "ai-workflows"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -1295,6 +1316,27 @@
       ],
       "topics": [],
       "lastDate": "2026-12-19",
+      "month": "2026-12"
+    },
+    {
+      "full_name": "HKUDS/Vibe-Trading",
+      "html_url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "oneLiner": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": 41789,
+      "hotspots": [
+        "trending"
+      ],
+      "topics": [
+        "ai-agent",
+        "algorithmic-trading",
+        "backtesting",
+        "fintech",
+        "llm",
+        "mcp"
+      ],
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -1408,7 +1450,7 @@
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "oneLiner": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "language": "Python",
-      "stars": 36141,
+      "stars": 38709,
       "hotspots": [
         "ai-agent"
       ],
@@ -1420,7 +1462,7 @@
         "gemini",
         "linux"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -1905,6 +1947,27 @@
       "month": "2026-12"
     },
     {
+      "full_name": "fastrepl/anarlog",
+      "html_url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "oneLiner": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 12635,
+      "hotspots": [
+        "trending"
+      ],
+      "topics": [
+        "ai-notetaker",
+        "byok",
+        "gpui",
+        "local-first",
+        "mcp",
+        "meeting-notes"
+      ],
+      "lastDate": "2026-12-22",
+      "month": "2026-12"
+    },
+    {
       "full_name": "microsoft/FreeHand",
       "html_url": "https://github.com/microsoft/FreeHand",
       "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
@@ -1940,24 +2003,23 @@
       "month": "2026-12"
     },
     {
-      "full_name": "fastrepl/anarlog",
-      "html_url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "oneLiner": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "stars": 11778,
+      "full_name": "NVIDIA/garak",
+      "html_url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "oneLiner": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars": 11979,
       "hotspots": [
         "trending"
       ],
       "topics": [
-        "ai-notetaker",
-        "byok",
-        "gpui",
-        "local-first",
-        "mcp",
-        "meeting-notes"
+        "ai",
+        "llm-evaluation",
+        "llm-security",
+        "security-scanners",
+        "vulnerability-assessment"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -1966,7 +2028,7 @@
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "oneLiner": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "language": "Python",
-      "stars": 11024,
+      "stars": 11243,
       "hotspots": [
         "dev-tools"
       ],
@@ -1978,7 +2040,7 @@
         "gdpr",
         "lgpd"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -2057,7 +2119,7 @@
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "oneLiner": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB V",
       "language": "Assembly",
-      "stars": 9219,
+      "stars": 9346,
       "hotspots": [
         "ai-agent"
       ],
@@ -2069,7 +2131,49 @@
         "llm",
         "machine-learning"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
+      "month": "2026-12"
+    },
+    {
+      "full_name": "Leonxlnx/cinetic",
+      "html_url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "oneLiner": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 9091,
+      "hotspots": [
+        "trending"
+      ],
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "launch-video",
+        "motion-design",
+        "remotion"
+      ],
+      "lastDate": "2026-12-22",
+      "month": "2026-12"
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "html_url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "oneLiner": "Game-Anything: Play Games. Learn Anything",
+      "language": "JavaScript",
+      "stars": 8882,
+      "hotspots": [
+        "ai-agent"
+      ],
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development"
+      ],
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -2094,33 +2198,12 @@
       "month": "2026-12"
     },
     {
-      "full_name": "HKUDS/Game-Anything",
-      "html_url": "https://github.com/HKUDS/Game-Anything",
-      "description": "Game-Anything: Play Games. Learn Anything",
-      "oneLiner": "Game-Anything: Play Games. Learn Anything",
-      "language": "JavaScript",
-      "stars": 8685,
-      "hotspots": [
-        "ai-agent"
-      ],
-      "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "browser-games",
-        "edtech",
-        "game-based-learning",
-        "game-development"
-      ],
-      "lastDate": "2026-12-21",
-      "month": "2026-12"
-    },
-    {
       "full_name": "51bodila/all-uncensored-ai",
       "html_url": "https://github.com/51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "oneLiner": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "language": "Python",
-      "stars": 8259,
+      "stars": 8355,
       "hotspots": [
         "ai-agent",
         "dev-tools"
@@ -2133,7 +2216,7 @@
         "local-ai",
         "local-llm"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -2158,24 +2241,22 @@
       "month": "2026-12"
     },
     {
-      "full_name": "Leonxlnx/cinetic",
-      "html_url": "https://github.com/Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "oneLiner": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "language": "TypeScript",
-      "stars": 6873,
+      "full_name": "google/GNM",
+      "html_url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "oneLiner": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": 6885,
       "hotspots": [
         "trending"
       ],
       "topics": [
-        "agent-skills",
-        "claude-code",
-        "claude-skills",
-        "launch-video",
-        "motion-design",
-        "remotion"
+        "3dmm",
+        "digital-human",
+        "gnm",
+        "parametric-model"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -2239,6 +2320,27 @@
       "month": "2026-12"
     },
     {
+      "full_name": "scenario-labs/skills",
+      "html_url": "https://github.com/scenario-labs/skills",
+      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "oneLiner": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the ",
+      "language": "Python",
+      "stars": 5747,
+      "hotspots": [
+        "trending"
+      ],
+      "topics": [
+        "3d-models",
+        "agent-skills",
+        "ai-agents",
+        "ai-art",
+        "blender",
+        "claude-code"
+      ],
+      "lastDate": "2026-12-22",
+      "month": "2026-12"
+    },
+    {
       "full_name": "pierridotite/mobile-agent-testers",
       "html_url": "https://github.com/pierridotite/mobile-agent-testers",
       "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
@@ -2260,25 +2362,6 @@
       "month": "2026-12"
     },
     {
-      "full_name": "google/GNM",
-      "html_url": "https://github.com/google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "oneLiner": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "language": "Python",
-      "stars": 4235,
-      "hotspots": [
-        "trending"
-      ],
-      "topics": [
-        "3dmm",
-        "digital-human",
-        "gnm",
-        "parametric-model"
-      ],
-      "lastDate": "2026-12-21",
-      "month": "2026-12"
-    },
-    {
       "full_name": "jesdga95/basalt",
       "html_url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
@@ -2290,6 +2373,27 @@
       ],
       "topics": [],
       "lastDate": "2026-12-08",
+      "month": "2026-12"
+    },
+    {
+      "full_name": "openhackai/OpenHack",
+      "html_url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "oneLiner": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars": 4187,
+      "hotspots": [
+        "trending"
+      ],
+      "topics": [
+        "agents",
+        "ai",
+        "cybersecurity",
+        "hacking",
+        "llm",
+        "pentest"
+      ],
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -2340,7 +2444,7 @@
       "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
       "oneLiner": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
       "language": "TypeScript",
-      "stars": 3780,
+      "stars": 3847,
       "hotspots": [
         "frontend"
       ],
@@ -2352,7 +2456,7 @@
         "arkit",
         "avatar"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -2503,7 +2607,7 @@
       "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
       "oneLiner": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
       "language": "Rust",
-      "stars": 3035,
+      "stars": 3041,
       "hotspots": [
         "dev-tools"
       ],
@@ -2515,7 +2619,7 @@
         "ratatui",
         "resumable-download"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -2566,7 +2670,7 @@
       "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
       "oneLiner": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
       "language": "Unknown",
-      "stars": 2724,
+      "stars": 2796,
       "hotspots": [
         "dev-tools"
       ],
@@ -2578,7 +2682,29 @@
         "programming-language",
         "refinement-types"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
+      "month": "2026-12"
+    },
+    {
+      "full_name": "codeWithNitish01/OpenUltron",
+      "html_url": "https://github.com/codeWithNitish01/OpenUltron",
+      "description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
+      "oneLiner": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA ",
+      "language": "Python",
+      "stars": 2728,
+      "hotspots": [
+        "ai-agent",
+        "frontend"
+      ],
+      "topics": [
+        "ai-assistant",
+        "jarvis",
+        "llm",
+        "local-first",
+        "nemotron",
+        "ollama"
+      ],
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -2608,7 +2734,7 @@
       "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
       "oneLiner": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
       "language": "Rust",
-      "stars": 2341,
+      "stars": 2462,
       "hotspots": [
         "ai-agent",
         "dev-tools"
@@ -2621,29 +2747,7 @@
         "cli",
         "codex"
       ],
-      "lastDate": "2026-12-21",
-      "month": "2026-12"
-    },
-    {
-      "full_name": "codeWithNitish01/OpenUltron",
-      "html_url": "https://github.com/codeWithNitish01/OpenUltron",
-      "description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
-      "oneLiner": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA ",
-      "language": "Python",
-      "stars": 2335,
-      "hotspots": [
-        "ai-agent",
-        "frontend"
-      ],
-      "topics": [
-        "ai-assistant",
-        "jarvis",
-        "llm",
-        "local-first",
-        "nemotron",
-        "ollama"
-      ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -2708,7 +2812,7 @@
       "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
       "oneLiner": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
       "language": "TypeScript",
-      "stars": 1760,
+      "stars": 1769,
       "hotspots": [
         "frontend"
       ],
@@ -2720,7 +2824,7 @@
         "react",
         "simulation"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -2729,7 +2833,7 @@
       "description": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
       "oneLiner": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll ",
       "language": "JavaScript",
-      "stars": 1699,
+      "stars": 1752,
       "hotspots": [
         "frontend"
       ],
@@ -2741,7 +2845,28 @@
         "claude-code-plugin",
         "claude-skills"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
+      "month": "2026-12"
+    },
+    {
+      "full_name": "gogoymh/ontology-anything",
+      "html_url": "https://github.com/gogoymh/ontology-anything",
+      "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+      "oneLiner": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+      "language": "Rust",
+      "stars": 1751,
+      "hotspots": [
+        "ai-agent"
+      ],
+      "topics": [
+        "ai-agents",
+        "entity-extraction",
+        "grpc",
+        "information-extraction",
+        "json-ld",
+        "knowledge-graph"
+      ],
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -2750,7 +2875,7 @@
       "description": "Blender MCP, in Rust. 20x faster tool calls.",
       "oneLiner": "Blender MCP, in Rust. 20x faster tool calls.",
       "language": "Rust",
-      "stars": 1659,
+      "stars": 1683,
       "hotspots": [
         "ai-agent"
       ],
@@ -2762,7 +2887,7 @@
         "blender-addon",
         "claude"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -2784,27 +2909,6 @@
         "blender-automation"
       ],
       "lastDate": "2026-12-07",
-      "month": "2026-12"
-    },
-    {
-      "full_name": "gogoymh/ontology-anything",
-      "html_url": "https://github.com/gogoymh/ontology-anything",
-      "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
-      "oneLiner": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
-      "language": "Rust",
-      "stars": 1563,
-      "hotspots": [
-        "ai-agent"
-      ],
-      "topics": [
-        "ai-agents",
-        "entity-extraction",
-        "grpc",
-        "information-extraction",
-        "json-ld",
-        "knowledge-graph"
-      ],
-      "lastDate": "2026-12-21",
       "month": "2026-12"
     },
     {
@@ -2974,7 +3078,7 @@
       "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
       "oneLiner": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
       "language": "Python",
-      "stars": 1299,
+      "stars": 1297,
       "hotspots": [
         "infra"
       ],
@@ -2986,7 +3090,7 @@
         "dictation",
         "docker"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -2995,7 +3099,7 @@
       "description": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
       "oneLiner": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
       "language": "C++",
-      "stars": 1150,
+      "stars": 1162,
       "hotspots": [
         "dev-tools"
       ],
@@ -3007,7 +3111,7 @@
         "compression",
         "cpp"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -3016,7 +3120,7 @@
       "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
       "oneLiner": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
       "language": "TypeScript",
-      "stars": 1145,
+      "stars": 1144,
       "hotspots": [
         "dev-tools"
       ],
@@ -3028,7 +3132,7 @@
         "ethereum",
         "market-data"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -3050,6 +3154,27 @@
         "cursor"
       ],
       "lastDate": "2026-12-11",
+      "month": "2026-12"
+    },
+    {
+      "full_name": "rustyardorg/rustyard",
+      "html_url": "https://github.com/rustyardorg/rustyard",
+      "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "oneLiner": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "language": "Rust",
+      "stars": 1097,
+      "hotspots": [
+        "dev-tools"
+      ],
+      "topics": [
+        "ai-agents",
+        "app-store",
+        "cli",
+        "cross-platform",
+        "desktop-app",
+        "developer-tools"
+      ],
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -3121,7 +3246,7 @@
       "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
       "oneLiner": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscriptio",
       "language": "TypeScript",
-      "stars": 850,
+      "stars": 881,
       "hotspots": [
         "frontend"
       ],
@@ -3133,7 +3258,7 @@
         "api-relay",
         "chatgpt"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -3163,7 +3288,7 @@
       "description": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
       "oneLiner": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
       "language": "TypeScript",
-      "stars": 760,
+      "stars": 781,
       "hotspots": [
         "frontend"
       ],
@@ -3175,7 +3300,7 @@
         "generative-ai",
         "genui"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -3184,7 +3309,7 @@
       "description": "A Linux machine inside a Go process: a real Linux kernel translated to Go that runs Linux programs and OCI container images, with no daemon, root, hypervisor or cgo",
       "oneLiner": "A Linux machine inside a Go process: a real Linux kernel translated to Go that runs Linux programs and OCI container images, with no daemon, root, hypervisor or cgo",
       "language": "Go",
-      "stars": 735,
+      "stars": 775,
       "hotspots": [
         "infra"
       ],
@@ -3196,7 +3321,7 @@
         "docker-api",
         "emulator"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -3205,7 +3330,7 @@
       "description": "懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
       "oneLiner": "懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
       "language": "TypeScript",
-      "stars": 724,
+      "stars": 743,
       "hotspots": [
         "frontend"
       ],
@@ -3217,7 +3342,7 @@
         "deepseek",
         "electron"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -3289,7 +3414,7 @@
       "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
       "oneLiner": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
       "language": "JavaScript",
-      "stars": 544,
+      "stars": 580,
       "hotspots": [
         "frontend"
       ],
@@ -3301,7 +3426,7 @@
         "claude",
         "crm"
       ],
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -3310,7 +3435,7 @@
       "description": "An OCI runtime that runs each container in a browser tab.",
       "oneLiner": "An OCI runtime that runs each container in a browser tab.",
       "language": "Go",
-      "stars": 543,
+      "stars": 548,
       "hotspots": [
         "infra"
       ],
@@ -3322,7 +3447,7 @@
         "nix",
         "oci"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -3373,7 +3498,7 @@
       "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
       "oneLiner": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
       "language": "Python",
-      "stars": 462,
+      "stars": 463,
       "hotspots": [
         "infra"
       ],
@@ -3385,7 +3510,7 @@
         "docker",
         "notifications"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -3394,7 +3519,7 @@
       "description": "GoldCage 金丝笼：免费、源码公开的 Claude 隔离桌面（Docker + XFCE + Selkies）。全部流量走代理、每台身份随机、一机多开。作者 jidouqie · 抖音「吉豆茄」",
       "oneLiner": "GoldCage 金丝笼：免费、源码公开的 Claude 隔离桌面（Docker + XFCE + Selkies）。全部流量走代理、每台身份随机、一机多开。作者 jidouqie · 抖音「吉豆茄」",
       "language": "Shell",
-      "stars": 347,
+      "stars": 380,
       "hotspots": [
         "infra"
       ],
@@ -3406,7 +3531,7 @@
         "privacy",
         "remote-desktop"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -3494,6 +3619,27 @@
       "month": "2026-12"
     },
     {
+      "full_name": "alexistb2904/DashHub",
+      "html_url": "https://github.com/alexistb2904/DashHub",
+      "description": "Turn an old Android or IOS phone, tablet, Nest Hub or Chromecast TV into a free Stream Deck alternative and touch dashboard for your PC. Home Assistant, Spotify, Discord, Twitch and YouTube, plus one-tap approvals for Claude Code, Codex and Copilot. Cast it, use the Android app or any browser, self-host with Docker. Open source, no account.",
+      "oneLiner": "Turn an old Android or IOS phone, tablet, Nest Hub or Chromecast TV into a free Stream Deck alternative and touch dashboard for your PC. Home Assistant, Spotify, Discord, Twitch an",
+      "language": "Python",
+      "stars": 269,
+      "hotspots": [
+        "infra"
+      ],
+      "topics": [
+        "ai-agents",
+        "android",
+        "chromecast",
+        "claude-code",
+        "codex",
+        "dashboard"
+      ],
+      "lastDate": "2026-12-22",
+      "month": "2026-12"
+    },
+    {
       "full_name": "magicapple123/workbuddy-shift",
       "html_url": "https://github.com/magicapple123/workbuddy-shift",
       "description": "WorkBuddy / CodeBuddy 多账号管理与用量统计（非官方）：一键切换账号、会话复制与跨账号同步、积分到期与限额提醒、Token 与请求用量统计、存储清理、设置同步、桌面悬浮窗。macOS / Windows / Linux 桌面版，另提供 npm/WebUI 与 Docker。MIT 开源，Multi-account switcher & usage analytics.",
@@ -3536,24 +3682,24 @@
       "month": "2026-12"
     },
     {
-      "full_name": "alexistb2904/DashHub",
-      "html_url": "https://github.com/alexistb2904/DashHub",
-      "description": "Turn an old Android or IOS phone, tablet, Nest Hub or Chromecast TV into a free Stream Deck alternative and touch dashboard for your PC. Home Assistant, Spotify, Discord, Twitch and YouTube, plus one-tap approvals for Claude Code, Codex and Copilot. Cast it, use the Android app or any browser, self-host with Docker. Open source, no account.",
-      "oneLiner": "Turn an old Android or IOS phone, tablet, Nest Hub or Chromecast TV into a free Stream Deck alternative and touch dashboard for your PC. Home Assistant, Spotify, Discord, Twitch an",
-      "language": "Python",
-      "stars": 215,
+      "full_name": "xy-tuoren/agy-family",
+      "html_url": "https://github.com/xy-tuoren/agy-family",
+      "description": "Google AI Pro / Ultra（Antigravity）家庭组透明用量看板：Gemini 与 Claude 双池核算，超额 0-Token 自动拦截与提醒，只传纯数值不传隐私，支持 Cloudflare 免费部署与 Docker | Fair-use board and quota guard",
+      "oneLiner": "Google AI Pro / Ultra（Antigravity）家庭组透明用量看板：Gemini 与 Claude 双池核算，超额 0-Token 自动拦截与提醒，只传纯数值不传隐私，支持 Cloudflare 免费部署与 Docker | Fair-use board and quota guard",
+      "language": "JavaScript",
+      "stars": 193,
       "hotspots": [
         "infra"
       ],
       "topics": [
-        "ai-agents",
-        "android",
-        "chromecast",
-        "claude-code",
-        "codex",
-        "dashboard"
+        "antigravity",
+        "cloudflare-workers",
+        "docker",
+        "google-one",
+        "usage-dashboard",
+        "vscode-extension"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
@@ -3620,24 +3766,24 @@
       "month": "2026-12"
     },
     {
-      "full_name": "xy-tuoren/agy-family",
-      "html_url": "https://github.com/xy-tuoren/agy-family",
-      "description": "Google AI Pro / Ultra（Antigravity）家庭组透明用量看板：Gemini 与 Claude 双池核算，超额 0-Token 自动拦截与提醒，只传纯数值不传隐私，支持 Cloudflare 免费部署与 Docker | Fair-use board and quota guard",
-      "oneLiner": "Google AI Pro / Ultra（Antigravity）家庭组透明用量看板：Gemini 与 Claude 双池核算，超额 0-Token 自动拦截与提醒，只传纯数值不传隐私，支持 Cloudflare 免费部署与 Docker | Fair-use board and quota guard",
-      "language": "JavaScript",
-      "stars": 185,
+      "full_name": "chiehmin/miband-pulse",
+      "html_url": "https://github.com/chiehmin/miband-pulse",
+      "description": "Open-source Mi Band HRV, Recovery, Strain & Sleep analytics — Android & iOS Mobile App",
+      "oneLiner": "Open-source Mi Band HRV, Recovery, Strain & Sleep analytics — Android & iOS Mobile App",
+      "language": "TypeScript",
+      "stars": 168,
       "hotspots": [
         "infra"
       ],
       "topics": [
-        "antigravity",
-        "cloudflare-workers",
+        "android",
         "docker",
-        "google-one",
-        "usage-dashboard",
-        "vscode-extension"
+        "hrv",
+        "ios",
+        "mi-band",
+        "pwa"
       ],
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "month": "2026-12"
     },
     {
