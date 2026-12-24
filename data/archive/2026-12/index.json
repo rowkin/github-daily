@@ -2,6 +2,12 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-24",
+      "totalRepos": 39,
+      "topRepo": "n8n-io/n8n",
+      "generatedAt": "2026-12-24T02:02:01.356Z"
+    },
+    {
       "date": "2026-12-23",
       "totalRepos": 39,
       "topRepo": "NVIDIA/NOCA",
