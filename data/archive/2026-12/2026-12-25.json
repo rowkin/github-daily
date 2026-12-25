@@ -1,0 +1,1734 @@
+{
+  "date": "2026-12-25",
+  "month": "2026-12",
+  "generatedAt": "2026-12-25T01:58:46.519Z",
+  "hotspots": [
+    {
+      "id": "trending",
+      "label": "今日官方日榜",
+      "icon": "🔥",
+      "count": 10
+    },
+    {
+      "id": "ai-agent",
+      "label": "AI Agent & LLM",
+      "icon": "🤖",
+      "count": 8
+    },
+    {
+      "id": "dev-tools",
+      "label": "开发效率 & CLI",
+      "icon": "⚡",
+      "count": 8
+    },
+    {
+      "id": "frontend",
+      "label": "前端 & 全栈",
+      "icon": "🎨",
+      "count": 8
+    },
+    {
+      "id": "infra",
+      "label": "系统 & DevOps",
+      "icon": "🛠️",
+      "count": 8
+    }
+  ],
+  "totalRepos": 39,
+  "repos": [
+    {
+      "id": 1183888342,
+      "full_name": "stablyai/orca",
+      "name": "orca",
+      "owner": "stablyai",
+      "avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
+      "html_url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 210978,
+      "starsToday": 3035,
+      "forks": 13687,
+      "open_issues": 14462,
+      "topics": [
+        "ade",
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-25T01:58:17Z",
+      "hotspot": "trending",
+      "hotspotLabel": "今日官方日榜",
+      "hotspots": [
+        "trending"
+      ],
+      "summary": {
+        "oneLiner": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "capabilities": [
+          "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "核心技术栈：TypeScript",
+          "覆盖方向：ade / agent-ide / ai-agents / automation"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "Orca\n中文  ·  日本語  ·  한국어  ·  Español  ·  Français  ·  Português  ·  Türkçe  ·  Русский  ·  Українська\nBots inside of your ADE\nOpen source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away.\nDownload Orca   &nbsp;·&nbsp;   Explore bots →\n## Features\n### Orca Bots\nAsk a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in.\n[Overview](https://orca.dev/bots) · [Security](https://orca.dev/docs/bots/security) · [Docs →](https://orca.dev/docs/bots)\n### Chat or Terminal\nRun any agent in Chat UI or as the raw CLI, and move a conversation between the two without losing "
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/stablyai/orca",
+        "gitingest": "https://gitingest.com/stablyai/orca"
+      }
+    },
+    {
+      "id": 1308157901,
+      "full_name": "NVIDIA/NOCA",
+      "name": "NOCA",
+      "owner": "NVIDIA",
+      "avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
+      "html_url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "stars": 12356,
+      "starsToday": 1669,
+      "forks": 1046,
+      "open_issues": 103,
+      "topics": [],
+      "license": "Apache-2.0",
+      "default_branch": "main",
+      "pushed_at": "2026-12-23T04:48:08Z",
+      "hotspot": "trending",
+      "hotspotLabel": "今日官方日榜",
+      "hotspots": [
+        "trending"
+      ],
+      "summary": {
+        "oneLiner": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+        "capabilities": [
+          "Security controls: study how sandbox policies, credential separation and tool approvals constrain agent access and actions.",
+          "Planning and execution: investigate how agents turn natural-language goals into actions across graphical applications, browsers and shells.",
+          "Model configurations: compare models used for planning, execution and assessment.",
+          "Task analysis: inspect recorded actions, intermediate state and outcomes to study agent behavior and failure cases."
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "Run AI agents across multiple desktops from one terminal.\nDocs  &nbsp;·&nbsp;\nQuick Start  &nbsp;·&nbsp;\nCLI Reference  &nbsp;·&nbsp;\nExamples  &nbsp;·&nbsp;\nPaper  &nbsp;·&nbsp;\nBlog  &nbsp;·&nbsp;\nSecurity\n**NOCA** is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applications, browsers and terminals. Use it to run a task on an isolated target machine, vary the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes.\nNOCA provides the agent and tools to configure, run, and inspect experiments. [NVIDIA OpenShell](https://github.com/NVIDIA/OpenShell) provides the sandbox the agent runs in, with runtime controls for filesystem and network access. The target machine is separate from the agent sandbox;"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/NVIDIA/NOCA",
+        "gitingest": "https://gitingest.com/NVIDIA/NOCA"
+      }
+    },
+    {
+      "id": 1106996539,
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "ui-ux-pro-max-skill",
+      "owner": "nextlevelbuilder",
+      "avatar": "https://avatars.githubusercontent.com/u/246974152?v=4",
+      "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 170137,
+      "starsToday": 1251,
+      "forks": 17732,
+      "open_issues": 139,
+      "topics": [
+        "ai-skills",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "command-line"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-25T01:04:52Z",
+      "hotspot": "trending",
+      "hotspotLabel": "今日官方日榜",
+      "hotspots": [
+        "trending"
+      ],
+      "summary": {
+        "oneLiner": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "capabilities": [
+          "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+          "核心技术栈：Python",
+          "覆盖方向：ai-skills / antigravity / claude / claude-code"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "# [UI UX Pro Max](https://uupm.cc)\n🇦🇿 Azərbaycanca  |\n🇸🇦 العربية  |\n🇮🇩 Bahasa Indonesia  |\n🇯🇵 日本語  |\n🇰🇷 한국어  |\n🇻🇳 Tiếng Việt  |\n🇨🇳 简体中文  |\n🇭🇰 繁體中文  |\n🇺🇸 English  |\n🇺🇦 Українська  |\n🇫🇷 Français  |"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "gitingest": "https://gitingest.com/nextlevelbuilder/ui-ux-pro-max-skill"
+      }
+    },
+    {
+      "id": 1121759870,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "name": "reverse-api-engineer",
+      "owner": "kalil0321",
+      "avatar": "https://avatars.githubusercontent.com/u/92564081?v=4",
+      "html_url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 10087,
+      "starsToday": 986,
+      "forks": 944,
+      "open_issues": 6,
+      "topics": [],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-24T21:03:44Z",
+      "hotspot": "trending",
+      "hotspotLabel": "今日官方日榜",
+      "hotspots": [
+        "trending"
+      ],
+      "summary": {
+        "oneLiner": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "capabilities": [
+          "rae: a separate Chrome with a profile of its own, in ~/.reverse-api/chrome. Sites you sign in to stay signed in for the next capture."
+        ],
+        "quickStart": "uv tool install reverse-api-engineer   # or: pip install reverse-api-engineer",
+        "readmeExcerpt": "[](https://www.greptile.com/?utm_source=oss_badge&utm_medium=readme&utm_campaign=greptile_for_open_source)\n# Reverse API Engineer\n> **Turn websites into APIs.** Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses.\nAgent mode\n## How it works\n1. You give it a website and a goal (\"fetch all Apple jobs\").\n2. A browser visits the site, either driven by you or by an AI agent.\n3. Network traffic is captured to a HAR file.\n4. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell.\nNo more manually opening DevTools, copying cURL commands, and gluing together a client.\n## RAE Desktop preview\nWatch RAE Desktop turn an Airbnb search into a Python client that"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/kalil0321/reverse-api-engineer",
+        "gitingest": "https://gitingest.com/kalil0321/reverse-api-engineer"
+      }
+    },
+    {
+      "id": 1426842914,
+      "full_name": "google-gemini/demolab",
+      "name": "demolab",
+      "owner": "google-gemini",
+      "avatar": "https://avatars.githubusercontent.com/u/161781182?v=4",
+      "html_url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars": 9438,
+      "starsToday": 560,
+      "forks": 592,
+      "open_issues": 7,
+      "topics": [],
+      "license": "Apache-2.0",
+      "default_branch": "main",
+      "pushed_at": "2026-12-24T15:00:21Z",
+      "hotspot": "trending",
+      "hotspotLabel": "今日官方日榜",
+      "hotspots": [
+        "trending"
+      ],
+      "summary": {
+        "oneLiner": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "capabilities": [
+          "deep-research: Orchestrates parallel subagents to investigate complex",
+          "gemini-frontend-design: Every model has its own unique design quirks;",
+          "nano-banana-parallax: Built for Gemini Nano Banana 3, the first Nano",
+          "research-visuals: Companion skill to deep-research pairing standalone"
+        ],
+        "quickStart": "### Using [Context7 skills CLI](https://context7.com)",
+        "readmeExcerpt": "# Gemini DemoLab\nA library of creative, frontend, and experimental agent skills from the Gemini team.\n## About\n[Skills](https://agentskills.io/) are a lightweight, open technique for giving\nyour coding agent reusable craft, design direction, and workflow guidance right\nwhen a task needs them - without bloating every prompt.\nThis repository hosts skills built and tested by the Gemini team for designing\nand building standout apps, web interfaces, and interactive demos.\n## Skills in this repo\n| Skill | Description |\n| :--- | :--- |\n| [`deep-research`](skills/deep-research) | Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, verify primary sources, and synthesize cited reports. |"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/google-gemini/demolab",
+        "gitingest": "https://gitingest.com/google-gemini/demolab"
+      }
+    },
+    {
+      "id": 695864515,
+      "full_name": "hacksider/Deep-Live-Cam",
+      "name": "Deep-Live-Cam",
+      "owner": "hacksider",
+      "avatar": "https://avatars.githubusercontent.com/u/1267200?v=4",
+      "html_url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars": 101958,
+      "starsToday": 450,
+      "forks": 14842,
+      "open_issues": 54,
+      "topics": [
+        "ai",
+        "ai-deep-fake",
+        "ai-face",
+        "ai-webcam",
+        "artificial-intelligence",
+        "deep-fake"
+      ],
+      "license": "AGPL-3.0",
+      "default_branch": "main",
+      "pushed_at": "2026-12-20T02:03:05Z",
+      "hotspot": "trending",
+      "hotspotLabel": "今日官方日榜",
+      "hotspots": [
+        "trending"
+      ],
+      "summary": {
+        "oneLiner": "real time face swap and one-click video deepfake with only a single image",
+        "capabilities": [
+          "Python (3.14 recommended; 3.11-3.14 supported)",
+          "[Visual Studio 2022 Runtimes (Windows)"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "Deep-Live-Cam 2.2\nReal-time face swap and video deepfake with a single click and only a single image.\n##  Disclaimer\nThis deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists in animating custom characters, creating engaging content, and even using models for clothing design.\nWe are aware of the potential for unethical applications and are committed to preventative measures. A built-in check prevents the program from processing inappropriate media (nudity, graphic content, sensitive material like war footage, etc.). We will continue to develop this project responsibly, adhering to the law and ethics. We may shut down the project or add watermarks if legally required.\n- Ethical Use: Users are expected to use this software responsib"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/hacksider/Deep-Live-Cam",
+        "gitingest": "https://gitingest.com/hacksider/Deep-Live-Cam"
+      }
+    },
+    {
+      "id": 1241960226,
+      "full_name": "alibaba/open-code-review",
+      "name": "open-code-review",
+      "owner": "alibaba",
+      "avatar": "https://avatars.githubusercontent.com/u/1961952?v=4",
+      "html_url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars": 60870,
+      "starsToday": 444,
+      "forks": 4706,
+      "open_issues": 319,
+      "topics": [
+        "agent",
+        "agent-skills",
+        "code-review",
+        "code-review-assistant",
+        "harness",
+        "repository-level-context"
+      ],
+      "license": "Apache-2.0",
+      "default_branch": "main",
+      "pushed_at": "2026-12-24T13:13:27Z",
+      "hotspot": "trending",
+      "hotspotLabel": "今日官方日榜",
+      "hotspots": [
+        "trending"
+      ],
+      "summary": {
+        "oneLiner": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-la",
+        "capabilities": [
+          "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+          "核心技术栈：Go",
+          "覆盖方向：agent / agent-skills / code-review / code-review-assistant"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "OpenCodeReview\nEnglish |  简体中文  |  日本語  |  한국어  |  Русский  |  Türkçe  |  Français  |  Tiếng Việt  |  Bahasa Indonesia  |  Português (Brasil)\n## What is Open Code Review?\nOpen Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's internal official AI code review assistant — over the past two years, it has served tens of thousands of developers and identified millions of code defects. After thorough validation at massive scale, we incubated it into an open source project for the community. Simply configure a model endpoint to get started.\nIt reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use capabilities, and generates structured review comments with line-level precision. The agent can read full file contents, search the codeb"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/alibaba/open-code-review",
+        "gitingest": "https://gitingest.com/alibaba/open-code-review"
+      }
+    },
+    {
+      "id": 1035029907,
+      "full_name": "earendil-works/pi",
+      "name": "pi",
+      "owner": "earendil-works",
+      "avatar": "https://avatars.githubusercontent.com/u/207902832?v=4",
+      "html_url": "https://github.com/earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "language": "TypeScript",
+      "stars": 129418,
+      "starsToday": 422,
+      "forks": 16816,
+      "open_issues": 344,
+      "topics": [],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-25T01:30:28Z",
+      "hotspot": "trending",
+      "hotspotLabel": "今日官方日榜",
+      "hotspots": [
+        "trending"
+      ],
+      "summary": {
+        "oneLiner": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+        "capabilities": [
+          "Gondolin extension: keep pi and provider auth on the host while routing built-in tools and ! commands into a local Linux micro-VM.",
+          "Plain Docker: run the whole pi process in a local container for simple isolation.",
+          "OpenShell: run the whole pi process in a policy-controlled sandbox."
+        ],
+        "quickStart": "curl -fsSL https://pi.dev/install.sh | sh",
+        "readmeExcerpt": "> New issues and PRs from new contributors are auto-closed by default. Maintainers review auto-closed issues daily. See [CONTRIBUTING.md](CONTRIBUTING.md).\n# Pi\nPi is a minimal, extensible agent harness that you can make your own.\nAdapt Pi to your workflows, not the other way around. Customize Pi with [extensions](packages/coding-agent/docs/extensions.md), [skills](packages/coding-agent/docs/skills.md), [prompt templates](packages/coding-agent/docs/prompt-templates.md), and [themes](packages/coding-agent/docs/themes.md). Bundle them as [Pi packages](packages/coding-agent/docs/packages.md) and share via npm or git.\nPi ships with powerful defaults but skips features like sub-agents and plan mode. Ask Pi to build what you want, or install a package that does it your way.\nUse Pi [interactively"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/earendil-works/pi",
+        "gitingest": "https://gitingest.com/earendil-works/pi"
+      }
+    },
+    {
+      "id": 1197652028,
+      "full_name": "google/skills",
+      "name": "skills",
+      "owner": "google",
+      "avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
+      "html_url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "language": "Python",
+      "stars": 27468,
+      "starsToday": 267,
+      "forks": 2274,
+      "open_issues": 56,
+      "topics": [
+        "google",
+        "googlecloud",
+        "skills"
+      ],
+      "license": "Apache-2.0",
+      "default_branch": "main",
+      "pushed_at": "2026-12-24T13:30:15Z",
+      "hotspot": "trending",
+      "hotspotLabel": "今日官方日榜",
+      "hotspots": [
+        "trending"
+      ],
+      "summary": {
+        "oneLiner": "Agent Skills for Google products and technologies",
+        "capabilities": [
+          "Getting started with Google Cloud",
+          "Authenticating and Authorizing to Google Cloud (IAM)",
+          "Google Cloud Recipe: Foundation Builder",
+          "Onboarding to Google Cloud"
+        ],
+        "quickStart": "npx skills add google/skills",
+        "readmeExcerpt": "# Agent Skills\n[](https://skills.sh/google/skills)\nThis repository contains [Agent Skills](https://agentskills.io/home) for Google\nproducts and technologies, including [Google Cloud](https://cloud.google.com).\n## Installation\nWhen prompted, select specific skills or all skills, the target agents to\nconfigure, and the installation scope (project or global).\nIf `npx` is not available in your environment, install\n[Node.js](https://nodejs.org/en/download), which includes `npm` and `npx`.\n## Updating Skills\nTo update previously installed skills to the latest versions, run the following\ncommand."
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/google/skills",
+        "gitingest": "https://gitingest.com/google/skills"
+      }
+    },
+    {
+      "id": 574523116,
+      "full_name": "f/prompts.chat",
+      "name": "prompts.chat",
+      "owner": "f",
+      "avatar": "https://avatars.githubusercontent.com/u/196477?v=4",
+      "html_url": "https://github.com/f/prompts.chat",
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "language": "MDX",
+      "stars": 181152,
+      "starsToday": 127,
+      "forks": 22931,
+      "open_issues": 123,
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "awesome-list",
+        "chatgpt",
+        "chatgpt-prompts",
+        "claude"
+      ],
+      "license": "NOASSERTION",
+      "default_branch": "main",
+      "pushed_at": "2026-12-24T07:09:33Z",
+      "hotspot": "trending",
+      "hotspotLabel": "今日官方日榜",
+      "hotspots": [
+        "trending"
+      ],
+      "summary": {
+        "oneLiner": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+        "capabilities": [
+          "Profiles — User profiles have Bots and Teams tabs with counts.",
+          "Moderation — Bots and teams can be unlisted to hide them from public listings."
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "prompts.chat\nThe world's largest open-source prompt library for AI\nWorks with ChatGPT, Claude, Gemini, Llama, Mistral, and more\nformerly known as Awesome ChatGPT Prompts\n🌐 Browse Prompts  •\n📖 Read the Book  •\n📄 View on GitHub  •\n🚀 Self-Host\n🏆 Featured in  Forbes  ·\n🎓 Referenced by  Harvard ,  Columbia  ·\n📄  40+ academic citations  ·\n❤️  Most liked dataset  on Hugging Face"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/f/prompts.chat",
+        "gitingest": "https://gitingest.com/f/prompts.chat"
+      }
+    },
+    {
+      "id": 1497050842,
+      "full_name": "walidboulanouar/freefall",
+      "name": "freefall",
+      "owner": "walidboulanouar",
+      "avatar": "https://avatars.githubusercontent.com/u/72222865?v=4",
+      "html_url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "language": "Python",
+      "stars": 42767,
+      "starsToday": 0,
+      "forks": 7143,
+      "open_issues": 2507,
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent",
+        "gemini",
+        "linux"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-25T00:08:45Z",
+      "hotspot": "ai-agent",
+      "hotspotLabel": "AI Agent & LLM",
+      "hotspots": [
+        "ai-agent"
+      ],
+      "summary": {
+        "oneLiner": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "capabilities": [
+          "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+          "核心技术栈：Python",
+          "覆盖方向：ai-agent / claude / computer-use / desktop-agent"
+        ],
+        "quickStart": "curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh",
+        "readmeExcerpt": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks.\nFreefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine. It streams your screen and your voice, starts acting while you are still talking, and hands quick judgments to a fast decision model so the big model only plans.\n## Install\n> **Security, official downloads:** the only official downloads are the release assets at [https://github.com/walidboulanouar/freefall/releases](https://github.com/walidboulanouar/freefall/releases), the one-line installer from [https://walidboulanouar.github.io/freefall](https://walidboulanouar.github.io/freefall/) (the `install.sh` command below) or"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/walidboulanouar/freefall",
+        "gitingest": "https://gitingest.com/walidboulanouar/freefall"
+      }
+    },
+    {
+      "id": 1473500322,
+      "full_name": "gary23w/f-ck_data_brokers",
+      "name": "f-ck_data_brokers",
+      "owner": "gary23w",
+      "avatar": "https://avatars.githubusercontent.com/u/61893883?v=4",
+      "html_url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "language": "Python",
+      "stars": 11723,
+      "starsToday": 0,
+      "forks": 854,
+      "open_issues": 7,
+      "topics": [
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "gdpr",
+        "lgpd"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-24T22:49:41Z",
+      "hotspot": "dev-tools",
+      "hotspotLabel": "开发效率 & CLI",
+      "hotspots": [
+        "dev-tools"
+      ],
+      "summary": {
+        "oneLiner": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+        "capabilities": [
+          "Python 3.8 or newer. Check with python --version. If you do not have it, get it free from python.org.",
+          "An email address. A free one is fine."
+        ],
+        "quickStart": "python fuck_data_brokers.py",
+        "readmeExcerpt": "# f*ck_data_brokers.py\n[](https://github.com/gary23w/f-ck_data_brokers/actions/workflows/tests.yml)\n[](https://github.com/gary23w/f-ck_data_brokers/stargazers)\n[](https://github.com/gary23w/f-ck_data_brokers/forks)\n[](LICENSE)\n[](https://github.com/gary23w/f-ck_data_brokers/commits/main)\n🌐 **[Language guides](https://github.com/gary23w/f-ck_data_brokers/wiki/Language-guides)**　[English](#use-it-without-ai) · [简体中文](https://github.com/gary23w/f-ck_data_brokers/wiki/Chinese-Simplified) · [繁體中文](https://github.com/gary23w/f-ck_data_brokers/wiki/Chinese-Traditional) · [Português](https://github.com/gary23w/f-ck_data_brokers/wiki/Portuguese) · [Español](https://github.com/gary23w/f-ck_data_brokers/wiki/Spanish) · [Français](https://github.com/gary23w/f-ck_data_brokers/wiki/French)\n**[Opt out o"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/gary23w/f-ck_data_brokers",
+        "gitingest": "https://gitingest.com/gary23w/f-ck_data_brokers"
+      }
+    },
+    {
+      "id": 1493371032,
+      "full_name": "anomalyco/blood",
+      "name": "blood",
+      "owner": "anomalyco",
+      "avatar": "https://avatars.githubusercontent.com/u/66570915?v=4",
+      "html_url": "https://github.com/anomalyco/blood",
+      "description": "A stupidly fast language for building anything.",
+      "language": "C",
+      "stars": 9785,
+      "starsToday": 0,
+      "forks": 339,
+      "open_issues": 1937,
+      "topics": [
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types",
+        "systems-programming"
+      ],
+      "license": "MIT",
+      "default_branch": "dev",
+      "pushed_at": "2026-12-25T01:57:30Z",
+      "hotspot": "dev-tools",
+      "hotspotLabel": "开发效率 & CLI",
+      "hotspots": [
+        "dev-tools"
+      ],
+      "summary": {
+        "oneLiner": "A stupidly fast language for building anything.",
+        "capabilities": [
+          "Property-based testing runs a test with generated input and shrinks failures to small examples.",
+          "Model checking tests a condition in every reachable state of a finite model, using the verify library.",
+          "Memory safety. Blood checks ownership at compile time, with no garbage collector and no lifetime parameters.",
+          "Structured concurrency. Tasks can race, run in parallel or have a time limit. A scope waits for all of its tasks before it returns."
+        ],
+        "quickStart": "Or paste this prompt into your coding agent:",
+        "readmeExcerpt": "**A stupidly fast language for building anything.**\n[Website](https://blood-lang.org) · [Get started](#get-started) · [Guide](docs/guide/README.md) · [Examples](examples/README.md)\nEnglish  |\n简体中文  |\n繁體中文\nhttps://github.com/user-attachments/assets/57507bdd-90f0-4909-9957-9301376fa681\n> [!WARNING]\n> **Blood is early pre-alpha and will change a lot, with no backward compatibility before 1.0.**\n> The ownership checker has [known gaps](.github/SECURITY.md#what-blood-does-and-doesnt-protect). The cryptography and TLS are unaudited. **Do not use them in production.**\nBlood is a systems programming language. It compiles to native code and WebAssembly.\n- **Incremental checks.** `blood check` reuses earlier results, and `blood test` skips tests whose results can't have changed. In Blood's own 3.6 m"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/anomalyco/blood",
+        "gitingest": "https://gitingest.com/anomalyco/blood"
+      }
+    },
+    {
+      "id": 1471422729,
+      "full_name": "alesha-pro/llm.asm",
+      "name": "llm.asm",
+      "owner": "alesha-pro",
+      "avatar": "https://avatars.githubusercontent.com/u/68546545?v=4",
+      "html_url": "https://github.com/alesha-pro/llm.asm",
+      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+      "language": "Assembly",
+      "stars": 9495,
+      "starsToday": 0,
+      "forks": 1413,
+      "open_issues": 79,
+      "topics": [
+        "assembly",
+        "avx2",
+        "bare-metal",
+        "gpu",
+        "llm",
+        "machine-learning"
+      ],
+      "license": "NOASSERTION",
+      "default_branch": "main",
+      "pushed_at": "2026-12-24T21:55:23Z",
+      "hotspot": "ai-agent",
+      "hotspotLabel": "AI Agent & LLM",
+      "hotspots": [
+        "ai-agent"
+      ],
+      "summary": {
+        "oneLiner": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB V",
+        "capabilities": [
+          "Built-In Tiny C Compiler & RAM-FS: Compiles a Standard-C subset ( canvas API) in `"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "# llm.asm\n### Beyond Linux. Beyond CUDA. Beyond the Operating System.\n**A self-evolving Ring-0 AI operating system and GPU inference engine written in pure x86-64 NASM and hand-assembled NVIDIA Ampere SASS.**\nBoots straight onto an RTX 3090 from UEFI with **zero Linux, zero CUDA, zero NVIDIA driver, and zero `libc`** — running **`Qwen4-35B-A3B`** (`64K` context in `22 GB` VRAM) while writing, compiling, and hot-reloading live Ring-0 C apps in a split-pane framebuffer as you interact with them.\n[](00-engine/)\n[](00-engine/baremetal/)\n[](CONTRIBUTING.md)\n[](LICENSE)\n[](https://github.com/alesha-pro/llm.asm/stargazers)\n[](https://x.com/superalesha)\n[](https://github.com/alesha-pro/weird-silicon)\n[Flagship OS](#beyond-the-os-self-evolving-bare-metal-ai) · [Performance](#verified-bare-metal-per"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/alesha-pro/llm.asm",
+        "gitingest": "https://gitingest.com/alesha-pro/llm.asm"
+      }
+    },
+    {
+      "id": 1485412935,
+      "full_name": "HKUDS/Game-Anything",
+      "name": "Game-Anything",
+      "owner": "HKUDS",
+      "avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
+      "html_url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "language": "JavaScript",
+      "stars": 9304,
+      "starsToday": 0,
+      "forks": 910,
+      "open_issues": 13,
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-24T17:48:17Z",
+      "hotspot": "ai-agent",
+      "hotspotLabel": "AI Agent & LLM",
+      "hotspots": [
+        "ai-agent"
+      ],
+      "summary": {
+        "oneLiner": "Game-Anything: Play Games. Learn Anything",
+        "capabilities": [
+          "🎮 Learn through decisions: Apply concepts directly instead of memorizing them.",
+          "⚡ Get immediate feedback: See how each choice affects the outcome.",
+          "🔁 Improve through replay: Experiment, adapt, and try different strategies.",
+          "🧠 No passive quizzes: The knowledge is embedded in the rules of the game."
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "English · [简体中文](README_zh.md) · [Türkçe](README_tr.md) · [Português (Brasil)](README_pt-BR.md) · [한국어](README_ko.md)\nGame-Anything: Play Games. Learn Anything\nTurn anything you want to learn into an interactive game—with AI.\n\"寓教于乐，玩中学，学中玩\"\nAGX: Agent-native Gaming Platform for Learning\n[][node-requirement] [][python-requirement] [][ci-workflow] [][project-license] [](https://www.npmjs.com/package/game-anything)\n[][gamehub] [](https://agx.cool/#/gamehub/assets) [](#make-your-own-game) [](#wechat-group)\n[](https://x.com/Warren_Wu1)\n[Learn by Playing](#learn-by-playing) · [Build Your Own Game](#make-your-own-game) · [Explore GameHub](#gamehub-build-a-game-submit-a-pr-share-it-with-everyone) · [Quick Start](#quick-start) · [AI Practice](#ai-practice)\n## Learn by Playing\n**Learn through play, "
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/HKUDS/Game-Anything",
+        "gitingest": "https://gitingest.com/HKUDS/Game-Anything"
+      }
+    },
+    {
+      "id": 1491559010,
+      "full_name": "51bodila/all-uncensored-ai",
+      "name": "all-uncensored-ai",
+      "owner": "51bodila",
+      "avatar": "https://avatars.githubusercontent.com/u/360441996?v=4",
+      "html_url": "https://github.com/51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "language": "Python",
+      "stars": 8609,
+      "starsToday": 0,
+      "forks": 964,
+      "open_issues": 74,
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai",
+        "local-llm"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-21T07:18:02Z",
+      "hotspot": "ai-agent",
+      "hotspotLabel": "AI Agent & LLM",
+      "hotspots": [
+        "ai-agent",
+        "dev-tools"
+      ],
+      "summary": {
+        "oneLiner": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "capabilities": [
+          "It reads your GPU, RAM and free disk, then picks the strongest uncensored model that fits, or tells you if the one you chose fits.",
+          "It installs Ollama and the model, then builds my-ai with a context sized to your free memory (8K to 64K).",
+          "It tests the speed, and uai test asks 20 harmless questions that mainstream assistants often refuse."
+        ],
+        "quickStart": "curl -fsSL https://raw.githubusercontent.com/51bodila/all-uncensored-ai/main/install.sh | bash",
+        "readmeExcerpt": "Your own uncensored AI on your computer or your phone. Free, offline and private: no account, no limits, no refusals.\nOne command checks your device, picks the best of hundreds of ranked models (uncensored builds next to the makers' originals), installs and tunes it. On a phone you get the exact file and 4 steps, and every model is on  0xcodila.com/uncensored-ai .\nCloud AIs refuse or hedge on plenty of harmless questions, and every chat goes to their servers. Choosing a local uncensored model yourself means comparing over 100 models and their quants against your VRAM, and then Ollama's 4K default context (on cards under 24 GB) makes long chats forget how they started. uai does the choosing and the setup:\n- It reads your GPU, RAM and free disk, then picks the strongest uncensored model that"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/51bodila/all-uncensored-ai",
+        "gitingest": "https://gitingest.com/51bodila/all-uncensored-ai"
+      }
+    },
+    {
+      "id": 1489850156,
+      "full_name": "Misakago/langcore-live2d-studio",
+      "name": "langcore-live2d-studio",
+      "owner": "Misakago",
+      "avatar": "https://avatars.githubusercontent.com/u/114428061?v=4",
+      "html_url": "https://github.com/Misakago/langcore-live2d-studio",
+      "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+      "language": "TypeScript",
+      "stars": 4028,
+      "starsToday": 0,
+      "forks": 466,
+      "open_issues": 94,
+      "topics": [
+        "2d-animation",
+        "agent-skills",
+        "ai-agent",
+        "anime",
+        "arkit",
+        "avatar"
+      ],
+      "license": "AGPL-3.0",
+      "default_branch": "main",
+      "pushed_at": "2026-12-25T01:57:11Z",
+      "hotspot": "frontend",
+      "hotspotLabel": "前端 & 全栈",
+      "hotspots": [
+        "frontend"
+      ],
+      "summary": {
+        "oneLiner": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+        "capabilities": [
+          "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+          "核心技术栈：TypeScript",
+          "覆盖方向：2d-animation / agent-skills / ai-agent / anime"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "> [!WARNING]\n> **安全警示：警惕冒充官方的 Windows 安装包。** 第三方发布的 `LangCore-Live2D-Studio-x64.7z` 及其中的 `LangCore-Live2D-Studio-x64.exe` 不是本项目发布的，疑似含有恶意软件。请勿下载或运行。\n>\n> 请从 [官方 GitHub 仓库](https://github.com/Misakago/langcore-live2d-studio)、[官方 Releases](https://github.com/Misakago/langcore-live2d-studio/releases) 或本文列出的站点获取项目。若已运行可疑程序，请将该设备断网，并使用可信的安全工具进行完整扫描。\n简体中文  ·\nEnglish  ·\n日本語  ·\n한국어\n# LangCore Live2D Studio\n2026 年 12 月 10–11 日 JavaScript 日榜连续两天第一 · 12 月 10 日全语言日榜第 6 名\n一张设定图，47 个图层。打开摄像头，试试转头、眨眼和微笑，让语核酱跟着你动。\n**[打开语核酱公益站](https://langcore-live2d-studio.togetherconsider.workers.dev/)**　·　**[国内站](https://live2d.misakamikoto.tech/)**　·　[快速开始](#start-here)　·　[角色胶囊](#characters)　·　[创意工坊](#showcase)"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/Misakago/langcore-live2d-studio",
+        "gitingest": "https://gitingest.com/Misakago/langcore-live2d-studio"
+      }
+    },
+    {
+      "id": 1475266930,
+      "full_name": "codeWithNitish01/OpenUltron",
+      "name": "OpenUltron",
+      "owner": "codeWithNitish01",
+      "avatar": "https://avatars.githubusercontent.com/u/268613056?v=4",
+      "html_url": "https://github.com/codeWithNitish01/OpenUltron",
+      "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
+      "language": "Python",
+      "stars": 3902,
+      "starsToday": 0,
+      "forks": 624,
+      "open_issues": 96,
+      "topics": [
+        "ai-agent",
+        "ai-assistant",
+        "android",
+        "computer-use",
+        "jarvis",
+        "llm"
+      ],
+      "license": "Apache-2.0",
+      "default_branch": "main",
+      "pushed_at": "2026-12-24T23:25:08Z",
+      "hotspot": "ai-agent",
+      "hotspotLabel": "AI Agent & LLM",
+      "hotspots": [
+        "ai-agent",
+        "frontend"
+      ],
+      "summary": {
+        "oneLiner": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open ",
+        "capabilities": [
+          "Hands-free. The \"Ultron\" wake word and speech-to-text run offline. Answers come back in a deep, metallic voice.",
+          "Voice ID. It learns your voice on your PC and ignores the ones it doesn't recognise, like the TV or a friend shouting \"Ultron\".",
+          "Instant commands. Time, volume, media, brightness, lock and opening apps take about 0.1 s, with no AI call.",
+          "Your day. Reminders, a morning brief, Google Calendar, and Gmail that reads and drafts but never sends."
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "# Talk to your PC or your phone. It answers. Then it does the work.\n### One free, open-source assistant for Windows and Android. Ask it anything out loud, or switch on **Pilot** and it uses the mouse or the touchscreen for you.\n> 🎉 **New: Ultron is on your phone.** Ultron for Android 1.0.6 is out as a test version. **[Download the APK and see what's new](https://github.com/codeWithNitish01/OpenUltron/releases/tag/android-v1.0.6-test)**\n| 💻 **On your PC** | 📱 **On your phone** |\n| :---: | :---: |\n|   |   |\n| *\"Pilot mode. Add 12 and 30.\"* Then: *\"Now multiply 7 by 8.\"* An AI cursor clicks it all. Nobody touches the mouse. | *\"Scroll down to Sam's post and like it.\"* It scrolls and taps by itself. Before it posts a comment, it asks **Yes or No**. |\n**$0. Windows 10/11 and Android. No subs"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/codeWithNitish01/OpenUltron",
+        "gitingest": "https://gitingest.com/codeWithNitish01/OpenUltron"
+      }
+    },
+    {
+      "id": 1473445698,
+      "full_name": "beautifulrem/tdl-next",
+      "name": "tdl-next",
+      "owner": "beautifulrem",
+      "avatar": "https://avatars.githubusercontent.com/u/98527099?v=4",
+      "html_url": "https://github.com/beautifulrem/tdl-next",
+      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+      "language": "Rust",
+      "stars": 3089,
+      "starsToday": 0,
+      "forks": 69,
+      "open_issues": 4,
+      "topics": [
+        "cli",
+        "downloader",
+        "file-transfer",
+        "mtproto",
+        "ratatui",
+        "resumable-download"
+      ],
+      "license": "AGPL-3.0",
+      "default_branch": "main",
+      "pushed_at": "2026-12-25T01:56:14Z",
+      "hotspot": "dev-tools",
+      "hotspotLabel": "开发效率 & CLI",
+      "hotspots": [
+        "dev-tools"
+      ],
+      "summary": {
+        "oneLiner": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+        "capabilities": [
+          "Fast. Every Telegram data center gets its own pool of media connections, and concurrency adapts to Telegram's rate limits.",
+          "Whole chats, not only links. Export a chat, filter it by type and size, and download the result under file names you choose.",
+          "Stream before you download. tdln dl --serve lets a player such as mpv play and seek through a video that is still on Telegram.",
+          "Made for people and scripts. Live progress and a fullscreen TUI at the terminal; JSON output, previews, and fixed exit codes in a pipeline."
+        ],
+        "quickStart": "curl -fsSL https://raw.githubusercontent.com/beautifulrem/tdl-next/main/scripts/install.sh | sh",
+        "readmeExcerpt": "tdl-next\nFast, resumable Telegram media transfers from your terminal.\nOne binary,  tdln , to download, upload, forward, export, and stream. A Rust rewrite of  tdl .\nEnglish  ·  简体中文  ·  Docs  ·  Changelog  ·  LINUX DO\nA real  tdln tui  session, recorded against the offline mock Telegram cluster from the test suite.\n## Highlights\n- **Fast.** Every Telegram data center gets its own pool of media connections, and concurrency adapts to Telegram's rate limits.\n- **Picks up where it stopped.** Progress is saved chunk by chunk. After a crash or `Ctrl+C`, run the same command again and only the missing parts are fetched.\n- **Whole chats, not only links.** Export a chat, [filter](docs/filtering-and-templates.md) it by type and size, and download the result under file names you choose.\n- **Stream be"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/beautifulrem/tdl-next",
+        "gitingest": "https://gitingest.com/beautifulrem/tdl-next"
+      }
+    },
+    {
+      "id": 1488346047,
+      "full_name": "erkamyaman/sleepytoken",
+      "name": "sleepytoken",
+      "owner": "erkamyaman",
+      "avatar": "https://avatars.githubusercontent.com/u/88717125?v=4",
+      "html_url": "https://github.com/erkamyaman/sleepytoken",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "language": "Rust",
+      "stars": 2681,
+      "starsToday": 0,
+      "forks": 248,
+      "open_issues": 12,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "automation",
+        "claude-code",
+        "cli",
+        "codex"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-24T20:10:41Z",
+      "hotspot": "ai-agent",
+      "hotspotLabel": "AI Agent & LLM",
+      "hotspots": [
+        "ai-agent",
+        "dev-tools"
+      ],
+      "summary": {
+        "oneLiner": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+        "capabilities": [
+          "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+          "核心技术栈：Rust",
+          "覆盖方向：ai / ai-agents / automation / claude-code"
+        ],
+        "quickStart": "Something specific in mind? Give it as the first prompt, and it still never asks a question after that:",
+        "readmeExcerpt": "sleepytoken\nYou sleep. Your agents don't.\nYour AI usage resets at 3am with 40% still unused. sleepytoken spends it. It reads your notes and agent sessions, picks the ideas you never got to, and your coding agents build them overnight. No questions asked.\nInstall   ·  Releases  ·  Agents  ·  Idea sources  ·  Safety\nMade in Türkiye 🇹🇷 by  erKam Yaman  ·  ❤️ Sponsor me\nAn example night ( docs/demo-night ), played back with  sleepytoken replay .\nMine\nReads your Claude, Codex, Gemini and other agent sessions, your notes, TODO comments and issues, and ranks the ideas you keep coming back to.\nPick\nAn agent reads the ranked ideas and picks tonight's work: unfinished, worth doing, and doable alone in a few hours.\nGrill\nEach idea is grilled one decision at a time, and the agent answers every quest"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/erkamyaman/sleepytoken",
+        "gitingest": "https://gitingest.com/erkamyaman/sleepytoken"
+      }
+    },
+    {
+      "id": 1483717271,
+      "full_name": "NVlabs/nanolize",
+      "name": "nanolize",
+      "owner": "NVlabs",
+      "avatar": "https://avatars.githubusercontent.com/u/2695301?v=4",
+      "html_url": "https://github.com/NVlabs/nanolize",
+      "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
+      "language": "Python",
+      "stars": 2525,
+      "starsToday": 0,
+      "forks": 176,
+      "open_issues": 29,
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "llm",
+        "mcp"
+      ],
+      "license": "Apache-2.0",
+      "default_branch": "main",
+      "pushed_at": "2026-12-24T17:53:29Z",
+      "hotspot": "ai-agent",
+      "hotspotLabel": "AI Agent & LLM",
+      "hotspots": [
+        "ai-agent"
+      ],
+      "summary": {
+        "oneLiner": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
+        "capabilities": [
+          "Nano Code2Video skill helps a single agent write code to build 3D scenes, animate cameras and sync sound.",
+          "nano code2video harness coordinates multiple agents to build Blender scenes, compare shots and render the film on a Slurm cluster."
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "## 🎬 Nano Code2Video\n- [Nano Code2Video skill](nano-code2video/skill/) helps a single agent write code to build 3D scenes, animate cameras and sync sound.\n- [nano code2video harness](nano-code2video/harness/) coordinates multiple agents to build Blender scenes, compare shots and render the film on a Slurm cluster.\nFilm\nVideo\nCode\nLength\nAgents\nTokens (M)\nModel cost\nGPU hours\nApollo 11 ( Blog )"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/NVlabs/nanolize",
+        "gitingest": "https://gitingest.com/NVlabs/nanolize"
+      }
+    },
+    {
+      "id": 1485352195,
+      "full_name": "gogoymh/ontology-anything",
+      "name": "ontology-anything",
+      "owner": "gogoymh",
+      "avatar": "https://avatars.githubusercontent.com/u/42461677?v=4",
+      "html_url": "https://github.com/gogoymh/ontology-anything",
+      "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+      "language": "Rust",
+      "stars": 1872,
+      "starsToday": 0,
+      "forks": 207,
+      "open_issues": 5,
+      "topics": [
+        "ai-agents",
+        "entity-extraction",
+        "grpc",
+        "information-extraction",
+        "json-ld",
+        "knowledge-graph"
+      ],
+      "license": "Apache-2.0",
+      "default_branch": "main",
+      "pushed_at": "2026-12-25T01:20:06Z",
+      "hotspot": "ai-agent",
+      "hotspotLabel": "AI Agent & LLM",
+      "hotspots": [
+        "ai-agent"
+      ],
+      "summary": {
+        "oneLiner": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+        "capabilities": [
+          "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+          "核心技术栈：Rust",
+          "覆盖方向：ai-agents / entity-extraction / grpc / information-extraction"
+        ],
+        "quickStart": "ontology-anything extract examples/mixed/ --offline     # a calendar, a chat export, contacts and code",
+        "readmeExcerpt": "# Ontology Anything\n### Turn any data into a verified ontology\nText, documents, images, audio, and video become schema-grounded entities and relations,\nwith provenance for every fact, from one stateless Rust microservice.\nReads what it can with zero model calls, sends the rest to an LLM, and keeps only the facts it finds in the source.\n**Swap the input, the algorithm or the output format. The other two stay as they are.**\n| 1 · Input | 2 · Algorithm | 3 · Output format |\n|:-:|:-:|:-:|\n| PDF, Office, tables, code, chats, images, audio, video | 17 built in, or your own script in any language | JSON, JSON-LD, Turtle, Neo4j, GraphML, Mermaid, MCP records |\n| pass another file, folder or URL | `--strategy` | `-f` |\n**Scored on 200 human-annotated public documents in seven languages, with the ca"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/gogoymh/ontology-anything",
+        "gitingest": "https://gitingest.com/gogoymh/ontology-anything"
+      }
+    },
+    {
+      "id": 1496357476,
+      "full_name": "rustyardorg/rustyard",
+      "name": "rustyard",
+      "owner": "rustyardorg",
+      "avatar": "https://avatars.githubusercontent.com/u/368971516?v=4",
+      "html_url": "https://github.com/rustyardorg/rustyard",
+      "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "language": "Rust",
+      "stars": 1535,
+      "starsToday": 0,
+      "forks": 143,
+      "open_issues": 33,
+      "topics": [
+        "ai-agents",
+        "app-store",
+        "cli",
+        "cross-platform",
+        "desktop-app",
+        "developer-tools"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-25T01:41:40Z",
+      "hotspot": "dev-tools",
+      "hotspotLabel": "开发效率 & CLI",
+      "hotspots": [
+        "dev-tools"
+      ],
+      "summary": {
+        "oneLiner": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+        "capabilities": [
+          "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+          "核心技术栈：Rust",
+          "覆盖方向：ai-agents / app-store / cli / cross-platform"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "Rustyard\nThe app store for software written in Rust.\nFind, install and update Rust alternatives to the programs you already use.\n&nbsp;\n&nbsp;\n**Rustyard** is a free, open-source app store and package manager for applications written in Rust. Type the name of a program you already use, such as VS Code, grep or TeamViewer, and Rustyard shows the Rust alternatives (Zed, ripgrep, RustDesk), how closely each one replaces it, and what it can't do yet. One click installs it on Windows, macOS or Linux, checked against its published checksum. Think of it as an open-source alternative to the Mac App Store, Microsoft Store or Setapp, for software written in Rust.\nThere's a Rust alternative for that\nZed    for VS Code\nRustDesk    for TeamViewer\nuv    for pip\nTypst    for LaTeX\nZellij    for tmux"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/rustyardorg/rustyard",
+        "gitingest": "https://gitingest.com/rustyardorg/rustyard"
+      }
+    },
+    {
+      "id": 1473781940,
+      "full_name": "sherwinvishesh/clara",
+      "name": "clara",
+      "owner": "sherwinvishesh",
+      "avatar": "https://avatars.githubusercontent.com/u/60791187?v=4",
+      "html_url": "https://github.com/sherwinvishesh/clara",
+      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+      "language": "TypeScript",
+      "stars": 1408,
+      "starsToday": 0,
+      "forks": 168,
+      "open_issues": 5,
+      "topics": [
+        "agile",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents"
+      ],
+      "license": "Apache-2.0",
+      "default_branch": "main",
+      "pushed_at": "2026-12-18T18:45:38Z",
+      "hotspot": "dev-tools",
+      "hotspotLabel": "开发效率 & CLI",
+      "hotspots": [
+        "dev-tools"
+      ],
+      "summary": {
+        "oneLiner": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+        "capabilities": [
+          "Guardrails and memory",
+          "Try it in ten seconds",
+          "A second brain for the project",
+          "How it compares"
+        ],
+        "quickStart": "npx clara-ipm demo",
+        "readmeExcerpt": "# Clara\n**Jira tracks work. Clara ships it.**\nGuardrails and memory for AI-written code, living in your repo.\nProject management for software teams that work with coding agents. The board is a folder of\nMarkdown files in your repository, so there is no server, no database and no account. People\nuse the command line or a web board; agents use the same board over MCP, claim tickets, work\nin their own git worktrees and hand their work in for review. Around the board sits a second\nbrain: a wiki of the project that the agents keep, linked to every ticket, document and file\nof code it names.\n[](https://www.npmjs.com/package/clara-ipm)\n[](https://www.apache.org/licenses/LICENSE-2.0)\n[](#try-it-in-ten-seconds)"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/sherwinvishesh/clara",
+        "gitingest": "https://gitingest.com/sherwinvishesh/clara"
+      }
+    },
+    {
+      "id": 1482049523,
+      "full_name": "sarvarbekabdupattoyev/dictator-win",
+      "name": "dictator-win",
+      "owner": "sarvarbekabdupattoyev",
+      "avatar": "https://avatars.githubusercontent.com/u/64975577?v=4",
+      "html_url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+      "language": "Python",
+      "stars": 1294,
+      "starsToday": 0,
+      "forks": 77,
+      "open_issues": 0,
+      "topics": [
+        "agent-memory",
+        "ai-agent",
+        "computer-use",
+        "desktop-automation",
+        "dictation",
+        "docker"
+      ],
+      "license": "Apache-2.0",
+      "default_branch": "main",
+      "pushed_at": "2026-12-17T17:39:06Z",
+      "hotspot": "infra",
+      "hotspotLabel": "系统 & DevOps",
+      "hotspots": [
+        "infra"
+      ],
+      "summary": {
+        "oneLiner": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+        "capabilities": [
+          "ChatGPT plan (sign-in through Codex): click *Sign in with ChatGPT*. The app shows a code and opens",
+          "Other providers: enter the API key (it is stored encrypted with DPAPI)."
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "**English** | [O'zbekcha](README.uz.md) | [Русский](README.ru.md)\n# Dictator for Windows\nDictator is a free, open-source AI agent for Windows. Ask it to work with desktop apps, Chrome and files, summarize a Telegram chat, or run a task on a schedule. [Hermes Agent](https://github.com/NousResearch/hermes-agent) runs directly on your PC or in an isolated Docker environment. You can give it tasks from the desktop chat or your own Telegram bot.\n[Download for Windows](../../releases/latest) · [Product tour](https://diktator.uz/) · [Guide for AI assistants](site/llms.txt) · [Privacy](PRIVACY.md)\n## What Dictator can do\n| Capability | What you can do |\n|---|---|\n| **Windows and Chrome control** | Work with files, interact with apps using Windows UI Automation, and search the web in Chrome. You ca"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/sarvarbekabdupattoyev/dictator-win",
+        "gitingest": "https://gitingest.com/sarvarbekabdupattoyev/dictator-win"
+      }
+    },
+    {
+      "id": 1475519636,
+      "full_name": "Henglie/Evihcra",
+      "name": "Evihcra",
+      "owner": "Henglie",
+      "avatar": "https://avatars.githubusercontent.com/u/90338155?v=4",
+      "html_url": "https://github.com/Henglie/Evihcra",
+      "description": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
+      "language": "C++",
+      "stars": 1212,
+      "starsToday": 0,
+      "forks": 67,
+      "open_issues": 12,
+      "topics": [
+        "7z",
+        "anti-compression",
+        "archiver",
+        "cli",
+        "compression",
+        "cpp"
+      ],
+      "license": "Apache-2.0",
+      "default_branch": "main",
+      "pushed_at": "2026-12-13T11:51:24Z",
+      "hotspot": "dev-tools",
+      "hotspotLabel": "开发效率 & CLI",
+      "hotspots": [
+        "dev-tools"
+      ],
+      "summary": {
+        "oneLiner": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
+        "capabilities": [
+          "GitHub Releases：v0.1.4",
+          "百度网盘下载：https://pan.baidu.com/s/1EH207Hm-uszWzZke2Tq7gg?pwd=0000",
+          "夸克网盘下载：https://pan.quark.cn/s/886145399d4d",
+          "把文件或文件夹生成 比原始数据更大的压缩包，让普通解压软件（如：winrar、7z、360解压、winzip、好压、快压）正常还原原文件。"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "简体中文  ·  繁體中文  ·  日本語  ·  한국어  ·  English  ·  Français  ·  Русский  ·  العربية  ·  Türkçe\n不压缩包 · Evihcra\n把文件压得更大，还能正常解压。  不塞无效数据，使用标准归档格式。纯本地运行，原生 Windows 界面，支持命令行。\n## 📥 下载\n- GitHub Releases：[v0.1.4](https://github.com/Henglie/Evihcra/releases/tag/v0.1.4)\n- Windows x64 / x86 / ARM64、Linux x64 CLI、macOS Universal、Android 测试包；完整包均由 Evihcra 自己编码，前五包约 **10 MiB**。Android 三架构 APK 本身超过 10 MiB，完整包约 **24 MiB**；附 `SHA256SUMS.txt`。构建状态见 [Actions](https://github.com/Henglie/Evihcra/actions/workflows/macos.yml)。\n- 百度网盘下载：[https://pan.baidu.com/s/1EH207Hm-uszWzZke2Tq7gg?pwd=0000](https://pan.baidu.com/s/1EH207Hm-uszWzZke2Tq7gg?pwd=0000)\n- 夸克网盘下载：[https://pan.quark.cn/s/886145399d4d](https://pan.quark.cn/s/886145399d4d)\n## ✨ 它能做什么\n- 把文件或文件夹生成 **比原始数据更大的压缩包**，让普通解压软件（如：winrar、7z、360解压、winzip、好压、快压）正常还原原文"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/Henglie/Evihcra",
+        "gitingest": "https://gitingest.com/Henglie/Evihcra"
+      }
+    },
+    {
+      "id": 1499377149,
+      "full_name": "xuliang2024/lowb",
+      "name": "lowb",
+      "owner": "xuliang2024",
+      "avatar": "https://avatars.githubusercontent.com/u/3852922?v=4",
+      "html_url": "https://github.com/xuliang2024/lowb",
+      "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+      "language": "TypeScript",
+      "stars": 1142,
+      "starsToday": 0,
+      "forks": 129,
+      "open_issues": 4,
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-pricing",
+        "ai-subscription",
+        "api-relay",
+        "chatgpt"
+      ],
+      "license": "NOASSERTION",
+      "default_branch": "main",
+      "pushed_at": "2026-12-24T07:32:06Z",
+      "hotspot": "frontend",
+      "hotspotLabel": "前端 & 全栈",
+      "hotspots": [
+        "frontend"
+      ],
+      "summary": {
+        "oneLiner": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscriptio",
+        "capabilities": [
+          "准备购买 ChatGPT Plus / Pro / Team、Claude Pro / Max、Gemini、Grok、Cursor 等 AI 服务的用户：快速摸清市场中位价与质保最低价，分辨成品号、代充、CDK 与拼车车位，避免买贵或踩坑。",
+          "寻找稳定 API 中转站的开发者：按底层面板（New API / Sub2API / 自研）、实测延迟、开放注册状态与近 30 天心跳可用率横向对比 170+ 站点。",
+          "盯低价与补货的进阶买家 / 采购方：通过实时价格异动榜与 90 天单品历史，第一时间捕获真降价与缺货补货，识破先涨后降套路。",
+          "使用 Claude Code / Codex / OpenCode / Cursor 的 AI 重度用户：装一条 lowb CLI，直接在终端或 Agent 对话里完成比价、查店、背调全流程。"
+        ],
+        "quickStart": "### 常用采购比价命令",
+        "readmeExcerpt": "Lowb.cc 行情 - AI 账号比价、自助小店榜与 API 中转站监控雷达\n以可核验的历史价格、库存与可用率为基准，让每一次 AI 订阅、账号与 API 采购都有据可查。\n聚合 1,440+ 自助小店、39,500+ 在售商品与 170+ API 中转站，覆盖 ChatGPT Plus / Pro / Team、Claude Pro / Max、Gemini、Grok、Cursor、API 额度、海外邮箱与接码服务，提供 90 天调价追踪、30 天心跳监控与零依赖 AI Agent 采购 CLI。\n在线访问 lowb.cc ↗   ·\n核心模块  ·\nAI Agent CLI  ·\n适合谁  ·\n痛点  ·\n怎么解决  ·\n快速开始  ·\n公开文档  ·\nFAQ  ·"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/xuliang2024/lowb",
+        "gitingest": "https://gitingest.com/xuliang2024/lowb"
+      }
+    },
+    {
+      "id": 1477778752,
+      "full_name": "Donglai-Wang/scholar-board",
+      "name": "scholar-board",
+      "owner": "Donglai-Wang",
+      "avatar": "https://avatars.githubusercontent.com/u/328691521?v=4",
+      "html_url": "https://github.com/Donglai-Wang/scholar-board",
+      "description": "懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
+      "language": "TypeScript",
+      "stars": 822,
+      "starsToday": 0,
+      "forks": 12,
+      "open_issues": 5,
+      "topics": [
+        "ai-agent",
+        "ap-courses",
+        "canvas",
+        "college-admissions",
+        "deepseek",
+        "electron"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-11T01:15:18Z",
+      "hotspot": "frontend",
+      "hotspotLabel": "前端 & 全栈",
+      "hotspots": [
+        "frontend"
+      ],
+      "summary": {
+        "oneLiner": "懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
+        "capabilities": [
+          "Windows：如果提示“Windows 已保护你的电脑”，点“更多信息 → 仍要运行”。安装包没有代码签名。",
+          "macOS：把 Scholar Board 拖进“应用程序”。应用没有经过 Apple 公证，第一次打开会被拦截：到“系统设置 → 隐私与安全性”，在底部点“仍要打开”。macOS 13、14 也可以按住 Control 点按应用，选“打开”。只需要确认一次。",
+          "欢迎页选 “体验演示数据”，不需要 Canvas 账号就能看到全部功能。演示数据里的学生、老师和成绩都是虚构的。",
+          "DeepSeek：所有文字类 AI 功能（简报、识别通知、整理笔记、出题、错因分析、升学规划、Scholar AI）。"
+        ],
+        "quickStart": "git clone https://github.com/Donglai-Wang/scholar-board.git",
+        "readmeExcerpt": "# Scholar Board\n**懂你课程的 AI 学习副驾**\n成绩、课表、作业、笔记、练习和升学规划，放进一个桌面应用。数据只存在你自己的电脑上。\n[](https://github.com/Donglai-Wang/scholar-board/releases/latest)\n[](https://github.com/Donglai-Wang/scholar-board/releases/latest)\n[](https://github.com/Donglai-Wang/scholar-board/releases)\n[](LICENSE)\n[](https://github.com/Donglai-Wang/scholar-board/stargazers)\n[](https://truestars.dev/r/donglai-wang/scholar-board/)\n**中文** · [English](README.en.md)\n## 为什么做它\n国际高中生的学习信息散在好几个地方：成绩在 Canvas，作业通知在微信群和 AP Classroom，笔记在纸上。每到周日晚上，要翻三个地方才知道明天交什么；想知道期末要考多少分才能拿 A，还得自己按学校规则手算。"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/Donglai-Wang/scholar-board",
+        "gitingest": "https://gitingest.com/Donglai-Wang/scholar-board"
+      }
+    },
+    {
+      "id": 1480095863,
+      "full_name": "matheusmongarde/zapflow",
+      "name": "zapflow",
+      "owner": "matheusmongarde",
+      "avatar": "https://avatars.githubusercontent.com/u/215304812?v=4",
+      "html_url": "https://github.com/matheusmongarde/zapflow",
+      "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+      "language": "JavaScript",
+      "stars": 797,
+      "starsToday": 0,
+      "forks": 239,
+      "open_issues": 4,
+      "topics": [
+        "ai-agents",
+        "baileys",
+        "brasil",
+        "chatbot",
+        "claude",
+        "crm"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-17T00:30:44Z",
+      "hotspot": "frontend",
+      "hotspotLabel": "前端 & 全栈",
+      "hotspots": [
+        "frontend"
+      ],
+      "summary": {
+        "oneLiner": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+        "capabilities": [
+          "[ ] Entrar no grupo do WhatsApp",
+          "[ ] Seguir o @achillessjunior no X",
+          "[ ] Seguir o @mongarde no X",
+          "[ ] Seguir o @joaoedicao no X"
+        ],
+        "quickStart": "git clone https://github.com/matheusmongarde/zapflow.git",
+        "readmeExcerpt": "> [!IMPORTANT]\n> **Arrumamos a casa (04/12/2026).** O histórico do repositório foi reorganizado. Se você já tinha baixado o ZapFlow e o `git pull` der erro, rode uma vez dentro da pasta:\n>\n> Atenção: isso descarta alterações que você tenha feito no código. Depois disso o `git pull` volta a funcionar normalmente.\n# ZapFlow OS\n**Seu WhatsApp virou CRM. Grátis, aberto e rodando no seu PC ou VPS.**\nAtendimento, funil, Pix, agenda e agentes de IA no mesmo lugar, sem mensalidade.\n[](./LICENSE)\n[](https://nodejs.org)\n[](https://react.dev)\n[](#whatsapp)\n[](#)"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/matheusmongarde/zapflow",
+        "gitingest": "https://gitingest.com/matheusmongarde/zapflow"
+      }
+    },
+    {
+      "id": 1477642820,
+      "full_name": "goccy/go-linux",
+      "name": "go-linux",
+      "owner": "goccy",
+      "avatar": "https://avatars.githubusercontent.com/u/209884?v=4",
+      "html_url": "https://github.com/goccy/go-linux",
+      "description": "A Linux machine inside a Go process: a real Linux kernel translated to Go that runs Linux programs and OCI container images, with no daemon, root, hypervisor or cgo",
+      "language": "Go",
+      "stars": 794,
+      "starsToday": 0,
+      "forks": 26,
+      "open_issues": 8,
+      "topics": [
+        "arm64",
+        "container",
+        "containers",
+        "docker",
+        "docker-api",
+        "emulator"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-24T05:18:20Z",
+      "hotspot": "infra",
+      "hotspotLabel": "系统 & DevOps",
+      "hotspots": [
+        "infra"
+      ],
+      "summary": {
+        "oneLiner": "A Linux machine inside a Go process: a real Linux kernel translated to Go that runs Linux programs and OCI container images, with no daemon, root, hypervisor or cgo",
+        "capabilities": [
+          "A real Linux kernel in your process. A library call starts a",
+          "Any container as one pure-Go binary. An OCI image, written to one",
+          "Secure by default. A machine's zero Config reaches nothing of the",
+          "Fast to start. 23 ms from linux.New to the result of the first"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "# go-linux\n[](https://pkg.go.dev/github.com/goccy/go-linux)\n[](https://github.com/goccy/go-linux/actions/workflows/ci.yml)\nA Linux machine inside a Go process: a real Linux kernel, translated to\nGo, that boots in 23 milliseconds on memory of its own and reaches\nnothing of the host but what its `Config` gives it. No daemon, no root,\nno hypervisor, no cgo.\nThe kernel is [unkernel](https://github.com/pithings/unkernel)'s (Linux\nwith an emulated 64-bit ARM processor, as WebAssembly), translated to Go\nby [wasm2go](https://github.com/goccy/wasm2go). Programs of the guest\nare ordinary Linux programs for arm64.\n## Features"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/goccy/go-linux",
+        "gitingest": "https://gitingest.com/goccy/go-linux"
+      }
+    },
+    {
+      "id": 1494820598,
+      "full_name": "jidouqie/goldcage",
+      "name": "goldcage",
+      "owner": "jidouqie",
+      "avatar": "https://avatars.githubusercontent.com/u/34890336?v=4",
+      "html_url": "https://github.com/jidouqie/goldcage",
+      "description": "GoldCage 金丝笼：免费、源码公开的 Claude 隔离桌面（Docker + XFCE + Selkies）。全部流量走代理、每台身份随机、一机多开。作者 jidouqie · 抖音「吉豆茄」",
+      "language": "Shell",
+      "stars": 653,
+      "starsToday": 0,
+      "forks": 173,
+      "open_issues": 4,
+      "topics": [
+        "claude",
+        "claude-code",
+        "docker",
+        "isolation",
+        "privacy",
+        "remote-desktop"
+      ],
+      "license": "NOASSERTION",
+      "default_branch": "main",
+      "pushed_at": "2026-12-21T12:05:55Z",
+      "hotspot": "infra",
+      "hotspotLabel": "系统 & DevOps",
+      "hotspots": [
+        "infra"
+      ],
+      "summary": {
+        "oneLiner": "GoldCage 金丝笼：免费、源码公开的 Claude 隔离桌面（Docker + XFCE + Selkies）。全部流量走代理、每台身份随机、一机多开。作者 jidouqie · 抖音「吉豆茄」",
+        "capabilities": [
+          "开箱即用的 Claude 全家桶",
+          "Claude Desktop：官方 Linux 桌面端（支持 arm64 / amd64）",
+          "Claude Code CLI：原生命令行版，预置 Claude Code (Chrome) 桌面快捷方式",
+          "Claude Duet：桌面独立 Web App 入口（https://claude.ai/duet）"
+        ],
+        "quickStart": "cp .env.example .env",
+        "readmeExcerpt": "GoldCage · 金丝笼\n给 Claude 一只金丝笼。 在 Docker 里运行的隔离 Linux 桌面，预装 Claude 桌面版、Claude Code 和 Chrome。\n全部流量经宿主机代理，代理一断就断网；每台安装身份随机；一台电脑可以多开。\n快速开始  ·\n技术架构  ·\n一机多开  ·\n已知限制  ·\n项目主页\n> [!IMPORTANT]\n> **本方案免费、源码公开。** 作者 **jidouqie**，欢迎抖音关注 **「吉豆茄」**。\n开箱即用  Claude 桌面版、Claude Code、Chrome 和 Claude in Chrome 插件全部预装，桌面上一键升级。\n只走代理  sing-box TUN 接管全部流量和 DNS，没有直连出口；代理断开就断网，不会退回直连暴露真实 IP。"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/jidouqie/goldcage",
+        "gitingest": "https://gitingest.com/jidouqie/goldcage"
+      }
+    },
+    {
+      "id": 1489794359,
+      "full_name": "corpdock-ai/corpdock",
+      "name": "corpdock",
+      "owner": "corpdock-ai",
+      "avatar": "https://avatars.githubusercontent.com/u/366940492?v=4",
+      "html_url": "https://github.com/corpdock-ai/corpdock",
+      "description": "CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% KV缓存 · 10接口可插拔 · 通用HITL审批 | Self-Hosted Enterprise AI Agent",
+      "language": "Go",
+      "stars": 627,
+      "starsToday": 0,
+      "forks": 92,
+      "open_issues": 10,
+      "topics": [
+        "agent-workbench",
+        "ai-agent",
+        "deepseek",
+        "dingtalk",
+        "docker-compose",
+        "enterprise-ai"
+      ],
+      "license": "NOASSERTION",
+      "default_branch": "main",
+      "pushed_at": "2026-12-23T05:31:12Z",
+      "hotspot": "frontend",
+      "hotspotLabel": "前端 & 全栈",
+      "hotspots": [
+        "frontend"
+      ],
+      "summary": {
+        "oneLiner": "CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% KV缓存 · 10接口可插拔 · 通用HITL审批 | Self-Hosted Enterprise AI Agent",
+        "capabilities": [
+          "个人 AI 工具是为“单人”设计的，不是为“公司”设计的：员工把报价单、客户名单、财务报表直接粘到公网，存在严重数据泄密风险；",
+          "谁都能问、谁都没权限边界，财务制度和销售数据混在一起；",
+          "员工一离职，积累的提示词、业务流程和对话经验全部带走；月底报销几十个个人会员账单，老板根本看不清 ROI。",
+          "商业企业版动辄 198 元/人/月 或 百席起购，50 人团队一年光席位费就要 10～12 万元，还不算额外的算力积分包；"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "> **[在线体验企坞管理后台 →](https://corpdock.43-153-62-27.sslip.io:80/)**\n> **登录方式**　填写手机号或微信号，称呼选填。点击「立即体验」，系统自动创建体验账号，直接进入经营驾驶舱。\n> **账号密码**　无需用户名、密码或验证码，也不用点「管理员登录」。\n> 每人可体验 7 天，含 20 次示例对话。请使用演示数据，勿填写真实 API Key 或上传敏感文件。\nCorpDock（企坞）— 专为中小企业打造的轻量开源企业级 AI Agent 工作台\n简体中文  ·  English\n[新人可认领](https://github.com/corpdock-ai/corpdock/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20no%3Aassignee%20-label%3A%22in%20progress%22) · [欢迎协助](https://github.com/corpdock-ai/corpdock/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22) · [贡献指南](./CONTRIBUTING.md) · [社区讨论](https://github.com/corpdock-ai/corpdock/discussions)\n> **别再让员工把公司机密粘贴进个人 ChatGPT / Codex，也不用一年花十几万买被大厂锁死的云端商业版。**\n>\n> **一台 2核4G / 4核8G 普通小主机 + 一条 `docker compose up -d`**，3 分钟拥有属于自己公司的私有 AI 办公工作台：**飞书 / 钉钉 / 企业微信"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/corpdock-ai/corpdock",
+        "gitingest": "https://gitingest.com/corpdock-ai/corpdock"
+      }
+    },
+    {
+      "id": 1472428739,
+      "full_name": "fzakaria/tabc",
+      "name": "tabc",
+      "owner": "fzakaria",
+      "avatar": "https://avatars.githubusercontent.com/u/605070?v=4",
+      "html_url": "https://github.com/fzakaria/tabc",
+      "description": "An OCI runtime that runs each container in a browser tab.",
+      "language": "Go",
+      "stars": 562,
+      "starsToday": 0,
+      "forks": 23,
+      "open_issues": 1,
+      "topics": [
+        "chromium",
+        "containers",
+        "docker",
+        "macos",
+        "nix",
+        "oci"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-09T16:55:10Z",
+      "hotspot": "infra",
+      "hotspotLabel": "系统 & DevOps",
+      "hotspots": [
+        "infra"
+      ],
+      "summary": {
+        "oneLiner": "An OCI runtime that runs each container in a browser tab.",
+        "capabilities": [
+          "An OCI runtime that runs each container in a browser tab.",
+          "核心技术栈：Go",
+          "覆盖方向：chromium / containers / docker / macos"
+        ],
+        "quickStart": "Without Nix, each [release] has an archive for Linux, for a Mac and",
+        "readmeExcerpt": "tabc\nRun containers in a browser tab.\nInstall  ·\nUse  ·\nHow it works  ·\nHacking  ·\nDesign\ntabc is an OCI runtime, like runc. Where runc starts your container as\na Linux process, tabc starts headless Chromium and boots the container\ninside a tab, on a Linux kernel compiled to WebAssembly. The tab is the\nsandbox.\ntabc needs no Linux underneath, so it works on a Mac or on Windows"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/fzakaria/tabc",
+        "gitingest": "https://gitingest.com/fzakaria/tabc"
+      }
+    },
+    {
+      "id": 1485672625,
+      "full_name": "AdityaKodez/winkfold",
+      "name": "winkfold",
+      "owner": "AdityaKodez",
+      "avatar": "https://avatars.githubusercontent.com/u/91722397?v=4",
+      "html_url": "https://github.com/AdityaKodez/winkfold",
+      "description": "Animated, interactive SVG avatars for React, RSC & the web — drop-in boring-avatars replacement (163 characters, zero deps)",
+      "language": "TypeScript",
+      "stars": 557,
+      "starsToday": 0,
+      "forks": 24,
+      "open_issues": 3,
+      "topics": [
+        "avatars",
+        "boring-avatars",
+        "dicebear",
+        "mit",
+        "nextjs",
+        "open-source"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-24T13:03:44Z",
+      "hotspot": "frontend",
+      "hotspotLabel": "前端 & 全栈",
+      "hotspots": [
+        "frontend"
+      ],
+      "summary": {
+        "oneLiner": "Animated, interactive SVG avatars for React, RSC & the web — drop-in boring-avatars replacement (163 characters, zero deps)",
+        "capabilities": [
+          "Deterministic by default — pass any username, email, or user ID (name) and get the same character and color every time.",
+          "Zero runtime dependencies — works in Next.js App Router (RSC + SSR), Vite, Remix, Astro, Vue, Svelte, plain HTML, and Node/Edge runtimes."
+        ],
+        "quickStart": "npm install @winkfold/avatars",
+        "readmeExcerpt": "# Winkfold\n[](https://www.npmjs.com/package/@winkfold/avatars) [](https://www.npmjs.com/package/@winkfold/avatars) [](./LICENSE) [](https://www.npmjs.com/package/@winkfold/avatars)\nAnimated, interactive, deterministic SVG avatars for React, React Server Components, Web Components, and the web — built as a modern, zero-dependency replacement for [`boring-avatars`](https://github.com/boringdesigners/boring-avatars).\n[Live Demo](https://winkfold.akoder.xyz) · [Documentation](https://winkfold.akoder.xyz/docs) · [Avatar Library](https://winkfold.akoder.xyz/library) · [Sponsor](https://winkfold.akoder.xyz/sponsor) · [npm (`@winkfold/avatars`)](https://www.npmjs.com/package/@winkfold/avatars)\n## Why Winkfold\n- **163 handcrafted characters** across eight packs (**Doodles**, **Blocks**, **Profiles*"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/AdityaKodez/winkfold",
+        "gitingest": "https://gitingest.com/AdityaKodez/winkfold"
+      }
+    },
+    {
+      "id": 1478683979,
+      "full_name": "theNetworkChuck/the-burrow",
+      "name": "the-burrow",
+      "owner": "theNetworkChuck",
+      "avatar": "https://avatars.githubusercontent.com/u/47433490?v=4",
+      "html_url": "https://github.com/theNetworkChuck/the-burrow",
+      "description": "A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.",
+      "language": "TypeScript",
+      "stars": 530,
+      "starsToday": 0,
+      "forks": 149,
+      "open_issues": 26,
+      "topics": [
+        "bun",
+        "dashboard",
+        "family-portal",
+        "home-assistant",
+        "networkchuck",
+        "react"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-01T02:06:32Z",
+      "hotspot": "frontend",
+      "hotspotLabel": "前端 & 全栈",
+      "hotspots": [
+        "frontend"
+      ],
+      "summary": {
+        "oneLiner": "A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.",
+        "capabilities": [
+          "Kitchen Wall Dashboard (1920×1080, login-free on LAN): http://localhost:7780/panel"
+        ],
+        "quickStart": "### Option B: Run with Docker Compose (Any Docker Host or NAS)",
+        "readmeExcerpt": "# The Burrow · Open-Source Family Command Center\n**Own your family calendar, chore board, reward currency, moving-photo newspaper, and home dashboard—without a locked-down screen, a monthly subscription, or a cloud account.**\nBuilt for **Video 577 (\"We Beat Skylight Calendar\")**, **The Burrow** is a local-first family portal (`/`) and 1920×1080 kitchen wall dashboard (`/panel`) powered by **Bun + TypeScript + React + SQLite**.\n- **Run it anywhere**: starts in 30 seconds with `bun start` or `docker compose up -d` on any laptop, Mac Mini, Windows/Linux PC, Synology/Unraid NAS, Proxmox VM, or Raspberry Pi.\n- **Put it on any screen**: open `/panel` on an old iPad on the kitchen counter, an Android tablet, any web browser, a TV, or a 27-inch touchscreen monitor on the wall. Open `/` on parents'"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/theNetworkChuck/the-burrow",
+        "gitingest": "https://gitingest.com/theNetworkChuck/the-burrow"
+      }
+    },
+    {
+      "id": 1502507609,
+      "full_name": "vunokfertoas/artex",
+      "name": "artex",
+      "owner": "vunokfertoas",
+      "avatar": "https://avatars.githubusercontent.com/u/272185837?v=4",
+      "html_url": "https://github.com/vunokfertoas/artex",
+      "description": "artex: an AI autonomous penetration-testing system — self-hosted, model-agnostic, MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy.",
+      "language": "Python",
+      "stars": 511,
+      "starsToday": 0,
+      "forks": 11,
+      "open_issues": 1,
+      "topics": [
+        "ai-pentest",
+        "artex",
+        "autonomous-agents",
+        "docker",
+        "golang",
+        "mcp"
+      ],
+      "license": "NOASSERTION",
+      "default_branch": "main",
+      "pushed_at": "2026-12-23T22:56:44Z",
+      "hotspot": "infra",
+      "hotspotLabel": "系统 & DevOps",
+      "hotspots": [
+        "infra"
+      ],
+      "summary": {
+        "oneLiner": "artex: an AI autonomous penetration-testing system — self-hosted, model-agnostic, MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy.",
+        "capabilities": [
+          "Self-hosted, model-agnostic (local or cloud)",
+          "MCP tool ecosystem integration",
+          "Evidence-driven finding reports",
+          "One-command Docker deployment"
+        ],
+        "quickStart": "git clone https://github.com/vunokfertoas/artex",
+        "readmeExcerpt": "⬆ Essential Tutorial Docs\n# ARTEX\n**AI autonomous penetration testing system — self-hosted, model-agnostic, evidence-driven**\n🔥 **ARTEX — the strongest self-hosted AI pentest system** · 99.4% self-check · daily builds + free beta\n[](https://github.com/vunokfertoas/artex/releases)\n[](LICENSE)\n[](https://github.com/vunokfertoas/artex)\n[](https://t.me/DHSpojia)\n## What it is\nAI autonomous penetration testing system — self-hosted, model-agnostic, evidence-driven\n- Self-hosted, model-agnostic (local or cloud)\n- MCP tool ecosystem integration"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/vunokfertoas/artex",
+        "gitingest": "https://gitingest.com/vunokfertoas/artex"
+      }
+    },
+    {
+      "id": 1477611577,
+      "full_name": "xuliang2024/wechat-notify-agent",
+      "name": "wechat-notify-agent",
+      "owner": "xuliang2024",
+      "avatar": "https://avatars.githubusercontent.com/u/3852922?v=4",
+      "html_url": "https://github.com/xuliang2024/wechat-notify-agent",
+      "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+      "language": "Python",
+      "stars": 459,
+      "starsToday": 0,
+      "forks": 62,
+      "open_issues": 0,
+      "topics": [
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "cursor",
+        "docker",
+        "notifications"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-01T11:52:53Z",
+      "hotspot": "infra",
+      "hotspotLabel": "系统 & DevOps",
+      "hotspots": [
+        "infra"
+      ],
+      "summary": {
+        "oneLiner": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+        "capabilities": [
+          "填一次企业微信应用凭据（或群机器人 Webhook），拿一把 wk_live_ API Key；",
+          "之后任何能发 HTTP 请求的工具（Claude Code、Cursor、Codex、OpenClaw、Python 脚本、GitHub Actions、定时任务、监控告警与业务 Webhook），一条 curl 就能把结果免费、可靠地弹窗到个人微信；",
+          "完全免费开源（MIT）：支持一条 docker compose up -d 私有自托管，也提供免部署的 公益体验站 botcall.me。",
+          "AI 编程 / Claude Code 微信通知：配合 Claude Code（Stop / Notification Hook）、Cursor、Codex、OpenClaw 等 AI Agent，长任务跑完、测试通过或等待人工确认时即时发送个人微信通知。"
+        ],
+        "quickStart": "---",
+        "readmeExcerpt": "# WeCom Notify (`wechat-notify-agent`)\n**免费开源的企业微信推送与个人微信通知网关（Server酱 / PushPlus 自托管替代）—— 一条 HTTP 请求，让 AI Agent 与自动化脚本的消息推送直达个人微信**\n*Self-hosted WeCom / WeChat notification & push gateway via a single HTTP call — built for Claude Code, Codex, Cursor, AI agents, CI/CD, Python scripts, and alerts.*\n[](LICENSE)\n[](https://www.python.org/)\n[](docker-compose.yml)\n[](https://botcall.me)\n[在线体验](https://botcall.me) · [适用场景](#适用场景) · [界面预览](#界面预览) · [Docker 一键自托管](#docker-一键自托管) · [AI Agent 接入](#ai-agent-与自动化接入) · [API 速查](#api-速查) · [常见问题](#常见问题)\nAI Agent 跑完长任务、模型训练结束、CI/CD 完成部署、服务器触发告警或业务工单催办，结果往往散落在终端和各个后台里。**WeCom Notify** 借由企业微信官方通道（无需公众号，个人免营业执照即可免费注册），把「配置一次企业微信应用」封装成开箱即用的企业微信通知与微信消息推送网关：\n- 填一次企业微信应用凭据（或群机器人 Webhook），拿一把 `wk_live_` API Key；\n- 之后任何能发 HTTP 请求的工具（Claude Code、Cursor、Codex、OpenCl"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/xuliang2024/wechat-notify-agent",
+        "gitingest": "https://gitingest.com/xuliang2024/wechat-notify-agent"
+      }
+    },
+    {
+      "id": 1481528463,
+      "full_name": "alexistb2904/DashHub",
+      "name": "DashHub",
+      "owner": "alexistb2904",
+      "avatar": "https://avatars.githubusercontent.com/u/59259007?v=4",
+      "html_url": "https://github.com/alexistb2904/DashHub",
+      "description": "Turn an old Android or IOS phone, tablet, Nest Hub or Chromecast TV into a free Stream Deck alternative and touch dashboard for your PC. Home Assistant, Spotify, Discord, Twitch and YouTube, plus one-tap approvals for Claude Code, Codex and Copilot. Cast it, use the Android app or any browser, self-host with Docker. Open source, no account.",
+      "language": "Python",
+      "stars": 325,
+      "starsToday": 0,
+      "forks": 20,
+      "open_issues": 2,
+      "topics": [
+        "ai-agents",
+        "android",
+        "chromecast",
+        "claude-code",
+        "codex",
+        "dashboard"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-25T01:38:25Z",
+      "hotspot": "infra",
+      "hotspotLabel": "系统 & DevOps",
+      "hotspots": [
+        "infra"
+      ],
+      "summary": {
+        "oneLiner": "Turn an old Android or IOS phone, tablet, Nest Hub or Chromecast TV into a free Stream Deck alternative and touch dashboard for your PC. Home Assistant, Spotify, Discord, Twitch an",
+        "capabilities": [
+          "Turn an old Android or IOS phone, tablet, Nest Hub or Chromecast TV into a free Stream Deck alternative and touch dashboard for your PC. Home Assistant, Spotify, Discord, Twitch and YouTube, plus one-tap approvals for Claude Code, Codex and Copilot. Cast it, use the Android app or any browser, self-host with Docker. Open source, no account.",
+          "核心技术栈：Python",
+          "覆盖方向：ai-agents / android / chromecast / claude-code"
+        ],
+        "quickStart": "",
+        "readmeExcerpt": "DashHub\nTurn an old Android phone, a tablet or a Google Nest Hub into a touch dashboard and remote for your PC.\nA free, open source control deck for the screens you already own: an Android app, any browser, or a cast to a smart display.\nMusic with synced lyrics, Discord, your audio mixer, OBS, your lights and your AI coding agents, one tap away.\nWebsite   ·\nDashHub Server  ·\nChangelog\nDashHub runs on your PC (Windows, Linux or macOS) and shows pages of widgets and buttons on another screen over your local network. That screen can be an Android phone or tablet with the free Companion app, an iPad, a Nest Hub, an Echo Show, or anything else with a browser. You build the pages yourself in a desktop editor. It needs no account, and everything stays on your network. If you were about to buy a S"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/alexistb2904/DashHub",
+        "gitingest": "https://gitingest.com/alexistb2904/DashHub"
+      }
+    },
+    {
+      "id": 1483366966,
+      "full_name": "nickhuuu/OfferBuddy",
+      "name": "OfferBuddy",
+      "owner": "nickhuuu",
+      "avatar": "https://avatars.githubusercontent.com/u/138836552?v=4",
+      "html_url": "https://github.com/nickhuuu/OfferBuddy",
+      "description": "AI Technical Interview Coach powered by Multi-Agent, GraphRAG & MCP — Resume deep-dives, live coding judge & recording review | 基于 Multi-Agent、GraphRAG 与 MCP 的 AI 技术面试与实战复盘平台",
+      "language": "Python",
+      "stars": 279,
+      "starsToday": 0,
+      "forks": 46,
+      "open_issues": 0,
+      "topics": [
+        "ai-agent",
+        "ai-interview",
+        "career-coach",
+        "code-judge",
+        "coding-interview",
+        "docker"
+      ],
+      "license": "MIT",
+      "default_branch": "main",
+      "pushed_at": "2026-12-24T05:06:18Z",
+      "hotspot": "infra",
+      "hotspotLabel": "系统 & DevOps",
+      "hotspots": [
+        "infra"
+      ],
+      "summary": {
+        "oneLiner": "AI Technical Interview Coach powered by Multi-Agent, GraphRAG & MCP — Resume deep-dives, live coding judge & recording review | 基于 Multi-Agent、GraphRAG 与 MCP 的 AI 技术面试与实战复盘平台",
+        "capabilities": [
+          "开练页支持上传个人简历，也可预览并启用内置示例简历体验完整流程。",
+          "首次运行会自动构建镜像、生成 .env.local 并拉起前端、后端、PostgreSQL 与 Redis。",
+          "Multi-Agent 编排与状态机。 针对长轮次面试中的节奏控制，将开场、备题、出题、追问、评分和终评拆为独立角色，由状态机管理当前题号、追问上限及轮次预算。文字作答触发评分和追问判断的并行调用，评分结果累计到逐轮记录，追问决策进入状态校验。 答题执行逻辑",
+          "Trace Graph 追问复用。 针对项目深挖中重复遇到的工程问题，将追问存成「考察意图、具体问题、触发条件」三元组。通过场景和知识点挂载候选，以实际采用事件累计命中并写入 OBSERVED_NEXT 边，为后续场次提供可按锚点召回的追问经验。 追问图存储"
+        ],
+        "quickStart": "git clone https://github.com/nickhuuu/OfferBuddy.git",
+        "readmeExcerpt": "&nbsp;&nbsp;OfferBuddy\n用自己的简历练技术面，打通「定制开练 → 仿真追问 → 手撕判题 → 实战录音复盘」全闭环。\nAI Technical Interview Coach powered by Multi-Agent, GraphRAG &amp; MCP — Resume-driven project deep-dives, live coding with judge, real-interview recording review, and structured growth tracking.\n产品功能  ·\n产品预览  ·\n快速开始  ·\n技术含金量  ·\nMulti-Agent  ·\nGraphRAG  ·\n技术栈\n> **🌐 在线功能预览**包含工作台、开练、模拟面试与复盘等页面交互。按「快速开始」部署后即可接入模型并运行完整流程。 [打开前端 Demo](https://nickhuuu.github.io/OfferBuddy/)\n**OfferBuddy** 是一款面向校招与社招技术求职者的 **AI 模拟面试与实战复盘平台**。"
+      },
+      "assistants": {
+        "deepwiki": "https://deepwiki.com/nickhuuu/OfferBuddy",
+        "gitingest": "https://gitingest.com/nickhuuu/OfferBuddy"
+      }
+    }
+  ]
+}

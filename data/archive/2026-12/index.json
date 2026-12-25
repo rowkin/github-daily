@@ -2,6 +2,12 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-25",
+      "totalRepos": 39,
+      "topRepo": "stablyai/orca",
+      "generatedAt": "2026-12-25T01:58:46.519Z"
+    },
+    {
       "date": "2026-12-24",
       "totalRepos": 39,
       "topRepo": "n8n-io/n8n",
