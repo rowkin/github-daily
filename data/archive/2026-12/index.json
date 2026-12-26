@@ -2,6 +2,12 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-26",
+      "totalRepos": 39,
+      "topRepo": "ccch1mneyyy/dsh-Go",
+      "generatedAt": "2026-12-26T01:54:42.812Z"
+    },
+    {
       "date": "2026-12-25",
       "totalRepos": 39,
       "topRepo": "stablyai/orca",
