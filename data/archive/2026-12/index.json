@@ -2,6 +2,12 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-31",
+      "totalRepos": 38,
+      "topRepo": "cursor/plugins",
+      "generatedAt": "2026-12-31T02:01:29.884Z"
+    },
+    {
       "date": "2026-12-30",
       "totalRepos": 39,
       "topRepo": "BitterSecurity/Decepticon",
