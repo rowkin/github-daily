@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-31T02:01:29.884Z",
-  "latestMonth": "2026-12",
+  "updatedAt": "2027-01-01T02:19:09.574Z",
+  "latestMonth": "2027-01",
   "months": [
+    {
+      "month": "2027-01",
+      "daysCount": 1,
+      "reposCount": 37,
+      "latestDate": "2027-01-01"
+    },
     {
       "month": "2026-12",
       "daysCount": 30,
