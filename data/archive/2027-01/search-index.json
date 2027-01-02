@@ -1,6 +1,6 @@
 {
   "month": "2027-01",
-  "updatedAt": "2027-01-01T02:19:09.574Z",
+  "updatedAt": "2027-01-02T02:19:42.494Z",
   "items": [
     {
       "full_name": "mattpocock/skills",
@@ -8,12 +8,12 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "oneLiner": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 363646,
+      "stars": 364925,
       "hotspots": [
         "trending"
       ],
       "topics": [],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -22,7 +22,7 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "oneLiner": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars": 227417,
+      "stars": 228408,
       "hotspots": [
         "trending"
       ],
@@ -34,7 +34,7 @@
         "ai-search",
         "crawler"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -80,12 +80,29 @@
       "month": "2027-01"
     },
     {
+      "full_name": "LadybirdBrowser/ladybird",
+      "html_url": "https://github.com/LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "oneLiner": "Truly independent web browser",
+      "language": "Rust",
+      "stars": 73649,
+      "hotspots": [
+        "trending"
+      ],
+      "topics": [
+        "browser",
+        "browser-engine"
+      ],
+      "lastDate": "2027-01-02",
+      "month": "2027-01"
+    },
+    {
       "full_name": "KeygraphHQ/shannon",
       "html_url": "https://github.com/KeygraphHQ/shannon",
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "oneLiner": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they r",
       "language": "TypeScript",
-      "stars": 56024,
+      "stars": 56501,
       "hotspots": [
         "trending"
       ],
@@ -97,7 +114,7 @@
         "ci-cd",
         "cybersecurity"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -106,7 +123,7 @@
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "oneLiner": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "language": "Python",
-      "stars": 48314,
+      "stars": 48790,
       "hotspots": [
         "ai-agent"
       ],
@@ -118,7 +135,7 @@
         "gemini",
         "linux"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -127,7 +144,7 @@
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "oneLiner": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
-      "stars": 42989,
+      "stars": 43814,
       "hotspots": [
         "trending"
       ],
@@ -139,7 +156,28 @@
         "infosec",
         "investigation"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
+      "month": "2027-01"
+    },
+    {
+      "full_name": "AlexsJones/llmfit",
+      "html_url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "oneLiner": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars": 42503,
+      "hotspots": [
+        "trending"
+      ],
+      "topics": [
+        "gguf",
+        "llm",
+        "localai",
+        "mlx",
+        "skill",
+        "unsloth"
+      ],
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -148,7 +186,7 @@
       "description": "A stupidly fast language for building anything.",
       "oneLiner": "A stupidly fast language for building anything.",
       "language": "C",
-      "stars": 32728,
+      "stars": 35947,
       "hotspots": [
         "dev-tools"
       ],
@@ -159,7 +197,26 @@
         "programming-language",
         "refinement-types"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
+      "month": "2027-01"
+    },
+    {
+      "full_name": "OpenBMB/MiniCPM-o",
+      "html_url": "https://github.com/OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "oneLiner": "See, listen, and speak while thinking and acting.",
+      "language": "Python",
+      "stars": 28396,
+      "hotspots": [
+        "trending"
+      ],
+      "topics": [
+        "minicpm",
+        "minicpm-o",
+        "minicpm-v",
+        "multi-modal"
+      ],
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -184,12 +241,33 @@
       "month": "2027-01"
     },
     {
+      "full_name": "google/osv-scanner",
+      "html_url": "https://github.com/google/osv-scanner",
+      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "oneLiner": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "language": "Go",
+      "stars": 12671,
+      "hotspots": [
+        "trending"
+      ],
+      "topics": [
+        "osv",
+        "osv-scanner",
+        "osv-schema",
+        "scanner",
+        "security-audit",
+        "security-tools"
+      ],
+      "lastDate": "2027-01-02",
+      "month": "2027-01"
+    },
+    {
       "full_name": "HKUDS/Game-Anything",
       "html_url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "oneLiner": "Game-Anything: Play Games. Learn Anything",
       "language": "JavaScript",
-      "stars": 10204,
+      "stars": 10301,
       "hotspots": [
         "ai-agent"
       ],
@@ -201,7 +279,7 @@
         "game-based-learning",
         "game-development"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -210,7 +288,7 @@
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "oneLiner": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "language": "Python",
-      "stars": 9998,
+      "stars": 10216,
       "hotspots": [
         "ai-agent",
         "dev-tools"
@@ -223,7 +301,28 @@
         "local-ai",
         "local-llm"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
+      "month": "2027-01"
+    },
+    {
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "html_url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "oneLiner": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> genera",
+      "language": "Rust",
+      "stars": 9701,
+      "hotspots": [
+        "trending"
+      ],
+      "topics": [
+        "ad10x",
+        "ada",
+        "ampere",
+        "ga10x",
+        "gpc",
+        "gpu-unlock"
+      ],
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -269,24 +368,24 @@
       "month": "2027-01"
     },
     {
-      "full_name": "physicsdolphin/nv-uefi-unlocker",
-      "html_url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-      "oneLiner": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> genera",
-      "language": "Rust",
-      "stars": 7854,
+      "full_name": "t8y2/motty",
+      "html_url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "oneLiner": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "language": "Go",
+      "stars": 6957,
       "hotspots": [
         "trending"
       ],
       "topics": [
-        "ad10x",
-        "ada",
-        "ampere",
-        "ga10x",
-        "gpc",
-        "gpu-unlock"
+        "ai-assistant",
+        "docker",
+        "golang",
+        "homelab",
+        "nas",
+        "native"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -295,7 +394,7 @@
       "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
       "oneLiner": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
       "language": "Python",
-      "stars": 4749,
+      "stars": 4875,
       "hotspots": [
         "ai-agent"
       ],
@@ -307,7 +406,7 @@
         "coding-agents",
         "harness-engineering"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -316,7 +415,7 @@
       "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
       "oneLiner": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
       "language": "TypeScript",
-      "stars": 4315,
+      "stars": 4346,
       "hotspots": [
         "frontend"
       ],
@@ -328,7 +427,7 @@
         "arkit",
         "avatar"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -337,7 +436,7 @@
       "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
       "oneLiner": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
       "language": "Rust",
-      "stars": 3029,
+      "stars": 3069,
       "hotspots": [
         "ai-agent",
         "dev-tools"
@@ -350,7 +449,7 @@
         "cli",
         "codex"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -359,7 +458,7 @@
       "description": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
       "oneLiner": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted cont",
       "language": "TypeScript",
-      "stars": 2220,
+      "stars": 2306,
       "hotspots": [
         "ai-agent"
       ],
@@ -371,7 +470,7 @@
         "ai-memory",
         "claude-code"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -380,7 +479,7 @@
       "description": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich.",
       "oneLiner": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect ",
       "language": "Python",
-      "stars": 2170,
+      "stars": 2259,
       "hotspots": [
         "ai-agent"
       ],
@@ -392,7 +491,7 @@
         "llm",
         "mcp"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -401,7 +500,7 @@
       "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
       "oneLiner": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
       "language": "Rust",
-      "stars": 2168,
+      "stars": 2250,
       "hotspots": [
         "dev-tools"
       ],
@@ -413,7 +512,7 @@
         "desktop-app",
         "developer-tools"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -422,7 +521,7 @@
       "description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
       "oneLiner": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple Ne",
       "language": "Swift",
-      "stars": 2047,
+      "stars": 2058,
       "hotspots": [
         "ai-agent"
       ],
@@ -434,7 +533,7 @@
         "apple-silicon",
         "cat-app"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -443,7 +542,7 @@
       "description": "Free, offline PDF editor built in pure Rust. 7.23 MB desktop app (Tauri + Leptos WASM), 46-command CLI, and 44-tool sandboxed MCP server.",
       "oneLiner": "Free, offline PDF editor built in pure Rust. 7.23 MB desktop app (Tauri + Leptos WASM), 46-command CLI, and 44-tool sandboxed MCP server.",
       "language": "Rust",
-      "stars": 1560,
+      "stars": 1677,
       "hotspots": [
         "dev-tools"
       ],
@@ -455,7 +554,7 @@
         "desktop-app",
         "hayro"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -477,7 +576,7 @@
         "api-relay",
         "chatgpt"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -486,7 +585,7 @@
       "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
       "oneLiner": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text command",
       "language": "Rust",
-      "stars": 1398,
+      "stars": 1419,
       "hotspots": [
         "dev-tools"
       ],
@@ -498,7 +597,7 @@
         "cli",
         "computer-use"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -519,7 +618,7 @@
         "penetration-testing",
         "python"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -528,7 +627,7 @@
       "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
       "oneLiner": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
       "language": "Python",
-      "stars": 1289,
+      "stars": 1290,
       "hotspots": [
         "infra"
       ],
@@ -540,7 +639,7 @@
         "dictation",
         "docker"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -549,7 +648,7 @@
       "description": "GoldCage 金丝笼：免费、源码公开的 Claude 隔离桌面（Docker + XFCE + Selkies）。全部流量走代理、每台身份随机、一机多开。作者 jidouqie · X / Bilibili / 抖音 / YouTube / 公众号 全网同名「吉豆茄」",
       "oneLiner": "GoldCage 金丝笼：免费、源码公开的 Claude 隔离桌面（Docker + XFCE + Selkies）。全部流量走代理、每台身份随机、一机多开。作者 jidouqie · X / Bilibili / 抖音 / YouTube / 公众号 全网同名「吉豆茄」",
       "language": "PowerShell",
-      "stars": 1214,
+      "stars": 1266,
       "hotspots": [
         "infra"
       ],
@@ -561,7 +660,7 @@
         "privacy",
         "remote-desktop"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -570,7 +669,7 @@
       "description": "CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% KV缓存 · 10接口可插拔 · 通用HITL审批 | Self-Hosted Enterprise AI Agent",
       "oneLiner": "CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% KV缓存 · 10接口可插拔 · 通用HITL审批 | Self-Hosted Enterprise AI Agent",
       "language": "TypeScript",
-      "stars": 1030,
+      "stars": 1033,
       "hotspots": [
         "frontend"
       ],
@@ -582,7 +681,7 @@
         "docker-compose",
         "enterprise-ai"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -612,19 +711,19 @@
       "description": "A fast BitTorrent client for Windows, macOS and Linux, with a Docker image for home servers. It does what qBittorrent does, its Web API included. Rust engine, native GPU window.",
       "oneLiner": "A fast BitTorrent client for Windows, macOS and Linux, with a Docker image for home servers. It does what qBittorrent does, its Web API included. Rust engine, native GPU window.",
       "language": "Rust",
-      "stars": 709,
+      "stars": 724,
       "hotspots": [
         "infra"
       ],
       "topics": [
         "bittorrent",
+        "bittorrent-client",
         "bittorrent-v2",
         "desktop-app",
         "docker",
-        "gpui",
-        "i2p"
+        "gpui"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -633,7 +732,7 @@
       "description": "Animated, interactive SVG avatars for React, RSC & the web — drop-in boring-avatars replacement (163 characters, zero deps)",
       "oneLiner": "Animated, interactive SVG avatars for React, RSC & the web — drop-in boring-avatars replacement (163 characters, zero deps)",
       "language": "TypeScript",
-      "stars": 671,
+      "stars": 680,
       "hotspots": [
         "frontend"
       ],
@@ -645,7 +744,7 @@
         "nextjs",
         "open-source"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -666,7 +765,29 @@
         "golang",
         "mcp"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
+      "month": "2027-01"
+    },
+    {
+      "full_name": "liuguowei4/LocalDoc",
+      "html_url": "https://github.com/liuguowei4/LocalDoc",
+      "description": "🔒 Seven offline PDF & image tools in one HTML file. Compare contracts, redact mixed-case IBANs and phone numbers, merge, split, flip, compress, convert and watermark. English & Chinese OCR with optional Japanese. No uploads. | 免费开源，解压即用。合同逐字对比、智能批量脱敏（含大小写混排的 IBAN 和手机号）、PDF 合并拆分与翻转、压缩、互转和水印。文件不上传。",
+      "oneLiner": "🔒 Seven offline PDF & image tools in one HTML file. Compare contracts, redact mixed-case IBANs and phone numbers, merge, split, flip, compress, convert and watermark. English & Ch",
+      "language": "TypeScript",
+      "stars": 508,
+      "hotspots": [
+        "frontend",
+        "infra"
+      ],
+      "topics": [
+        "docker",
+        "ilovepdf-alternative",
+        "image-compression",
+        "local-first",
+        "ocr",
+        "offline"
+      ],
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -688,50 +809,7 @@
         "fde",
         "flashcards"
       ],
-      "lastDate": "2027-01-01",
-      "month": "2027-01"
-    },
-    {
-      "full_name": "meowsora/bloub",
-      "html_url": "https://github.com/meowsora/bloub",
-      "description": "Bloub provides animated avatars for AI agents. Give each agent a distinct look and show when it’s listening, thinking, or speaking.",
-      "oneLiner": "Bloub provides animated avatars for AI agents. Give each agent a distinct look and show when it’s listening, thinking, or speaking.",
-      "language": "TypeScript",
-      "stars": 481,
-      "hotspots": [
-        "frontend"
-      ],
-      "topics": [
-        "animation",
-        "avatar",
-        "morphing",
-        "plush",
-        "react",
-        "svg"
-      ],
-      "lastDate": "2027-01-01",
-      "month": "2027-01"
-    },
-    {
-      "full_name": "liuguowei4/LocalDoc",
-      "html_url": "https://github.com/liuguowei4/LocalDoc",
-      "description": "🔒 Seven offline PDF & image tools in one HTML file. Compare contracts, redact sensitive data, flip PDF pages, compress, convert and watermark. English & Chinese OCR with optional Japanese. No uploads. | 免费开源，解压即用。合同逐字对比、批量脱敏、欧元金额识别、PDF 合并拆分与翻转、压缩、互转和水印。内置中英文 OCR，可选本地日语模型。文件不上传。",
-      "oneLiner": "🔒 Seven offline PDF & image tools in one HTML file. Compare contracts, redact sensitive data, flip PDF pages, compress, convert and watermark. English & Chinese OCR with optional ",
-      "language": "TypeScript",
-      "stars": 477,
-      "hotspots": [
-        "frontend",
-        "infra"
-      ],
-      "topics": [
-        "docker",
-        "ilovepdf-alternative",
-        "image-compression",
-        "local-first",
-        "ocr",
-        "offline"
-      ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -740,7 +818,7 @@
       "description": "Turn an old Android or IOS phone, tablet, Nest Hub or Chromecast TV into a free Stream Deck alternative and touch dashboard for your PC. Home Assistant, Spotify, Discord, Twitch and YouTube, plus one-tap approvals for Claude Code, Codex and Copilot. Cast it, use the Android app or any browser, self-host with Docker. Open source, no account.",
       "oneLiner": "Turn an old Android or IOS phone, tablet, Nest Hub or Chromecast TV into a free Stream Deck alternative and touch dashboard for your PC. Home Assistant, Spotify, Discord, Twitch an",
       "language": "Python",
-      "stars": 474,
+      "stars": 491,
       "hotspots": [
         "infra"
       ],
@@ -752,7 +830,49 @@
         "codex",
         "dashboard"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
+      "month": "2027-01"
+    },
+    {
+      "full_name": "meowsora/bloub",
+      "html_url": "https://github.com/meowsora/bloub",
+      "description": "Bloub provides animated avatars for AI agents. Give each agent a distinct look and show when it’s listening, thinking, or speaking.",
+      "oneLiner": "Bloub provides animated avatars for AI agents. Give each agent a distinct look and show when it’s listening, thinking, or speaking.",
+      "language": "TypeScript",
+      "stars": 483,
+      "hotspots": [
+        "frontend"
+      ],
+      "topics": [
+        "animation",
+        "avatar",
+        "morphing",
+        "plush",
+        "react",
+        "svg"
+      ],
+      "lastDate": "2027-01-02",
+      "month": "2027-01"
+    },
+    {
+      "full_name": "joshkim456/visi",
+      "html_url": "https://github.com/joshkim456/visi",
+      "description": "A face for your agent. A React component with real-time expressions and gestures.",
+      "oneLiner": "A face for your agent. A React component with real-time expressions and gestures.",
+      "language": "TypeScript",
+      "stars": 425,
+      "hotspots": [
+        "frontend"
+      ],
+      "topics": [
+        "animation",
+        "avatar",
+        "react",
+        "typescript",
+        "voice-agents",
+        "webgl"
+      ],
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     },
     {
@@ -761,7 +881,7 @@
       "description": "Fast, drop-in FlareSolverr-compatible Cloudflare bypass service in Go with browser pooling, caching, request mirroring, and a live TUI dashboard.",
       "oneLiner": "Fast, drop-in FlareSolverr-compatible Cloudflare bypass service in Go with browser pooling, caching, request mirroring, and a live TUI dashboard.",
       "language": "Go",
-      "stars": 407,
+      "stars": 415,
       "hotspots": [
         "infra"
       ],
@@ -773,7 +893,7 @@
         "docker",
         "docker-compose"
       ],
-      "lastDate": "2027-01-01",
+      "lastDate": "2027-01-02",
       "month": "2027-01"
     }
   ]

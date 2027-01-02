@@ -2,6 +2,12 @@
   "month": "2027-01",
   "days": [
     {
+      "date": "2027-01-02",
+      "totalRepos": 37,
+      "topRepo": "physicsdolphin/nv-uefi-unlocker",
+      "generatedAt": "2027-01-02T02:19:42.494Z"
+    },
+    {
       "date": "2027-01-01",
       "totalRepos": 37,
       "topRepo": "physicsdolphin/nv-uefi-unlocker",
